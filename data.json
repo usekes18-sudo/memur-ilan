@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T18:39:36.599226Z",
+ "updated": "2026-11-28T21:39:21.669338Z",
  "sources": [
   {
    "name": "Belediye / Yerel Yönetim",
@@ -25,25 +25,25 @@
   {
    "name": "Resmî Gazete",
    "url": "https://www.resmigazete.gov.tr/",
-   "ok": true,
-   "count": 2,
-   "error": ""
+   "ok": false,
+   "count": 0,
+   "error": "bugün uygun başlık yok"
   },
   {
    "name": "İlan.gov.tr (Kamu)",
    "url": "https://www.ilan.gov.tr/ilan/kategori/8/kamu-akademik-personel",
    "ok": true,
-   "count": 49,
+   "count": 48,
    "error": "",
-   "pages": "12,0,12,12,12,12,12,12,12,12,11,0,0"
+   "pages": "12,0,12,12,12,12,12,12,12,12,7,0,0"
   },
   {
    "name": "İlan.gov.tr (Akademik)",
    "url": "https://www.ilan.gov.tr/ilan/kategori/8/kamu-akademik-personel",
    "ok": true,
-   "count": 70,
+   "count": 67,
    "error": "",
-   "pages": "12,0,12,12,12,12,12,12,12,12,11,0,0"
+   "pages": "12,0,12,12,12,12,12,12,12,12,7,0,0"
   },
   {
    "name": "Kariyer Kapısı",
@@ -95,18 +95,6 @@
    "t": "18 EKİ Türkiye İş Kurumu Genel Müdürlüğü Sözleşmeli Bilişim Personeli Alımı İlanı",
    "u": "https://www.iskur.gov.tr/duyurular/turkiye-is-kurumu-genel-mudurlugu-sozlesmeli-bilisim-personeli-alimi-ilani-1/",
    "d": "2026-11-20"
-  },
-  {
-   "s": "Resmî Gazete",
-   "t": "Bazı Kamu Kurum ve Kuruluşlarına Ait Dolu ve Boş Kadrolarda Değişiklik Yapılması Hakkında Karar (Karar: 2026/413)",
-   "u": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261128-17.pdf",
-   "d": "2026-11-27"
-  },
-  {
-   "s": "Resmî Gazete",
-   "t": "Bazı Kamu İktisadi Teşebbüslerine Ait Kadro ve Pozisyonların İptali ve İhdası Hakkında Karar (Karar: 2026/414)",
-   "u": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261128-18.pdf",
-   "d": "2026-11-27"
   },
   {
    "s": "İlan.gov.tr (Akademik)",
@@ -592,30 +580,6 @@
    "s": "İlan.gov.tr (Akademik)",
    "t": "GAZİANTEP İSLAM BİLİM VE TEKNOLOJİ ÜNİVERSİTESİ REKTÖRLÜĞÜ — Gaziantep İslam Bilim ve Teknoloji Üniversitesi Öğretim Üyesi Alım İlanı",
    "u": "https://www.ilan.gov.tr/ilan/2293815/kamu-akademik-personel-akademik-personel-alimlari-gaziantep-islam-bilim-ve-teknoloji-universitesi-ogretim-uyesi-alim-ilani",
-   "d": "2026-11-20"
-  },
-  {
-   "s": "İlan.gov.tr (Akademik)",
-   "t": "SAĞLIK BİLİMLERİ ÜNİVERSİTESİ REKTÖRLÜĞÜ — Sağlık Bilimleri Üniversitesi İptal ve Düzeltme İlanı",
-   "u": "https://www.ilan.gov.tr/ilan/2293768/kamu-akademik-personel-akademik-personel-alimlari-saglik-bilimleri-universitesi-iptal-ve-duzeltme-ilani",
-   "d": "2026-11-20"
-  },
-  {
-   "s": "İlan.gov.tr (Akademik)",
-   "t": "FENERBAHÇE ÜNİVERSİTESİ REKTÖRLÜĞÜ — Fenerbahçe Üniversitesi Öğretim Elemanı Alım İlanı",
-   "u": "https://www.ilan.gov.tr/ilan/2293761/kamu-akademik-personel-akademik-personel-alimlari-fenerbahce-universitesi-ogretim-elemani-alim-ilani",
-   "d": "2026-11-20"
-  },
-  {
-   "s": "İlan.gov.tr (Akademik)",
-   "t": "FENERBAHÇE ÜNİVERSİTESİ REKTÖRLÜĞÜ — Fenerbahçe Üniversitesi Öğretim Üyesi Alım İlanı",
-   "u": "https://www.ilan.gov.tr/ilan/2293740/kamu-akademik-personel-akademik-personel-alimlari-fenerbahce-universitesi-ogretim-uyesi-alim-ilani",
-   "d": "2026-11-20"
-  },
-  {
-   "s": "İlan.gov.tr (Kamu)",
-   "t": "AKDENİZ ÜNİVERSİTESİ REKTÖRLÜĞÜ — Akdeniz Üniversitesi Sürekli İşçi Alım İlanı",
-   "u": "https://www.ilan.gov.tr/ilan/2293735/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-akdeniz-universitesi-surekli-isci-alim-ilani",
    "d": "2026-11-20"
   },
   {
