@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T18:41:50.577633Z",
+ "updated": "2026-11-29T21:41:24.036154Z",
  "sources": [
   {
    "name": "Belediye / Yerel Yönetim",
@@ -33,17 +33,17 @@
    "name": "İlan.gov.tr (Kamu)",
    "url": "https://www.ilan.gov.tr/ilan/kategori/8/kamu-akademik-personel",
    "ok": true,
-   "count": 48,
+   "count": 47,
    "error": "",
-   "pages": "12,0,12,12,12,12,12,12,12,12,7,0,0"
+   "pages": "12,0,12,12,12,12,12,12,12,12,5,0,0"
   },
   {
    "name": "İlan.gov.tr (Akademik)",
    "url": "https://www.ilan.gov.tr/ilan/kategori/8/kamu-akademik-personel",
    "ok": true,
-   "count": 67,
+   "count": 66,
    "error": "",
-   "pages": "12,0,12,12,12,12,12,12,12,12,7,0,0"
+   "pages": "12,0,12,12,12,12,12,12,12,12,5,0,0"
   },
   {
    "name": "Kariyer Kapısı",
@@ -518,12 +518,6 @@
   },
   {
    "s": "İlan.gov.tr (Akademik)",
-   "t": "İSTANBUL BEYKENT ÜNİVERSİTESİ REKTÖRLÜĞÜ — İstanbul Beykent Üniversitesi Rektörlüğünden Öğretim Üyesi Alım İlanı",
-   "u": "https://www.ilan.gov.tr/ilan/2295532/kamu-akademik-personel-akademik-personel-alimlari-istanbul-beykent-universitesi-rektorlugunden-ogretim-uyesi-alim-ilani",
-   "d": "2026-11-20"
-  },
-  {
-   "s": "İlan.gov.tr (Akademik)",
    "t": "ATATÜRK ÜNİVERSİTESİ REKTÖRLÜĞÜ — Atatürk Üniversitesi (Düzeltme İlanı)",
    "u": "https://www.ilan.gov.tr/ilan/2295326/kamu-akademik-personel-akademik-personel-alimlari-ataturk-universitesi-duzeltme-ilani-",
    "d": "2026-11-20"
@@ -688,12 +682,6 @@
    "s": "İlan.gov.tr (Kamu)",
    "t": "ELEŞKİRT BELEDİYE BAŞKANLIĞI — Eleşkirt Belediye Başkanlığı İtfaiye Eri Alım İlanı",
    "u": "https://www.ilan.gov.tr/ilan/2279181/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-eleskirt-belediye-baskanligi-itfaiye-eri-alim-ilani",
-   "d": "2026-11-20"
-  },
-  {
-   "s": "İlan.gov.tr (Kamu)",
-   "t": "KOCAELİ BÜYÜKŞEHİR BELEDİYESİ İSU GENEL MÜDÜRLÜĞÜ — Müfettiş Yardımcılığı Giriş Sınavı Duyurusu",
-   "u": "https://www.ilan.gov.tr/ilan/2276025/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-mufettis-yardimciligi-giris-sinavi-duyurusu",
    "d": "2026-11-20"
   },
   {
