@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T18:59:19.848070Z",
+ "updated": "2026-11-30T21:51:04.023527Z",
  "sources": [
   {
    "name": "Belediye / Yerel Yönetim",
@@ -33,17 +33,17 @@
    "name": "İlan.gov.tr (Kamu)",
    "url": "https://www.ilan.gov.tr/ilan/kategori/8/kamu-akademik-personel",
    "ok": true,
-   "count": 61,
+   "count": 58,
    "error": "",
-   "pages": "12,0,12,12,12,12,12,12,12,12,12,12,12,5,0"
+   "pages": "12,0,12,12,12,12,12,12,12,12,12,12,6,0,0"
   },
   {
    "name": "İlan.gov.tr (Akademik)",
    "url": "https://www.ilan.gov.tr/ilan/kategori/8/kamu-akademik-personel",
    "ok": true,
-   "count": 88,
+   "count": 80,
    "error": "",
-   "pages": "12,0,12,12,12,12,12,12,12,12,12,12,12,5,0"
+   "pages": "12,0,12,12,12,12,12,12,12,12,12,12,6,0,0"
   },
   {
    "name": "Kariyer Kapısı",
@@ -286,12 +286,6 @@
    "s": "İlan.gov.tr (Akademik)",
    "t": "NİĞDE ÖMER HALİSDEMİR ÜNİVERSİTESİ REKTÖRLÜĞÜ — İptal İlanı (Niğde Ömer Halisdemir Üniversitesi Rektörlüğü)",
    "u": "https://www.ilan.gov.tr/ilan/2307832/kamu-akademik-personel-akademik-personel-alimlari-iptal-ilani-nigde-omer-halisdemir-universitesi-rektorlugu-",
-   "d": "2026-11-30"
-  },
-  {
-   "s": "İlan.gov.tr (Akademik)",
-   "t": "GAZİANTEP İSLAM BİLİM VE TEKNOLOJİ ÜNİVERSİTESİ REKTÖRLÜĞÜ — İptal İlanı (Gaziantep İslam Bilim ve Teknoloji Üniversitesi Rektörlüğü)",
-   "u": "https://www.ilan.gov.tr/ilan/2307831/kamu-akademik-personel-akademik-personel-alimlari-iptal-ilani-gaziantep-islam-bilim-ve-teknoloji-universitesi-rektorlugu-",
    "d": "2026-11-30"
   },
   {
@@ -770,30 +764,6 @@
   },
   {
    "s": "İlan.gov.tr (Akademik)",
-   "t": "SÜLEYMAN DEMİREL ÜNİVERSİTESİ REKTÖRLÜĞÜ — Süleyman Demirel Üniversitesi Öğretim Üyesi Alım İlanı",
-   "u": "https://www.ilan.gov.tr/ilan/2293884/kamu-akademik-personel-akademik-personel-alimlari-suleyman-demirel-universitesi-ogretim-uyesi-alim-ilani",
-   "d": "2026-11-20"
-  },
-  {
-   "s": "İlan.gov.tr (Akademik)",
-   "t": "RECEP TAYYİP ERDOĞAN ÜNİVERSİTESİ REKTÖRLÜĞÜ — Recep Tayyip Erdoğan Üniversitesi Öğretim Elemanı Alım İlanı",
-   "u": "https://www.ilan.gov.tr/ilan/2293869/kamu-akademik-personel-akademik-personel-alimlari-recep-tayyip-erdogan-universitesi-ogretim-elemani-alim-ilani",
-   "d": "2026-11-20"
-  },
-  {
-   "s": "İlan.gov.tr (Akademik)",
-   "t": "GEBZE TEKNİK ÜNİVERSİTESİ REKTÖRLÜĞÜ — Gebze Teknik Üniversitesi Öğretim Elemanı Alım İlanı",
-   "u": "https://www.ilan.gov.tr/ilan/2293833/kamu-akademik-personel-akademik-personel-alimlari-gebze-teknik-universitesi-ogretim-elemani-alim-ilani",
-   "d": "2026-11-20"
-  },
-  {
-   "s": "İlan.gov.tr (Akademik)",
-   "t": "GAZİANTEP İSLAM BİLİM VE TEKNOLOJİ ÜNİVERSİTESİ REKTÖRLÜĞÜ — Gaziantep İslam Bilim ve Teknoloji Üniversitesi Öğretim Üyesi Alım İlanı",
-   "u": "https://www.ilan.gov.tr/ilan/2293815/kamu-akademik-personel-akademik-personel-alimlari-gaziantep-islam-bilim-ve-teknoloji-universitesi-ogretim-uyesi-alim-ilani",
-   "d": "2026-11-20"
-  },
-  {
-   "s": "İlan.gov.tr (Akademik)",
    "t": "İSTANBUL GALATA ÜNİVERSİTESİ REKTÖRLÜĞÜ — Galata Üniversitesi Rektörlüğü Öğretim Elemanı Alım İlanı",
    "u": "https://www.ilan.gov.tr/ilan/2293631/kamu-akademik-personel-akademik-personel-alimlari-galata-universitesi-rektorlugu-ogretim-elemani-alim-ilani",
    "d": "2026-11-20"
@@ -805,45 +775,9 @@
    "d": "2026-11-20"
   },
   {
-   "s": "İlan.gov.tr (Akademik)",
-   "t": "ERZURUM TEKNİK ÜNİVERSİTESİ REKTÖRLÜĞÜ — Erzurum Teknik Üniversitesi Rektörlüğü Öğretim Elemanı Alım İlanı",
-   "u": "https://www.ilan.gov.tr/ilan/2292715/kamu-akademik-personel-akademik-personel-alimlari-erzurum-teknik-universitesi-rektorlugu-ogretim-elemani-alim-ilani",
-   "d": "2026-11-20"
-  },
-  {
    "s": "İlan.gov.tr (Kamu)",
    "t": "DİCLE KALKINMA AJANSI GENEL SEKRETERLİĞİ — Dicle Kalkınma Ajansı Personel Alım İlanı",
    "u": "https://www.ilan.gov.tr/ilan/2292490/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-dicle-kalkinma-ajansi-personel-alim-ilani",
-   "d": "2026-11-20"
-  },
-  {
-   "s": "İlan.gov.tr (Akademik)",
-   "t": "BİRUNİ ÜNİVERSİTESİ REKTÖRLÜĞÜ — Biruni Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı",
-   "u": "https://www.ilan.gov.tr/ilan/2292392/kamu-akademik-personel-akademik-personel-alimlari-biruni-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
-   "d": "2026-11-20"
-  },
-  {
-   "s": "İlan.gov.tr (Akademik)",
-   "t": "ATATÜRK ÜNİVERSİTESİ REKTÖRLÜĞÜ — Atatürk Üniversitesi Rektörlüğünden Öğretim Üyesi Alım İlanı",
-   "u": "https://www.ilan.gov.tr/ilan/2292344/kamu-akademik-personel-akademik-personel-alimlari-ataturk-universitesi-rektorlugunden-ogretim-uyesi-alim-ilani",
-   "d": "2026-11-20"
-  },
-  {
-   "s": "İlan.gov.tr (Kamu)",
-   "t": "ANADOLU ÜNİVERSİTESİ REKTÖRLÜĞÜ — Anadolu Üniversitesi Rektörlüğü Sözleşmeli Personel Alım İlanı",
-   "u": "https://www.ilan.gov.tr/ilan/2292309/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-anadolu-universitesi-rektorlugu-sozlesmeli-personel-alim-ilani",
-   "d": "2026-11-20"
-  },
-  {
-   "s": "İlan.gov.tr (Kamu)",
-   "t": "T.C. İÇİŞLERİ BAKANLIĞI AFET VE ACİL DURUM YÖNETİMİ BAŞKANLIĞI — Afet ve Acil Durum Yönetimi Başkanlığı Denetçi Yardımcısı Giriş Sınavı İlanı",
-   "u": "https://www.ilan.gov.tr/ilan/2292280/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-afet-ve-acil-durum-yonetimi-baskanligi-denetci-yardimcisi-giris-sinavi-ilani",
-   "d": "2026-11-20"
-  },
-  {
-   "s": "İlan.gov.tr (Kamu)",
-   "t": "T.C. İÇİŞLERİ BAKANLIĞI AFET VE ACİL DURUM YÖNETİMİ BAŞKANLIĞI — Afet ve Acil Durum Yönetimi Başkanlığı Uzman Yardımcısı Giriş Sınavı İlanı",
-   "u": "https://www.ilan.gov.tr/ilan/2292235/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-afet-ve-acil-durum-yonetimi-baskanligi-uzman-yardimcisi-giris-sinavi-ilani",
    "d": "2026-11-20"
   },
   {
