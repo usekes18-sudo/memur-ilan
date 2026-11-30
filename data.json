@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T07:18:46.162690Z",
+ "updated": "2026-11-30T10:13:57.134789Z",
  "sources": [
   {
    "name": "Belediye / Yerel Yönetim",
@@ -33,17 +33,17 @@
    "name": "İlan.gov.tr (Kamu)",
    "url": "https://www.ilan.gov.tr/ilan/kategori/8/kamu-akademik-personel",
    "ok": true,
-   "count": 57,
+   "count": 59,
    "error": "",
-   "pages": "12,0,12,12,12,12,12,12,12,12,12,12,0,0"
+   "pages": "12,0,12,12,12,12,12,12,12,12,12,12,12,3,0"
   },
   {
    "name": "İlan.gov.tr (Akademik)",
    "url": "https://www.ilan.gov.tr/ilan/kategori/8/kamu-akademik-personel",
    "ok": true,
-   "count": 75,
+   "count": 88,
    "error": "",
-   "pages": "12,0,12,12,12,12,12,12,12,12,12,12,0,0"
+   "pages": "12,0,12,12,12,12,12,12,12,12,12,12,12,3,0"
   },
   {
    "name": "Kariyer Kapısı",
@@ -95,6 +95,96 @@
    "t": "18 EKİ Türkiye İş Kurumu Genel Müdürlüğü Sözleşmeli Bilişim Personeli Alımı İlanı",
    "u": "https://www.iskur.gov.tr/duyurular/turkiye-is-kurumu-genel-mudurlugu-sozlesmeli-bilisim-personeli-alimi-ilani-1/",
    "d": "2026-11-20"
+  },
+  {
+   "s": "İlan.gov.tr (Akademik)",
+   "t": "BURDUR MEHMET AKİF ERSOY ÜNİVERSİTESİ REKTÖRLÜĞÜ — Burdur Mehmet Akif Ersoy Üniversitesi Rektörlüğünden Öğretim Elemanı Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2308111/kamu-akademik-personel-akademik-personel-alimlari-burdur%C2%A0mehmet%C2%A0akif%C2%A0ersoy%C2%A0universitesi%C2%A0rektorlugunden-ogretim-elemani-alim-ilani",
+   "d": "2026-11-30"
+  },
+  {
+   "s": "İlan.gov.tr (Kamu)",
+   "t": "BANDIRMA ONYEDİ EYLÜL ÜNİVERSİTESİ REKTÖRLÜĞÜ — Bandırma Onyedi Eylül Üniversitesi Rektörlüğünden Sözleşmeli Personel Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2308098/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-bandirma%C2%A0onyedi%C2%A0eylul%C2%A0universitesi%C2%A0rektorlugunden-sozlesmeli-personel-alim-ilani",
+   "d": "2026-11-30"
+  },
+  {
+   "s": "İlan.gov.tr (Kamu)",
+   "t": "TÜRK-ALMAN ÜNİVERSİTESİ REKTÖRLÜĞÜ — Türk-Alman Üniversitesi Rektörlüğünden Sözleşmeli Bilişim Personeli Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2308078/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-turk-alman%C2%A0universitesi%C2%A0rektorlugunden-sozlesmeli-bilisim-personeli-alim-ilani",
+   "d": "2026-11-30"
+  },
+  {
+   "s": "İlan.gov.tr (Akademik)",
+   "t": "NUH NACİ YAZGAN ÜNİVERSİTESİ REKTÖRLÜĞÜ — Nuh Naci Yazgan Üniversitesi Rektörlüğünden Öğretim Üyesi Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2308046/kamu-akademik-personel-akademik-personel-alimlari-nuh%C2%A0naci%C2%A0yazgan%C2%A0universitesi%C2%A0rektorlugunden-ogretim-uyesi-alim-ilani",
+   "d": "2026-11-30"
+  },
+  {
+   "s": "İlan.gov.tr (Akademik)",
+   "t": "NUH NACİ YAZGAN ÜNİVERSİTESİ REKTÖRLÜĞÜ — Nuh Naci Yazgan Üniversitesi Rektörlüğünden Öğretim Görevlisi Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2308019/kamu-akademik-personel-akademik-personel-alimlari-nuh%C2%A0naci%C2%A0yazgan%C2%A0universitesi%C2%A0rektorlugunden-ogretim-gorevlisi-alim-ilani",
+   "d": "2026-11-30"
+  },
+  {
+   "s": "İlan.gov.tr (Akademik)",
+   "t": "NUH NACİ YAZGAN ÜNİVERSİTESİ REKTÖRLÜĞÜ — Nuh Naci Yazgan Üniversitesi Rektörlüğünden Öğretim Üyesi Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2308011/kamu-akademik-personel-akademik-personel-alimlari-nuh%C2%A0naci%C2%A0yazgan%C2%A0universitesi%C2%A0rektorlugunden-ogretim-uyesi-alim-ilani",
+   "d": "2026-11-30"
+  },
+  {
+   "s": "İlan.gov.tr (Akademik)",
+   "t": "İSTİKLAL BİLİM VE TEKNOLOJİ ÜNİVERSİTESİ — İstiklal Bilim ve Teknoloji Üniversitesi Rektörlüğünden Öğretim Üyesi Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2308001/kamu-akademik-personel-akademik-personel-alimlari-istiklal%C2%A0bilim%C2%A0ve%C2%A0teknoloji%C2%A0universitesi%C2%A0rektorlugunden-ogretim-uyesi-alim-ilani",
+   "d": "2026-11-30"
+  },
+  {
+   "s": "İlan.gov.tr (Akademik)",
+   "t": "KONYA TEKNİK ÜNİVERSİTESİ REKTÖRLÜĞÜ — Konya Teknik Üniversitesi Rektörlüğünden Öğretim Üyesi Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2307986/kamu-akademik-personel-akademik-personel-alimlari-konya%C2%A0teknik%C2%A0universitesi%C2%A0rektorlugunden-ogretim-uyesi-alim-ilani",
+   "d": "2026-11-30"
+  },
+  {
+   "s": "İlan.gov.tr (Akademik)",
+   "t": "ANKARA MÜZİK VE GÜZEL SANATLAR ÜNİVERSİTESİ REKTÖRLÜĞÜ — Ankara Müzik ve Güzel Sanatlar Üniversitesi Rektörlüğünden Öğretim Üyesi Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2307985/kamu-akademik-personel-akademik-personel-alimlari-ankara%C2%A0muzik%C2%A0ve%C2%A0guzel%C2%A0sanatlar%C2%A0universitesi%C2%A0rektorlugunden-ogretim-uyesi-alim-ilani",
+   "d": "2026-11-30"
+  },
+  {
+   "s": "İlan.gov.tr (Akademik)",
+   "t": "ORDU ÜNİVERSİTESİ REKTÖRLÜĞÜ — Ordu Üniversitesi Rektörlüğünden Öğretim Üyesi Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2307930/kamu-akademik-personel-akademik-personel-alimlari-ordu%C2%A0universitesi%C2%A0rektorlugunden-ogretim-uyesi-alim-ilani",
+   "d": "2026-11-30"
+  },
+  {
+   "s": "İlan.gov.tr (Akademik)",
+   "t": "ORDU ÜNİVERSİTESİ REKTÖRLÜĞÜ — Ordu Üniversitesi Rektörlüğünden Öğretim Elemanı Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2307925/kamu-akademik-personel-akademik-personel-alimlari-ordu%C2%A0universitesi%C2%A0rektorlugunden-ogretim-elemani-alim-ilani",
+   "d": "2026-11-30"
+  },
+  {
+   "s": "İlan.gov.tr (Akademik)",
+   "t": "SAĞLIK BİLİMLERİ ÜNİVERSİTESİ REKTÖRLÜĞÜ — Sağlık Bilimleri Üniversitesi Rektörlüğünden Öğretim Üyesi Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2307920/kamu-akademik-personel-akademik-personel-alimlari-saglik%C2%A0bilimleri%C2%A0universitesi%C2%A0rektorlugunden-ogretim-uyesi-alim-ilani",
+   "d": "2026-11-30"
+  },
+  {
+   "s": "İlan.gov.tr (Akademik)",
+   "t": "KÜTAHYA SAĞLIK BİLİMLERİ ÜNİVERSİTESİ REKTÖRLÜĞÜ — Kütahya Sağlık Bilimleri Üniversitesi Rektörlüğünden Öğretim Elemanı Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2307904/kamu-akademik-personel-akademik-personel-alimlari-kutahya%C2%A0saglik%C2%A0bilimleri%C2%A0universitesi%C2%A0rektorlugunden-ogretim-elemani-alim-ilani",
+   "d": "2026-11-30"
+  },
+  {
+   "s": "İlan.gov.tr (Akademik)",
+   "t": "KÜTAHYA SAĞLIK BİLİMLERİ ÜNİVERSİTESİ REKTÖRLÜĞÜ — Kütahya Sağlık Bilimleri Üniversitesi Rektörlüğünden Öğretim Üyesi Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2307888/kamu-akademik-personel-akademik-personel-alimlari-kutahya%C2%A0saglik%C2%A0bilimleri%C2%A0universitesi%C2%A0rektorlugunden-ogretim-uyesi-alim-ilani",
+   "d": "2026-11-30"
+  },
+  {
+   "s": "İlan.gov.tr (Akademik)",
+   "t": "İSTANBUL TEKNİK ÜNİVERSİTESİ REKTÖRLÜĞÜ — İstanbul Teknik Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2307887/kamu-akademik-personel-akademik-personel-alimlari-istanbul-teknik-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
+   "d": "2026-11-30"
   },
   {
    "s": "İlan.gov.tr (Kamu)",
