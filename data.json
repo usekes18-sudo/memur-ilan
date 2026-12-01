@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T04:52:49.932299Z",
+ "updated": "2026-12-01T08:14:34.434202Z",
  "sources": [
   {
    "name": "Belediye / Yerel Yönetim",
@@ -33,17 +33,17 @@
    "name": "İlan.gov.tr (Kamu)",
    "url": "https://www.ilan.gov.tr/ilan/kategori/8/kamu-akademik-personel",
    "ok": true,
-   "count": 58,
+   "count": 61,
    "error": "",
-   "pages": "12,0,12,12,12,12,12,12,12,12,12,12,6,0,0"
+   "pages": "12,0,12,12,12,12,12,12,12,12,12,12,12,1,0"
   },
   {
    "name": "İlan.gov.tr (Akademik)",
    "url": "https://www.ilan.gov.tr/ilan/kategori/8/kamu-akademik-personel",
    "ok": true,
-   "count": 80,
+   "count": 84,
    "error": "",
-   "pages": "12,0,12,12,12,12,12,12,12,12,12,12,6,0,0"
+   "pages": "12,0,12,12,12,12,12,12,12,12,12,12,12,1,0"
   },
   {
    "name": "Kariyer Kapısı",
@@ -95,6 +95,48 @@
    "t": "18 EKİ Türkiye İş Kurumu Genel Müdürlüğü Sözleşmeli Bilişim Personeli Alımı İlanı",
    "u": "https://www.iskur.gov.tr/duyurular/turkiye-is-kurumu-genel-mudurlugu-sozlesmeli-bilisim-personeli-alimi-ilani-1/",
    "d": "2026-11-20"
+  },
+  {
+   "s": "İlan.gov.tr (Kamu)",
+   "t": "SANAYİ VE TEKNOLOJİ BAKANLIĞI SANAYİ BÖLGELERİ GENEL MÜDÜRLÜĞÜ — Bireysel Danışmanlık Hizmeti Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2307838/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-bireysel-danismanlik-hizmeti-alim-ilani",
+   "d": "2026-12-01"
+  },
+  {
+   "s": "İlan.gov.tr (Kamu)",
+   "t": "TÜRKİYE BİLİMLER AKADEMİSİ BŞK. (TÜBA) — Türkiye Bilimler Akademisi Başkanlığı 2026 Yılı TÜBA Uzmanı Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2309357/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-turkiye-bilimler-akademisi-baskanligi-2026-yili-tuba-uzmani-alim-ilani",
+   "d": "2026-12-01"
+  },
+  {
+   "s": "İlan.gov.tr (Akademik)",
+   "t": "İSTANBUL BİLGİ ÜNİVERSİTESİ REKTÖRLÜĞÜ — İstanbul Bilgi Üniversitesi Rektörlüğü Öğretim Elemanı Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2309338/kamu-akademik-personel-akademik-personel-alimlari-istanbul-bilgi-universitesi-rektorlugu-ogretim-elemani-alim-ilani",
+   "d": "2026-12-01"
+  },
+  {
+   "s": "İlan.gov.tr (Akademik)",
+   "t": "İSTANBUL BİLGİ ÜNİVERSİTESİ REKTÖRLÜĞÜ — İstanbul Bilgi Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2309337/kamu-akademik-personel-akademik-personel-alimlari-istanbul-bilgi-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
+   "d": "2026-12-01"
+  },
+  {
+   "s": "İlan.gov.tr (Akademik)",
+   "t": "İSTANBUL NİŞANTAŞI ÜNİVERSİTESİ REKTÖRLÜĞÜ — Düzeltme İlanı ( İstanbul Nişantaşı Üniversitesi Rektörlüğü )",
+   "u": "https://www.ilan.gov.tr/ilan/2309335/kamu-akademik-personel-akademik-personel-alimlari-duzeltme-ilani-istanbul-nisantasi-universitesi-rektorlugu-",
+   "d": "2026-12-01"
+  },
+  {
+   "s": "İlan.gov.tr (Akademik)",
+   "t": "MİLLİ EĞİTİM BAKANLIĞI — Milli Eğitim Bakanlığı Sözleşmeli Eğitim Personeli Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2309334/kamu-akademik-personel-akademik-personel-alimlari-milli-egitim-bakanligi-sozlesmeli-egitim-personeli-alim-ilani",
+   "d": "2026-12-01"
+  },
+  {
+   "s": "İlan.gov.tr (Kamu)",
+   "t": "TMMOB ORMAN MÜHENDİSLERİ ODASI GENEL MERKEZİ — Türk Mühendis ve Mimar Odaları Birliği Orman Mühendisleri Odasından Serbest Meslek Mensupluğu Sınav İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2309323/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-turk%C2%A0muhendis%C2%A0ve%C2%A0mimar%C2%A0odalari%C2%A0birligi%C2%A0orman%C2%A0muhendisleri%C2%A0odasindan-serbest-meslek-mensuplugu-sinav-ilani",
+   "d": "2026-12-01"
   },
   {
    "s": "İlan.gov.tr (Kamu)",
