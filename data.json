@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T19:51:03.613546Z",
+ "updated": "2026-12-01T22:38:23.116335Z",
  "sources": [
   {
    "name": "Belediye / Yerel Yönetim",
@@ -33,17 +33,17 @@
    "name": "İlan.gov.tr (Kamu)",
    "url": "https://www.ilan.gov.tr/ilan/kategori/8/kamu-akademik-personel",
    "ok": true,
-   "count": 61,
+   "count": 59,
    "error": "",
-   "pages": "12,0,12,12,12,12,12,12,12,12,12,12,12,1,0"
+   "pages": "12,0,12,12,12,12,12,12,12,12,12,12,9,0,0"
   },
   {
    "name": "İlan.gov.tr (Akademik)",
    "url": "https://www.ilan.gov.tr/ilan/kategori/8/kamu-akademik-personel",
    "ok": true,
-   "count": 84,
+   "count": 82,
    "error": "",
-   "pages": "12,0,12,12,12,12,12,12,12,12,12,12,12,1,0"
+   "pages": "12,0,12,12,12,12,12,12,12,12,12,12,9,0,0"
   },
   {
    "name": "Kariyer Kapısı",
@@ -800,24 +800,6 @@
   },
   {
    "s": "İlan.gov.tr (Kamu)",
-   "t": "HAZİNE KONTROLÖRLERİ KURULU BAŞKANLIĞI — Hazine ve Maliye Bakanlığı Hazine Kontrolörleri Kurulu Başkanlığı (Düzeltme İlanı)",
-   "u": "https://www.ilan.gov.tr/ilan/2294232/kamu-akademik-personel-yuksek-ogretim-ve-egitim-ilanlari-hazine-ve-maliye-bakanligi-hazine%C2%A0kontrolorleri%C2%A0kurulu%C2%A0baskanligi-duzeltme-ilani-",
-   "d": "2026-11-20"
-  },
-  {
-   "s": "İlan.gov.tr (Akademik)",
-   "t": "İSTANBUL GALATA ÜNİVERSİTESİ REKTÖRLÜĞÜ — Galata Üniversitesi Rektörlüğü Öğretim Elemanı Alım İlanı",
-   "u": "https://www.ilan.gov.tr/ilan/2293631/kamu-akademik-personel-akademik-personel-alimlari-galata-universitesi-rektorlugu-ogretim-elemani-alim-ilani",
-   "d": "2026-11-20"
-  },
-  {
-   "s": "İlan.gov.tr (Akademik)",
-   "t": "İSTANBUL GALATA ÜNİVERSİTESİ REKTÖRLÜĞÜ — Galata Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı",
-   "u": "https://www.ilan.gov.tr/ilan/2293626/kamu-akademik-personel-akademik-personel-alimlari-galata-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
-   "d": "2026-11-20"
-  },
-  {
-   "s": "İlan.gov.tr (Kamu)",
    "t": "DİCLE KALKINMA AJANSI GENEL SEKRETERLİĞİ — Dicle Kalkınma Ajansı Personel Alım İlanı",
    "u": "https://www.ilan.gov.tr/ilan/2292490/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-dicle-kalkinma-ajansi-personel-alim-ilani",
    "d": "2026-11-20"
@@ -886,12 +868,6 @@
    "s": "İlan.gov.tr (Kamu)",
    "t": "KÜLTÜR VE TURİZM BAKANLIĞI TÜRKİYE TURİZM TANITIM VE GELİŞTİRME AJANSI — Kültür ve Turizm Bakanlığı Türkiye Turizm Tanıtım ve Geliştirme Ajansından Personel Alım İlanı",
    "u": "https://www.ilan.gov.tr/ilan/2275940/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-kultur%C2%A0ve%C2%A0turizm%C2%A0bakanligi%C2%A0turkiye%C2%A0turizm%C2%A0tanitim%C2%A0ve%C2%A0gelistirme%C2%A0ajansindan-personel-alim-ilani",
-   "d": "2026-11-20"
-  },
-  {
-   "s": "İlan.gov.tr (Kamu)",
-   "t": "YILDIZ TEKNİK ÜNİVERSİTESİ REKTÖRLÜĞÜ — Yıldız Teknik Üniversitesi Rektörlüğü Sözleşmeli Bilişim Personeli Alım İlanı",
-   "u": "https://www.ilan.gov.tr/ilan/2274524/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-yildiz-teknik-universitesi-rektorlugu-sozlesmeli-bilisim-personeli-alim-ilani",
    "d": "2026-11-20"
   },
   {
