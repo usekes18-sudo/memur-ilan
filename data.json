@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T08:08:51.322306Z",
+ "updated": "2026-12-02T11:11:19.009253Z",
  "sources": [
   {
    "name": "Belediye / Yerel Yönetim",
@@ -33,9 +33,9 @@
    "name": "İlan.gov.tr (Kamu)",
    "url": "https://www.ilan.gov.tr/ilan/kategori/8/kamu-akademik-personel",
    "ok": true,
-   "count": 60,
+   "count": 61,
    "error": "",
-   "pages": "12,0,12,12,12,12,12,12,12,12,12,12,12,5,0"
+   "pages": "12,0,12,12,12,12,12,12,12,12,12,12,12,6,0"
   },
   {
    "name": "İlan.gov.tr (Akademik)",
@@ -43,7 +43,7 @@
    "ok": true,
    "count": 89,
    "error": "",
-   "pages": "12,0,12,12,12,12,12,12,12,12,12,12,12,5,0"
+   "pages": "12,0,12,12,12,12,12,12,12,12,12,12,12,6,0"
   },
   {
    "name": "Kariyer Kapısı",
@@ -100,6 +100,12 @@
    "s": "İlan.gov.tr (Akademik)",
    "t": "ACIBADEM MEHMET ALİ AYDINLAR ÜNİVERSİTESİ REKTÖRLÜĞÜ — Acıbadem Mehmet Ali Aydınlar Üniversitesi (İptal İlanı)",
    "u": "https://www.ilan.gov.tr/ilan/2311090/kamu-akademik-personel-akademik-personel-alimlari-acibadem-mehmet-ali-aydinlar-universitesi-iptal-ilani-",
+   "d": "2026-12-02"
+  },
+  {
+   "s": "İlan.gov.tr (Kamu)",
+   "t": "İSTANBUL SU VE KANALİZASYON İDARESİ GENEL MÜDÜRLÜĞÜ (İSKİ) — Müfettiş Yardımcısı Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2308661/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-mufettis-yardimcisi-alim-ilani",
    "d": "2026-12-02"
   },
   {
