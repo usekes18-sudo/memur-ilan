@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T19:51:23.526116Z",
+ "updated": "2026-12-02T22:43:26.545514Z",
  "sources": [
   {
    "name": "Belediye / Yerel Yönetim",
@@ -25,25 +25,25 @@
   {
    "name": "Resmî Gazete",
    "url": "https://www.resmigazete.gov.tr/",
-   "ok": false,
-   "count": 0,
-   "error": "bugün uygun başlık yok"
+   "ok": true,
+   "count": 1,
+   "error": ""
   },
   {
    "name": "İlan.gov.tr (Kamu)",
    "url": "https://www.ilan.gov.tr/ilan/kategori/8/kamu-akademik-personel",
    "ok": true,
-   "count": 64,
+   "count": 63,
    "error": "",
-   "pages": "12,0,12,12,12,12,12,12,12,12,12,12,12,9,0"
+   "pages": "12,0,12,12,12,12,12,12,12,12,12,12,12,2,0"
   },
   {
    "name": "İlan.gov.tr (Akademik)",
    "url": "https://www.ilan.gov.tr/ilan/kategori/8/kamu-akademik-personel",
    "ok": true,
-   "count": 89,
+   "count": 83,
    "error": "",
-   "pages": "12,0,12,12,12,12,12,12,12,12,12,12,12,9,0"
+   "pages": "12,0,12,12,12,12,12,12,12,12,12,12,12,2,0"
   },
   {
    "name": "Kariyer Kapısı",
@@ -95,6 +95,12 @@
    "t": "18 EKİ Türkiye İş Kurumu Genel Müdürlüğü Sözleşmeli Bilişim Personeli Alımı İlanı",
    "u": "https://www.iskur.gov.tr/duyurular/turkiye-is-kurumu-genel-mudurlugu-sozlesmeli-bilisim-personeli-alimi-ilani-1/",
    "d": "2026-11-20"
+  },
+  {
+   "s": "Resmî Gazete",
+   "t": "Demiroğlu Bilim Üniversitesi Lisansüstü Eğitim-Öğretim ve Sınav Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
+   "u": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261203-1.htm",
+   "d": "2026-12-02"
   },
   {
    "s": "İlan.gov.tr (Kamu)",
@@ -824,12 +830,6 @@
   },
   {
    "s": "İlan.gov.tr (Akademik)",
-   "t": "BAYBURT ÜNİVERSİTESİ REKTÖRLÜĞÜ — Düzeltme İlanı (Bayburt Üniversitesi Rektörlüğü)",
-   "u": "https://www.ilan.gov.tr/ilan/2296719/kamu-akademik-personel-akademik-personel-alimlari-duzeltme-ilani-bayburt-universitesi-rektorlugu-",
-   "d": "2026-11-20"
-  },
-  {
-   "s": "İlan.gov.tr (Akademik)",
    "t": "İSTANBUL ATLAS ÜNİVERSİTESİ REKTÖRLÜĞÜ — Atlas Üniversitesi Rektörlüğü Öğretim Elemanı Alım İlanı",
    "u": "https://www.ilan.gov.tr/ilan/2296717/kamu-akademik-personel-akademik-personel-alimlari-atlas-universitesi-rektorlugu-ogretim-elemani-alim-ilani",
    "d": "2026-11-20"
@@ -838,36 +838,6 @@
    "s": "İlan.gov.tr (Akademik)",
    "t": "İSTANBUL ATLAS ÜNİVERSİTESİ REKTÖRLÜĞÜ — Atlas Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı",
    "u": "https://www.ilan.gov.tr/ilan/2296715/kamu-akademik-personel-akademik-personel-alimlari-atlas-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
-   "d": "2026-11-20"
-  },
-  {
-   "s": "İlan.gov.tr (Akademik)",
-   "t": "ATATÜRK ÜNİVERSİTESİ REKTÖRLÜĞÜ — Atatürk Üniversitesi (Düzeltme İlanı)",
-   "u": "https://www.ilan.gov.tr/ilan/2295326/kamu-akademik-personel-akademik-personel-alimlari-ataturk-universitesi-duzeltme-ilani-",
-   "d": "2026-11-20"
-  },
-  {
-   "s": "İlan.gov.tr (Akademik)",
-   "t": "BAYBURT ÜNİVERSİTESİ REKTÖRLÜĞÜ — Bayburt Üniversitesi Öğretim Elemanı Alım İlanı",
-   "u": "https://www.ilan.gov.tr/ilan/2295260/kamu-akademik-personel-akademik-personel-alimlari-bayburt-universitesi-ogretim-elemani-alim-ilani",
-   "d": "2026-11-20"
-  },
-  {
-   "s": "İlan.gov.tr (Akademik)",
-   "t": "BAYBURT ÜNİVERSİTESİ REKTÖRLÜĞÜ — Bayburt Üniversitesi Öğretim Üyesi Alım İlanı",
-   "u": "https://www.ilan.gov.tr/ilan/2295253/kamu-akademik-personel-akademik-personel-alimlari-bayburt-universitesi-ogretim-uyesi-alim-ilani",
-   "d": "2026-11-20"
-  },
-  {
-   "s": "İlan.gov.tr (Akademik)",
-   "t": "BURDUR M.AKİF ERSOY ÜNİVERSİTESİ REKTÖRLÜĞÜ — Mehmet Akif Ersoy Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı",
-   "u": "https://www.ilan.gov.tr/ilan/2295227/kamu-akademik-personel-akademik-personel-alimlari-mehmet-akif-ersoy-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
-   "d": "2026-11-20"
-  },
-  {
-   "s": "İlan.gov.tr (Akademik)",
-   "t": "BİLECİK ŞEYH EDEBALİ ÜNİVERSİTESİ REKTÖRLÜĞÜ — Bilecik Şeyh Edebali Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı",
-   "u": "https://www.ilan.gov.tr/ilan/2295214/kamu-akademik-personel-akademik-personel-alimlari-bilecik-seyh-edebali-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
    "d": "2026-11-20"
   },
   {
@@ -958,12 +928,6 @@
    "s": "İlan.gov.tr (Kamu)",
    "t": "DOĞU KARADENİZ KALKINMA AJANSI GENEL SEKRETERLİĞİ (DOKA) — Doğu Karadeniz Kalkınma Ajansından (DOKA) Personel Alım İlanı",
    "u": "https://www.ilan.gov.tr/ilan/2274511/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-dogu%C2%A0karadeniz%C2%A0kalkinma%C2%A0ajansindan%C2%A0-doka-personel-alim-ilani",
-   "d": "2026-11-20"
-  },
-  {
-   "s": "İlan.gov.tr (Kamu)",
-   "t": "ASARCIK BELEDİYE BAŞKANLIĞI — Asarcık Belediye Başkanlığı Memur Alım İlanı",
-   "u": "https://www.ilan.gov.tr/ilan/2272749/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-asarcik-belediye-baskanligi-memur-alim-ilani",
    "d": "2026-11-20"
   },
   {
