@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T05:03:14.474488Z",
+ "updated": "2026-12-03T08:14:23.361922Z",
  "sources": [
   {
    "name": "Belediye / Yerel Yönetim",
@@ -33,17 +33,17 @@
    "name": "İlan.gov.tr (Kamu)",
    "url": "https://www.ilan.gov.tr/ilan/kategori/8/kamu-akademik-personel",
    "ok": true,
-   "count": 62,
+   "count": 66,
    "error": "",
-   "pages": "12,0,12,12,12,12,12,12,12,12,12,12,12,1,0"
+   "pages": "12,0,12,12,12,12,12,12,12,12,12,12,12,12,7"
   },
   {
    "name": "İlan.gov.tr (Akademik)",
    "url": "https://www.ilan.gov.tr/ilan/kategori/8/kamu-akademik-personel",
    "ok": true,
-   "count": 83,
+   "count": 97,
    "error": "",
-   "pages": "12,0,12,12,12,12,12,12,12,12,12,12,12,1,0"
+   "pages": "12,0,12,12,12,12,12,12,12,12,12,12,12,12,7"
   },
   {
    "name": "Kariyer Kapısı",
@@ -101,6 +101,114 @@
    "t": "Demiroğlu Bilim Üniversitesi Lisansüstü Eğitim-Öğretim ve Sınav Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
    "u": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261203-1.htm",
    "d": "2026-12-02"
+  },
+  {
+   "s": "İlan.gov.tr (Akademik)",
+   "t": "UŞAK ÜNİVERSİTESİ REKTÖRLÜĞÜ — Düzeltme İlanı (Uşak Üniversitesi Rektörlüğü)",
+   "u": "https://www.ilan.gov.tr/ilan/2312531/kamu-akademik-personel-akademik-personel-alimlari-duzeltme-ilani-usak-universitesi-rektorlugu-",
+   "d": "2026-12-03"
+  },
+  {
+   "s": "İlan.gov.tr (Akademik)",
+   "t": "UŞAK ÜNİVERSİTESİ REKTÖRLÜĞÜ — Düzeltme İlanı (Uşak Üniversitesi Rektörlüğü)",
+   "u": "https://www.ilan.gov.tr/ilan/2312525/kamu-akademik-personel-akademik-personel-alimlari-duzeltme-ilani-usak-universitesi-rektorlugu-",
+   "d": "2026-12-03"
+  },
+  {
+   "s": "İlan.gov.tr (Kamu)",
+   "t": "KARAYOLLARI GENEL MÜDÜRLÜĞÜ — Karayolları Genel Müdürlüğü Sözleşmeli Personel Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2312517/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-karayollari-genel-mudurlugu-sozlesmeli-personel-alim-ilani",
+   "d": "2026-12-03"
+  },
+  {
+   "s": "İlan.gov.tr (Akademik)",
+   "t": "MERSİN ÜNİVERSİTESİ REKTÖRLÜĞÜ — Mersin Üniversitesi Rektörlüğünden Öğretim Üyesi Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2312500/kamu-akademik-personel-akademik-personel-alimlari-mersin%C2%A0universitesi%C2%A0rektorlugunden-ogretim-uyesi-alim-ilani",
+   "d": "2026-12-03"
+  },
+  {
+   "s": "İlan.gov.tr (Kamu)",
+   "t": "SANAYİ VE TEKNOLOJİ BAKANLIĞI SANAYİ BÖLGELERİ GENEL MÜDÜRLÜĞÜ — Bireysel danışmanlık hizmeti alınacaktır",
+   "u": "https://www.ilan.gov.tr/ilan/2309962/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-bireysel-danismanlik-hizmeti-alinacaktir",
+   "d": "2026-12-03"
+  },
+  {
+   "s": "İlan.gov.tr (Akademik)",
+   "t": "TOBB EKONOMİ VE TEKNOLOJİ ÜNİVERSİTESİ (ETÜ) REKTÖRLÜĞÜ — TOBB Ekonomi ve Teknoloji Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2312496/kamu-akademik-personel-akademik-personel-alimlari-tobb-ekonomi-ve-teknoloji-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
+   "d": "2026-12-03"
+  },
+  {
+   "s": "İlan.gov.tr (Akademik)",
+   "t": "MERSİN ÜNİVERSİTESİ REKTÖRLÜĞÜ — Mersin Üniversitesi Rektörlüğünden Öğretim Elemanı Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2312495/kamu-akademik-personel-akademik-personel-alimlari-mersin%C2%A0universitesi%C2%A0rektorlugunden-ogretim-elemani-alim-ilani",
+   "d": "2026-12-03"
+  },
+  {
+   "s": "İlan.gov.tr (Akademik)",
+   "t": "BANDIRMA ONYEDİ EYLÜL ÜNİVERSİTESİ REKTÖRLÜĞÜ — Bandırma Onyedi Eylül Üniversitesi Rektörlüğü Öğretim Elemanı Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2312494/kamu-akademik-personel-akademik-personel-alimlari-bandirma-onyedi-eylul-universitesi-rektorlugu-ogretim-elemani-alim-ilani",
+   "d": "2026-12-03"
+  },
+  {
+   "s": "İlan.gov.tr (Akademik)",
+   "t": "BANDIRMA ONYEDİ EYLÜL ÜNİVERSİTESİ REKTÖRLÜĞÜ — Bandırma Onyedi Eylül Üniversitesi Öğretim Üyesi Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2312491/kamu-akademik-personel-akademik-personel-alimlari-bandirma-onyedi-eylul-universitesi-ogretim-uyesi-alim-ilani",
+   "d": "2026-12-03"
+  },
+  {
+   "s": "İlan.gov.tr (Akademik)",
+   "t": "İSTANBUL MEDENİYET ÜNİVERSİTESİ REKTÖRLÜĞÜ — İstanbul Medeniyet Üniversitesi Rektörlüğünden Akademik Personel Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2312490/kamu-akademik-personel-akademik-personel-alimlari-istanbul%C2%A0medeniyet%C2%A0universitesi%C2%A0rektorlugunden-akademik-personel-alim-ilani",
+   "d": "2026-12-03"
+  },
+  {
+   "s": "İlan.gov.tr (Kamu)",
+   "t": "BERGAMA BELEDİYE BAŞKANLIĞI — Düzeltme İlanı (İzmir İli Bergama Belediye Başkanlığı)",
+   "u": "https://www.ilan.gov.tr/ilan/2312484/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-duzeltme-ilani-izmir-ili-bergama-belediye-baskanligi-",
+   "d": "2026-12-03"
+  },
+  {
+   "s": "İlan.gov.tr (Kamu)",
+   "t": "MUCUR BELEDİYE BAŞKANLIĞI — Kırşehir İli Mucur Belediye Başkanlığından Memur Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2312483/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-kirsehir%C2%A0ili%C2%A0mucur%C2%A0belediye%C2%A0baskanligindan-memur-alim-ilani",
+   "d": "2026-12-03"
+  },
+  {
+   "s": "İlan.gov.tr (Akademik)",
+   "t": "BARTIN ÜNİVERSİTESİ REKTÖRLÜĞÜ — İptal İlanı (Bartın Üniversitesi Rektörlüğü)",
+   "u": "https://www.ilan.gov.tr/ilan/2312480/kamu-akademik-personel-akademik-personel-alimlari-iptal-ilani-bartin-universitesi-rektorlugu-",
+   "d": "2026-12-03"
+  },
+  {
+   "s": "İlan.gov.tr (Akademik)",
+   "t": "ANKARA HACI BAYRAM VELİ ÜNİVERSİTESİ REKTÖRLÜĞÜ — Ankara Hacı Bayram Veli Üniversitesi Rektörlüğü Öğretim Elemanı Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2312479/kamu-akademik-personel-akademik-personel-alimlari-ankara-haci-bayram-veli-universitesi-rektorlugu-ogretim-elemani-alim-ilani",
+   "d": "2026-12-03"
+  },
+  {
+   "s": "İlan.gov.tr (Akademik)",
+   "t": "İSTANBUL GEDİK ÜNİVERSİTESİ REKTÖRLÜĞÜ — İstanbul Gedik Üniversitesi Rektörlüğünden Öğretim Üyesi Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2312475/kamu-akademik-personel-akademik-personel-alimlari-istanbul%C2%A0gedik%C2%A0universitesi%C2%A0rektorlugunden-ogretim-uyesi-alim-ilani",
+   "d": "2026-12-03"
+  },
+  {
+   "s": "İlan.gov.tr (Akademik)",
+   "t": "ANKARA ÜNİVERSİTESİ REKTÖRLÜĞÜ — İptal İlanı (Ankara Üniversitesi Rektörlüğü)",
+   "u": "https://www.ilan.gov.tr/ilan/2312464/kamu-akademik-personel-akademik-personel-alimlari-iptal-ilani-ankara-universitesi-rektorlugu-",
+   "d": "2026-12-03"
+  },
+  {
+   "s": "İlan.gov.tr (Akademik)",
+   "t": "İSTANBUL GEDİK ÜNİVERSİTESİ REKTÖRLÜĞÜ — İstanbul Gedik Üniversitesi Rektörlüğünden Öğretim Elemanı Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2312463/kamu-akademik-personel-akademik-personel-alimlari-istanbul%C2%A0gedik%C2%A0universitesi%C2%A0rektorlugunden-ogretim-elemani-alim-ilani",
+   "d": "2026-12-03"
+  },
+  {
+   "s": "İlan.gov.tr (Akademik)",
+   "t": "ANKARA BİLİM ÜNİVERSİTESİ REKTÖRLÜĞÜ — Ankara Bilim Üniversitesi Rektörlüğü Akademik Personel Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2312461/kamu-akademik-personel-akademik-personel-alimlari-ankara-bilim-universitesi-rektorlugu-akademik-personel-alim-ilani",
+   "d": "2026-12-03"
   },
   {
    "s": "İlan.gov.tr (Kamu)",
