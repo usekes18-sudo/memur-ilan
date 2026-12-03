@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T19:50:26.657852Z",
+ "updated": "2026-12-03T22:42:08.840477Z",
  "sources": [
   {
    "name": "Belediye / Yerel Yönetim",
@@ -33,17 +33,17 @@
    "name": "İlan.gov.tr (Kamu)",
    "url": "https://www.ilan.gov.tr/ilan/kategori/8/kamu-akademik-personel",
    "ok": true,
-   "count": 66,
+   "count": 63,
    "error": "",
-   "pages": "12,0,12,12,12,12,12,12,12,12,12,12,12,12,7"
+   "pages": "12,0,12,12,12,12,12,12,12,12,12,12,12,12,0"
   },
   {
    "name": "İlan.gov.tr (Akademik)",
    "url": "https://www.ilan.gov.tr/ilan/kategori/8/kamu-akademik-personel",
    "ok": true,
-   "count": 97,
+   "count": 93,
    "error": "",
-   "pages": "12,0,12,12,12,12,12,12,12,12,12,12,12,12,7"
+   "pages": "12,0,12,12,12,12,12,12,12,12,12,12,12,12,0"
   },
   {
    "name": "Kariyer Kapısı",
@@ -98,9 +98,9 @@
   },
   {
    "s": "Resmî Gazete",
-   "t": "Demiroğlu Bilim Üniversitesi Lisansüstü Eğitim-Öğretim ve Sınav Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
-   "u": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261203-1.htm",
-   "d": "2026-12-02"
+   "t": "Hâkimler ve Savcılar Kuruluna Ait Atama Kararları",
+   "u": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-1.pdf",
+   "d": "2026-12-03"
   },
   {
    "s": "İlan.gov.tr (Akademik)",
@@ -589,12 +589,6 @@
    "d": "2026-11-26"
   },
   {
-   "s": "İlan.gov.tr (Akademik)",
-   "t": "SAKARYA ÜNİVERSİTESİ REKTÖRLÜĞÜ — İptal İlanı (Sakarya Üniversitesi Rektörlüğü)",
-   "u": "https://www.ilan.gov.tr/ilan/2304230/kamu-akademik-personel-akademik-personel-alimlari-iptal-ilani-sakarya-universitesi-rektorlugu-",
-   "d": "2026-11-26"
-  },
-  {
    "s": "İlan.gov.tr (Kamu)",
    "t": "ÖZBURUN BELEDİYE BAŞKANLIĞI — Özburun Belediye Başkanlığı Sürekli İşçi Alım İlanı",
    "u": "https://www.ilan.gov.tr/ilan/2304217/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-ozburun-belediye-baskanligi-surekli-isci-alim-ilani",
@@ -628,12 +622,6 @@
    "s": "İlan.gov.tr (Akademik)",
    "t": "İSTANBUL BEYKENT ÜNİVERSİTESİ REKTÖRLÜĞÜ — İstanbul Beykent Üniversitesi Rektörlüğünden Öğretim Üyesi Alım İlanı",
    "u": "https://www.ilan.gov.tr/ilan/2304209/kamu-akademik-personel-akademik-personel-alimlari-istanbul%C2%A0beykent%C2%A0universitesi%C2%A0rektorlugunden-ogretim-uyesi-alim-ilani",
-   "d": "2026-11-26"
-  },
-  {
-   "s": "İlan.gov.tr (Akademik)",
-   "t": "KARAMANOĞLU MEHMETBEY ÜNİVERSİTESİ REKTÖRLÜĞÜ — İptal İlanı (Karamanoğlu Mehmetbey Üniversitesi Rektörlüğü)",
-   "u": "https://www.ilan.gov.tr/ilan/2304206/kamu-akademik-personel-akademik-personel-alimlari-iptal-ilani-karamanoglu-mehmetbey-universitesi-rektorlugu-",
    "d": "2026-11-26"
   },
   {
@@ -902,32 +890,8 @@
   },
   {
    "s": "İlan.gov.tr (Kamu)",
-   "t": "SOSYAL GÜVENLİK KURUMU BAŞKANLIĞI — Sosyal Güvenlik Kurumu Başkanlığı Müfettiş Yardımcılığı Giriş Sınavı İlanı",
-   "u": "https://www.ilan.gov.tr/ilan/2296809/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-sosyal-guvenlik-kurumu-baskanligi-mufettis-yardimciligi-giris-sinavi-ilani",
-   "d": "2026-11-20"
-  },
-  {
-   "s": "İlan.gov.tr (Akademik)",
-   "t": "İSTANBUL MEDİPOL ÜNİVERSİTESİ REKTÖRLÜĞÜ — İstanbul Medipol Üniversitesi Öğretim Üyesi Alım İlanı",
-   "u": "https://www.ilan.gov.tr/ilan/2296783/kamu-akademik-personel-akademik-personel-alimlari-istanbul-medipol-universitesi-ogretim-uyesi-alim-ilani",
-   "d": "2026-11-20"
-  },
-  {
-   "s": "İlan.gov.tr (Kamu)",
    "t": "İÇİŞLERİ BAKANLIĞI — İçişleri Bakanlığı Kaymakam Adaylığı Sınav İlanı",
    "u": "https://www.ilan.gov.tr/ilan/2293975/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-icisleri-bakanligi-kaymakam-adayligi-sinav-ilani",
-   "d": "2026-11-20"
-  },
-  {
-   "s": "İlan.gov.tr (Kamu)",
-   "t": "MUDURNU BELEDİYE BAŞKANLIĞI — Bolu İli Mudurnu Belediye Başkanlığı Sözleşmeli Personel Alım İlanı",
-   "u": "https://www.ilan.gov.tr/ilan/2296742/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-bolu-ili-mudurnu-belediye-baskanligi-sozlesmeli-personel-alim-ilani",
-   "d": "2026-11-20"
-  },
-  {
-   "s": "İlan.gov.tr (Akademik)",
-   "t": "BİLECİK ŞEYH EDEBALİ ÜNİVERSİTESİ REKTÖRLÜĞÜ — Bilecik Şeyh Edebali Üniversitesi Rektörlüğü Öğretim Elemanı Alım İlanı",
-   "u": "https://www.ilan.gov.tr/ilan/2296737/kamu-akademik-personel-akademik-personel-alimlari-bilecik-seyh-edebali-universitesi-rektorlugu-ogretim-elemani-alim-ilani",
    "d": "2026-11-20"
   },
   {
@@ -1054,12 +1018,6 @@
    "s": "İlan.gov.tr (Kamu)",
    "t": "DOĞANYOL BELEDİYE BAŞKANLIĞI — Doğanyol Belediye Başkanlığı Sözleşmeli Personel Alım İlanı",
    "u": "https://www.ilan.gov.tr/ilan/2263556/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-doganyol-belediye-baskanligi-sozlesmeli-personel-alim-ilani",
-   "d": "2026-11-20"
-  },
-  {
-   "s": "İlan.gov.tr (Kamu)",
-   "t": "ORTA ANADOLU KALKINMA AJANSI GENEL SEKRETERLİĞİ — Orta Anadolu Kalkınma Ajansından Personel Alım İlanı",
-   "u": "https://www.ilan.gov.tr/ilan/2261343/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-orta-anadolu-kalkinma-ajansindan-personel-alim-ilani",
    "d": "2026-11-20"
   },
   {
