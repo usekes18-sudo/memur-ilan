@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T04:33:36.433228Z",
+ "updated": "2026-12-04T07:03:14.737940Z",
  "sources": [
   {
    "name": "Belediye / Yerel Yönetim",
@@ -33,17 +33,17 @@
    "name": "İlan.gov.tr (Kamu)",
    "url": "https://www.ilan.gov.tr/ilan/kategori/8/kamu-akademik-personel",
    "ok": true,
-   "count": 63,
+   "count": 64,
    "error": "",
-   "pages": "12,0,12,12,12,12,12,12,12,12,12,12,12,12,0"
+   "pages": "12,0,12,12,12,12,12,12,12,12,11,12,12,12,5"
   },
   {
    "name": "İlan.gov.tr (Akademik)",
    "url": "https://www.ilan.gov.tr/ilan/kategori/8/kamu-akademik-personel",
    "ok": true,
-   "count": 93,
+   "count": 96,
    "error": "",
-   "pages": "12,0,12,12,12,12,12,12,12,12,12,12,12,12,0"
+   "pages": "12,0,12,12,12,12,12,12,12,12,11,12,12,12,5"
   },
   {
    "name": "Kariyer Kapısı",
@@ -101,6 +101,30 @@
    "t": "Hâkimler ve Savcılar Kuruluna Ait Atama Kararları",
    "u": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-1.pdf",
    "d": "2026-12-03"
+  },
+  {
+   "s": "İlan.gov.tr (Akademik)",
+   "t": "BATMAN ÜNİVERSİTESİ REKTÖRLÜĞÜ — Batman Üniversitesi Rektörlüğünden Öğretim Üyesi Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2314172/kamu-akademik-personel-akademik-personel-alimlari-batman%C2%A0universitesi%C2%A0rektorlugunden-ogretim-uyesi-alim-ilani",
+   "d": "2026-12-04"
+  },
+  {
+   "s": "İlan.gov.tr (Kamu)",
+   "t": "KUZEY ANADOLU KALKINMA AJANSI — Kuzey Anadolu Kalkınma Ajansı Personel Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2314171/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-kuzey-anadolu-kalkinma-ajansi-personel-alim-ilani",
+   "d": "2026-12-04"
+  },
+  {
+   "s": "İlan.gov.tr (Akademik)",
+   "t": "BAHÇEŞEHİR ÜNİVERSİTESİ REKTÖRLÜĞÜ — Bahçeşehir Üniversitesi Rektörlüğünden Öğretim Üyesi Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2314170/kamu-akademik-personel-akademik-personel-alimlari-bahcesehir-universitesi-rektorlugunden-ogretim-uyesi-alim-ilani",
+   "d": "2026-12-04"
+  },
+  {
+   "s": "İlan.gov.tr (Akademik)",
+   "t": "KARADENİZ TEKNİK ÜNİVERSİTESİ REKTÖRLÜĞÜ — Karadeniz Teknik Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2314151/kamu-akademik-personel-akademik-personel-alimlari-karadeniz-teknik-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
+   "d": "2026-12-04"
   },
   {
    "s": "İlan.gov.tr (Akademik)",
