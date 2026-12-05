@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T18:44:38.645806Z",
+ "updated": "2026-12-05T21:42:37.799024Z",
  "sources": [
   {
    "name": "Belediye / Yerel Yönetim",
@@ -33,17 +33,17 @@
    "name": "İlan.gov.tr (Kamu)",
    "url": "https://www.ilan.gov.tr/ilan/kategori/8/kamu-akademik-personel",
    "ok": true,
-   "count": 59,
+   "count": 58,
    "error": "",
-   "pages": "12,0,12,12,12,12,12,12,12,12,12,12,11,0"
+   "pages": "12,0,12,12,12,12,12,12,12,12,12,12,9,0"
   },
   {
    "name": "İlan.gov.tr (Akademik)",
    "url": "https://www.ilan.gov.tr/ilan/kategori/8/kamu-akademik-personel",
    "ok": true,
-   "count": 84,
+   "count": 83,
    "error": "",
-   "pages": "12,0,12,12,12,12,12,12,12,12,12,12,11,0"
+   "pages": "12,0,12,12,12,12,12,12,12,12,12,12,9,0"
   },
   {
    "name": "Kariyer Kapısı",
@@ -98,9 +98,9 @@
   },
   {
    "s": "Resmî Gazete",
-   "t": "Bayburt-Gümüşhane Havalimanı Üstyapı Tesisleri ve Müteferrik İşler İnşaatı İşi Kapsamında, Havalimanı girişinin D052 Bayburt-Erzincan Devlet Yolu Üzerinden Sağlanabilmesi İçin Devlet Yolu ile Havalimanı Yerleşkesi Arasında Bağlantı Yolu Yapılması Amacıyla Bazı Taşınmazların Ulaştırma ve Altyapı Bakanlığı (Altyapı Yatırımları Genel Müdürlüğü) Tarafından Acele Kamulaştırılması Hakkında Karar (Karar Sayısı: 12091)",
-   "u": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261205-5.pdf",
-   "d": "2026-12-04"
+   "t": "Osmaniye Korkut Ata Üniversitesi Lisansüstü Eğitim ve Öğretim Yönetmeliği",
+   "u": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261206-2.htm",
+   "d": "2026-12-05"
   },
   {
    "s": "İlan.gov.tr (Kamu)",
@@ -566,12 +566,6 @@
   },
   {
    "s": "İlan.gov.tr (Akademik)",
-   "t": "NİĞDE ÖMER HALİSDEMİR ÜNİVERSİTESİ REKTÖRLÜĞÜ — İptal İlanı (Niğde Ömer Halisdemir Üniversitesi Rektörlüğü)",
-   "u": "https://www.ilan.gov.tr/ilan/2307832/kamu-akademik-personel-akademik-personel-alimlari-iptal-ilani-nigde-omer-halisdemir-universitesi-rektorlugu-",
-   "d": "2026-11-30"
-  },
-  {
-   "s": "İlan.gov.tr (Akademik)",
    "t": "FENERBAHÇE ÜNİVERSİTESİ REKTÖRLÜĞÜ — Fenerbahçe Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı",
    "u": "https://www.ilan.gov.tr/ilan/2307824/kamu-akademik-personel-akademik-personel-alimlari-fenerbahce-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
    "d": "2026-11-30"
@@ -850,12 +844,6 @@
    "s": "İlan.gov.tr (Kamu)",
    "t": "ADALET BAKANLIĞI ADLİ TIP KURUMU — Adalet Bakanlığı Adli Tıp Kurumu Başkanlığı Sözleşmeli Personel Alım İlanı",
    "u": "https://www.ilan.gov.tr/ilan/2298310/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-adalet-bakanligi-adli-tip-kurumu-baskanligi-sozlesmeli-personel-alim-ilani",
-   "d": "2026-11-20"
-  },
-  {
-   "s": "İlan.gov.tr (Kamu)",
-   "t": "BARTIN ÜNİVERSİTESİ REKTÖRLÜĞÜ — Bartın Üniversitesi Rektörlüğü Sözleşmeli Personel Alım İlanı",
-   "u": "https://www.ilan.gov.tr/ilan/2298125/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-bartin-universitesi-rektorlugu-sozlesmeli-personel-alim-ilani",
    "d": "2026-11-20"
   },
   {
