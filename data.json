@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T10:09:55.757742Z",
+ "updated": "2026-12-07T13:02:26.766303Z",
  "sources": [
   {
    "name": "Belediye / Yerel Yönetim",
@@ -50,7 +50,7 @@
    "url": "https://kariyerkapisi.gov.tr/isealim",
    "ok": false,
    "count": 0,
-   "error": "GetIseAlimPage isteği hiç gitmedi"
+   "error": "Page.goto: Timeout 45000ms exceeded."
   }
  ],
  "items": [
