@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T19:00:58.869312Z",
+ "updated": "2026-12-07T21:52:49.542189Z",
  "sources": [
   {
    "name": "Belediye / Yerel Yönetim",
@@ -25,25 +25,25 @@
   {
    "name": "Resmî Gazete",
    "url": "https://www.resmigazete.gov.tr/",
-   "ok": false,
-   "count": 0,
-   "error": "bugün uygun başlık yok"
+   "ok": true,
+   "count": 1,
+   "error": ""
   },
   {
    "name": "İlan.gov.tr (Kamu)",
    "url": "https://www.ilan.gov.tr/ilan/kategori/8/kamu-akademik-personel",
    "ok": true,
-   "count": 62,
+   "count": 56,
    "error": "",
-   "pages": "12,0,12,12,12,12,12,12,12,12,12,12,12,10,0"
+   "pages": "12,0,12,12,12,12,12,12,12,12,12,12,8,0"
   },
   {
    "name": "İlan.gov.tr (Akademik)",
    "url": "https://www.ilan.gov.tr/ilan/kategori/8/kamu-akademik-personel",
    "ok": true,
-   "count": 92,
+   "count": 84,
    "error": "",
-   "pages": "12,0,12,12,12,12,12,12,12,12,12,12,12,10,0"
+   "pages": "12,0,12,12,12,12,12,12,12,12,12,12,8,0"
   },
   {
    "name": "Kariyer Kapısı",
@@ -95,6 +95,12 @@
    "t": "18 EKİ Türkiye İş Kurumu Genel Müdürlüğü Sözleşmeli Bilişim Personeli Alımı İlanı",
    "u": "https://www.iskur.gov.tr/duyurular/turkiye-is-kurumu-genel-mudurlugu-sozlesmeli-bilisim-personeli-alimi-ilani-1/",
    "d": "2026-11-20"
+  },
+  {
+   "s": "Resmî Gazete",
+   "t": "Eskişehir Osmangazi Üniversitesi Lisansüstü Eğitim ve Öğretim Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
+   "u": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261208-1.htm",
+   "d": "2026-12-07"
   },
   {
    "s": "İlan.gov.tr (Kamu)",
@@ -359,24 +365,6 @@
    "t": "ANKARA BİLİM ÜNİVERSİTESİ REKTÖRLÜĞÜ — Ankara Bilim Üniversitesi Rektörlüğü Akademik Personel Alım İlanı",
    "u": "https://www.ilan.gov.tr/ilan/2312461/kamu-akademik-personel-akademik-personel-alimlari-ankara-bilim-universitesi-rektorlugu-akademik-personel-alim-ilani",
    "d": "2026-12-03"
-  },
-  {
-   "s": "İlan.gov.tr (Kamu)",
-   "t": "ET VE SÜT KURUMU GENEL MÜDÜRLÜĞÜ — Et ve Süt Kurumu Genel Müdürlüğünden Sürekli İşçi Alım İlanı",
-   "u": "https://www.ilan.gov.tr/ilan/2311977/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-et-ve-sut-kurumu-genel-mudurlugunden-surekli-isci-alim-ilani",
-   "d": "2026-12-02"
-  },
-  {
-   "s": "İlan.gov.tr (Kamu)",
-   "t": "ET VE SÜT KURUMU GENEL MÜDÜRLÜĞÜ — Et ve Süt Kurumu Genel Müdürlüğünden Engelli Personel Alım İlanı",
-   "u": "https://www.ilan.gov.tr/ilan/2311967/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-et-ve-sut-kurumu-genel-mudurlugunden-engelli-personel-alim-ilani",
-   "d": "2026-12-02"
-  },
-  {
-   "s": "İlan.gov.tr (Kamu)",
-   "t": "ET VE SÜT KURUMU GENEL MÜDÜRLÜĞÜ — Et ve Süt Kurumu Genel Müdürlüğünden Eski Hükümlü İşçi Alım İlanı",
-   "u": "https://www.ilan.gov.tr/ilan/2311902/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-et-ve-sut-kurumu-genel-mudurlugunden-eski-hukumlu-isci-alim-ilani",
-   "d": "2026-12-02"
   },
   {
    "s": "İlan.gov.tr (Akademik)",
@@ -764,20 +752,8 @@
   },
   {
    "s": "İlan.gov.tr (Akademik)",
-   "t": "DÜZCE ÜNİVERSİTESİ REKTÖRLÜĞÜ — Düzeltme İlanı (Düzce Üniversitesi Rektörlüğünden)",
-   "u": "https://www.ilan.gov.tr/ilan/2304204/kamu-akademik-personel-akademik-personel-alimlari-duzeltme-ilani-duzce%C2%A0universitesi%C2%A0rektorlugunden-",
-   "d": "2026-11-26"
-  },
-  {
-   "s": "İlan.gov.tr (Akademik)",
    "t": "AFYONKARAHİSAR SAĞLIK BİLİMLERİ ÜNİVERSİTESİ REKTÖRLÜĞÜ — Afyonkarahisar Sağlık Bilimleri Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı",
    "u": "https://www.ilan.gov.tr/ilan/2304203/kamu-akademik-personel-akademik-personel-alimlari-afyonkarahisar-saglik-bilimleri-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
-   "d": "2026-11-26"
-  },
-  {
-   "s": "İlan.gov.tr (Akademik)",
-   "t": "DÜZCE ÜNİVERSİTESİ REKTÖRLÜĞÜ — Düzeltme İlanı (Düzce Üniversitesi Rektörlüğünden)",
-   "u": "https://www.ilan.gov.tr/ilan/2304202/kamu-akademik-personel-akademik-personel-alimlari-duzeltme-ilani-duzce%C2%A0universitesi%C2%A0rektorlugunden-",
    "d": "2026-11-26"
   },
   {
@@ -847,12 +823,6 @@
    "d": "2026-11-24"
   },
   {
-   "s": "İlan.gov.tr (Akademik)",
-   "t": "TARSUS ÜNİVERSİTESİ REKTÖRLÜĞÜ — Tarsus Üniversitesi Rektörlüğü Öğretim Görevlisi Alım İlanı",
-   "u": "https://www.ilan.gov.tr/ilan/2299827/kamu-akademik-personel-akademik-personel-alimlari-tarsus-universitesi-rektorlugu-ogretim-gorevlisi-alim-ilani",
-   "d": "2026-11-23"
-  },
-  {
    "s": "İlan.gov.tr (Kamu)",
    "t": "İÇİŞLERİ BAKANLIĞI — İçişleri Bakanlığı 1170 Sözleşmeli Personel Alım İlanı",
    "u": "https://www.ilan.gov.tr/ilan/2299814/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-icisleri-bakanligi-1170-sozlesmeli-personel-alim-ilani",
@@ -872,56 +842,8 @@
   },
   {
    "s": "İlan.gov.tr (Akademik)",
-   "t": "T.C. ANTALYA BELEK ÜNİVERSİTESİ — Antalya Belek Üniversitesi Öğretim Üyesi Dışındaki Kadrolara Personel Alım İlanı",
-   "u": "https://www.ilan.gov.tr/ilan/2299717/kamu-akademik-personel-akademik-personel-alimlari-antalya-belek-universitesi-ogretim-uyesi-disindaki-kadrolara-personel-alim-ilani",
-   "d": "2026-11-23"
-  },
-  {
-   "s": "İlan.gov.tr (Kamu)",
-   "t": "ANKARA YILDIRIM BEYAZIT ÜNİVERSİTESİ REKTÖRLÜĞÜ — Ankara Yıldırım Beyazıt Üniversitesi Sözleşmeli Bilişim Personeli Alım İlanı",
-   "u": "https://www.ilan.gov.tr/ilan/2299686/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-ankara-yildirim-beyazit-universitesi-sozlesmeli-bilisim-personeli-alim-ilani",
-   "d": "2026-11-23"
-  },
-  {
-   "s": "İlan.gov.tr (Akademik)",
    "t": "YOZGAT BOZOK ÜNİVERSİTESİ REKTÖRLÜĞÜ — Yozgat Bozok Üniversitesi Rektörlüğünden Öğretim Üyesi Alım İlanı",
    "u": "https://www.ilan.gov.tr/ilan/2299680/kamu-akademik-personel-akademik-personel-alimlari-yozgat%C2%A0bozok%C2%A0universitesi%C2%A0rektorlugunden-ogretim-uyesi-alim-ilani",
-   "d": "2026-11-23"
-  },
-  {
-   "s": "İlan.gov.tr (Akademik)",
-   "t": "YAŞAR ÜNİVERSİTESİ REKTÖRLÜĞÜ — Yaşar Üniversitesi Rektörlüğünden Öğretim Üyesi Alım İlanı",
-   "u": "https://www.ilan.gov.tr/ilan/2299655/kamu-akademik-personel-akademik-personel-alimlari-yasar%C2%A0universitesi%C2%A0rektorlugunden-ogretim-uyesi-alim-ilani",
-   "d": "2026-11-23"
-  },
-  {
-   "s": "İlan.gov.tr (Kamu)",
-   "t": "(TÜRKAK) TÜRK AKREDİTASYON KURUMU BAŞKANLIĞI — Türk Akreditasyon Kurumundan Sözleşmeli Koruma ve Güvenlik Görevlisi Alım İlanı",
-   "u": "https://www.ilan.gov.tr/ilan/2299654/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-turk%C2%A0akreditasyon%C2%A0kurumundan-sozlesmeli-koruma-ve-guvenlik-gorevlisi-alim-ilani",
-   "d": "2026-11-23"
-  },
-  {
-   "s": "İlan.gov.tr (Akademik)",
-   "t": "KÜTAHYA DUMLUPINAR ÜNİVERSİTESİ REKTÖRLÜĞÜ — Kütahya Dumlupınar Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı",
-   "u": "https://www.ilan.gov.tr/ilan/2299649/kamu-akademik-personel-akademik-personel-alimlari-kutahya-dumlupinar-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
-   "d": "2026-11-23"
-  },
-  {
-   "s": "İlan.gov.tr (Kamu)",
-   "t": "JANDARMA VE SAHİL GÜVENLİK AKADEMİSİ BAŞKANLIĞI — İçişleri Bakanlığı Jandarma ve Sahil Güvenlik Akademisi Başkanlığından Uzman Erbaş Temin İlanı",
-   "u": "https://www.ilan.gov.tr/ilan/2299648/kamu-akademik-personel-askeri-personel-alimlari-icisleri%C2%A0bakanligi%C2%A0jandarma%C2%A0ve%C2%A0sahil%C2%A0guvenlik%C2%A0akademisi%C2%A0baskanligindan-uzman-erbas-temin-ilani",
-   "d": "2026-11-23"
-  },
-  {
-   "s": "İlan.gov.tr (Akademik)",
-   "t": "DÜZCE ÜNİVERSİTESİ REKTÖRLÜĞÜ — Düzce Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı",
-   "u": "https://www.ilan.gov.tr/ilan/2299646/kamu-akademik-personel-akademik-personel-alimlari-duzce-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
-   "d": "2026-11-23"
-  },
-  {
-   "s": "İlan.gov.tr (Akademik)",
-   "t": "DÜZCE ÜNİVERSİTESİ REKTÖRLÜĞÜ — Düzce Üniversitesi Rektörlüğü Öğretim Elemanı Alım İlanı",
-   "u": "https://www.ilan.gov.tr/ilan/2299635/kamu-akademik-personel-akademik-personel-alimlari-duzce-universitesi-rektorlugu-ogretim-elemani-alim-ilani",
    "d": "2026-11-23"
   },
   {
