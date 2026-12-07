@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T04:01:08.720096Z",
+ "updated": "2026-12-07T07:21:54.058029Z",
  "sources": [
   {
    "name": "Belediye / Yerel Yönetim",
@@ -33,17 +33,17 @@
    "name": "İlan.gov.tr (Kamu)",
    "url": "https://www.ilan.gov.tr/ilan/kategori/8/kamu-akademik-personel",
    "ok": true,
-   "count": 56,
+   "count": 62,
    "error": "",
-   "pages": "12,0,12,12,12,12,12,12,12,12,12,12,7,0"
+   "pages": "12,0,12,12,12,12,12,12,12,12,12,12,12,10,0"
   },
   {
    "name": "İlan.gov.tr (Akademik)",
    "url": "https://www.ilan.gov.tr/ilan/kategori/8/kamu-akademik-personel",
    "ok": true,
-   "count": 83,
+   "count": 92,
    "error": "",
-   "pages": "12,0,12,12,12,12,12,12,12,12,12,12,7,0"
+   "pages": "12,0,12,12,12,12,12,12,12,12,12,12,12,10,0"
   },
   {
    "name": "Kariyer Kapısı",
@@ -95,6 +95,96 @@
    "t": "18 EKİ Türkiye İş Kurumu Genel Müdürlüğü Sözleşmeli Bilişim Personeli Alımı İlanı",
    "u": "https://www.iskur.gov.tr/duyurular/turkiye-is-kurumu-genel-mudurlugu-sozlesmeli-bilisim-personeli-alimi-ilani-1/",
    "d": "2026-11-20"
+  },
+  {
+   "s": "İlan.gov.tr (Kamu)",
+   "t": "İSTANBUL ÜNİVERSİTESİ-CERRAHPAŞA REKTÖRLÜĞÜ — T.C. İstanbul Üniversitesi Cerrahpaşa Rektörlüğü Sözleşmeli Personel Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2316219/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-t-c-istanbul-universitesi-cerrahpasa-rektorlugu-sozlesmeli-personel-alim-ilani",
+   "d": "2026-12-07"
+  },
+  {
+   "s": "İlan.gov.tr (Akademik)",
+   "t": "YEDİTEPE ÜNİVERSİTESİ REKTÖRLÜĞÜ — Yeditepe Üniversitesi Rektörlüğünden Öğretim Üyesi Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2316216/kamu-akademik-personel-akademik-personel-alimlari-yeditepe%C2%A0universitesi%C2%A0rektorlugunden-ogretim-uyesi-alim-ilani",
+   "d": "2026-12-07"
+  },
+  {
+   "s": "İlan.gov.tr (Akademik)",
+   "t": "YEDİTEPE ÜNİVERSİTESİ REKTÖRLÜĞÜ — Yeditepe Üniversitesi Rektörlüğünden Öğretim Elemanı Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2316209/kamu-akademik-personel-akademik-personel-alimlari-yeditepe%C2%A0universitesi%C2%A0rektorlugunden-ogretim-elemani-alim-ilani",
+   "d": "2026-12-07"
+  },
+  {
+   "s": "İlan.gov.tr (Akademik)",
+   "t": "KAPADOKYA ÜNİVERSİTESİ REKTÖRLÜĞÜ — Kapadokya Üniversitesi Rektörlüğü Araştırma Görevlisi Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2316208/kamu-akademik-personel-akademik-personel-alimlari-kapadokya-universitesi-rektorlugu-arastirma-gorevlisi-alim-ilani",
+   "d": "2026-12-07"
+  },
+  {
+   "s": "İlan.gov.tr (Akademik)",
+   "t": "AKDENİZ ÜNİVERSİTESİ REKTÖRLÜĞÜ — Akdeniz Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2316203/kamu-akademik-personel-akademik-personel-alimlari-akdeniz-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
+   "d": "2026-12-07"
+  },
+  {
+   "s": "İlan.gov.tr (Kamu)",
+   "t": "MUCUR BELEDİYE BAŞKANLIĞI — Düzeltme İlanı (Mucur Belediye Başkanlığı)",
+   "u": "https://www.ilan.gov.tr/ilan/2316170/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-duzeltme-ilani-mucur-belediye-baskanligi-",
+   "d": "2026-12-07"
+  },
+  {
+   "s": "İlan.gov.tr (Akademik)",
+   "t": "GEBZE TEKNİK ÜNİVERSİTESİ REKTÖRLÜĞÜ — Gebze Teknik Üniversitesi Rektörlüğünden Öğretim Üyesi Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2316166/kamu-akademik-personel-akademik-personel-alimlari-gebze%C2%A0teknik%C2%A0universitesi%C2%A0rektorlugunden-ogretim-uyesi-alim-ilani",
+   "d": "2026-12-07"
+  },
+  {
+   "s": "İlan.gov.tr (Akademik)",
+   "t": "İSTANBUL BEYKENT ÜNİVERSİTESİ REKTÖRLÜĞÜ — İstanbul Beykent Üniversitesi Rektörlüğü Araştırma Görevlisi Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2316169/kamu-akademik-personel-akademik-personel-alimlari-istanbul-beykent-universitesi-rektorlugu-arastirma-gorevlisi-alim-ilani",
+   "d": "2026-12-07"
+  },
+  {
+   "s": "İlan.gov.tr (Akademik)",
+   "t": "İSTANBUL BEYKENT ÜNİVERSİTESİ REKTÖRLÜĞÜ — İstanbul Beykent Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2316165/kamu-akademik-personel-akademik-personel-alimlari-istanbul-beykent-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
+   "d": "2026-12-07"
+  },
+  {
+   "s": "İlan.gov.tr (Kamu)",
+   "t": "GEREDE BELEDİYE BAŞKANLIĞI — Gerede Belediye Başkanlığı Zabıta Memuru Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2316160/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-gerede-belediye-baskanligi-zabita-memuru-alim-ilani",
+   "d": "2026-12-07"
+  },
+  {
+   "s": "İlan.gov.tr (Akademik)",
+   "t": "GEBZE TEKNİK ÜNİVERSİTESİ REKTÖRLÜĞÜ — Gebze Teknik Üniversitesi Rektörlüğünden Öğretim Elemanı Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2316155/kamu-akademik-personel-akademik-personel-alimlari-gebze%C2%A0teknik%C2%A0universitesi%C2%A0rektorlugunden-ogretim-elemani-alim-ilani",
+   "d": "2026-12-07"
+  },
+  {
+   "s": "İlan.gov.tr (Akademik)",
+   "t": "ADANA ALPARSLAN TÜRKEŞ BİLİM VE TEKNOLOJİ ÜNİVERSİTESİ REKTÖRLÜĞÜ — Adana Alparslan Türkeş Bilim ve Teknoloji Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2316154/kamu-akademik-personel-akademik-personel-alimlari-adana-alparslan-turkes-bilim-ve-teknoloji-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
+   "d": "2026-12-07"
+  },
+  {
+   "s": "İlan.gov.tr (Kamu)",
+   "t": "ANKARA KALKINMA AJANSI — Ankara Kalkınma Ajansı Personel Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2316148/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-ankara-kalkinma-ajansi-personel-alim-ilani",
+   "d": "2026-12-07"
+  },
+  {
+   "s": "İlan.gov.tr (Kamu)",
+   "t": "TARIM VE ORMAN BAKANLIĞI — Tarım ve Orman Bakanlığından Uzman Yardımcısı Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2316149/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-tarim%C2%A0ve%C2%A0orman%C2%A0bakanligindan-uzman-yardimcisi-alim-ilani",
+   "d": "2026-12-07"
+  },
+  {
+   "s": "İlan.gov.tr (Kamu)",
+   "t": "KARAYOLLARI GENEL MÜDÜRLÜĞÜ — Karayolları Genel Müdürlüğünden Müfettiş Yardımcısı Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2316143/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-karayollari%C2%A0genel%C2%A0mudurlugunden-mufettis-yardimcisi-alim-ilani",
+   "d": "2026-12-07"
   },
   {
    "s": "İlan.gov.tr (Kamu)",
