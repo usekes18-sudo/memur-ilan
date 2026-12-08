@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T18:54:56.487561Z",
+ "updated": "2026-12-08T21:58:35.458034Z",
  "sources": [
   {
    "name": "Belediye / Yerel Yönetim",
@@ -25,9 +25,9 @@
   {
    "name": "Resmî Gazete",
    "url": "https://www.resmigazete.gov.tr/",
-   "ok": true,
-   "count": 1,
-   "error": ""
+   "ok": false,
+   "count": 0,
+   "error": "bugün uygun başlık yok"
   },
   {
    "name": "İlan.gov.tr (Kamu)",
@@ -35,15 +35,15 @@
    "ok": true,
    "count": 61,
    "error": "",
-   "pages": "12,0,12,12,12,12,12,12,12,12,12,12,12,10,0"
+   "pages": "12,0,12,12,12,12,12,12,12,12,12,12,12,2,0"
   },
   {
    "name": "İlan.gov.tr (Akademik)",
    "url": "https://www.ilan.gov.tr/ilan/kategori/8/kamu-akademik-personel",
    "ok": true,
-   "count": 93,
+   "count": 85,
    "error": "",
-   "pages": "12,0,12,12,12,12,12,12,12,12,12,12,12,10,0"
+   "pages": "12,0,12,12,12,12,12,12,12,12,12,12,12,2,0"
   },
   {
    "name": "Kariyer Kapısı",
@@ -95,12 +95,6 @@
    "t": "18 EKİ Türkiye İş Kurumu Genel Müdürlüğü Sözleşmeli Bilişim Personeli Alımı İlanı",
    "u": "https://www.iskur.gov.tr/duyurular/turkiye-is-kurumu-genel-mudurlugu-sozlesmeli-bilisim-personeli-alimi-ilani-1/",
    "d": "2026-11-20"
-  },
-  {
-   "s": "Resmî Gazete",
-   "t": "Eskişehir Osmangazi Üniversitesi Lisansüstü Eğitim ve Öğretim Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
-   "u": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261208-1.htm",
-   "d": "2026-12-07"
   },
   {
    "s": "İlan.gov.tr (Akademik)",
@@ -529,12 +523,6 @@
    "d": "2026-12-01"
   },
   {
-   "s": "İlan.gov.tr (Akademik)",
-   "t": "İSTANBUL NİŞANTAŞI ÜNİVERSİTESİ REKTÖRLÜĞÜ — Düzeltme İlanı ( İstanbul Nişantaşı Üniversitesi Rektörlüğü )",
-   "u": "https://www.ilan.gov.tr/ilan/2309335/kamu-akademik-personel-akademik-personel-alimlari-duzeltme-ilani-istanbul-nisantasi-universitesi-rektorlugu-",
-   "d": "2026-12-01"
-  },
-  {
    "s": "İlan.gov.tr (Kamu)",
    "t": "TMMOB ORMAN MÜHENDİSLERİ ODASI GENEL MERKEZİ — Türk Mühendis ve Mimar Odaları Birliği Orman Mühendisleri Odasından Serbest Meslek Mensupluğu Sınav İlanı",
    "u": "https://www.ilan.gov.tr/ilan/2309323/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-turk%C2%A0muhendis%C2%A0ve%C2%A0mimar%C2%A0odalari%C2%A0birligi%C2%A0orman%C2%A0muhendisleri%C2%A0odasindan-serbest-meslek-mensuplugu-sinav-ilani",
@@ -871,57 +859,15 @@
    "d": "2026-11-25"
   },
   {
-   "s": "İlan.gov.tr (Akademik)",
-   "t": "MARMARA ÜNİVERSİTESİ REKTÖRLÜĞÜ — Marmara Üniversitesi Öğretim Üyesi Alım İlanı",
-   "u": "https://www.ilan.gov.tr/ilan/2301281/kamu-akademik-personel-akademik-personel-alimlari-marmara-universitesi-ogretim-uyesi-alim-ilani",
-   "d": "2026-11-24"
-  },
-  {
-   "s": "İlan.gov.tr (Akademik)",
-   "t": "MARMARA ÜNİVERSİTESİ REKTÖRLÜĞÜ — Marmara Üniversitesi Öğretim Elemanı Alım İlanı",
-   "u": "https://www.ilan.gov.tr/ilan/2301240/kamu-akademik-personel-akademik-personel-alimlari-marmara-universitesi-ogretim-elemani-alim-ilani",
-   "d": "2026-11-24"
-  },
-  {
-   "s": "İlan.gov.tr (Akademik)",
-   "t": "ÇANAKKALE ONSEKİZ MART ÜNİVERSİTESİ REKTÖRLÜĞÜ — Çanakkale Onsekiz Mart Üniversitesi Rektörlüğünden Öğretim Elemanı Alım İlanı",
-   "u": "https://www.ilan.gov.tr/ilan/2301174/kamu-akademik-personel-akademik-personel-alimlari-canakkale%C2%A0onsekiz%C2%A0mart%C2%A0universitesi%C2%A0rektorlugunden-ogretim-elemani-alim-ilani",
-   "d": "2026-11-24"
-  },
-  {
-   "s": "İlan.gov.tr (Akademik)",
-   "t": "ÇANAKKALE ONSEKİZ MART ÜNİVERSİTESİ REKTÖRLÜĞÜ — Çanakkale Onsekiz Mart Üniversitesi Rektörlüğünden Öğretim Üyesi Alım İlanı",
-   "u": "https://www.ilan.gov.tr/ilan/2301171/kamu-akademik-personel-akademik-personel-alimlari-canakkale%C2%A0onsekiz%C2%A0mart%C2%A0universitesi%C2%A0rektorlugunden-ogretim-uyesi-alim-ilani",
-   "d": "2026-11-24"
-  },
-  {
    "s": "İlan.gov.tr (Kamu)",
    "t": "KÜLTÜR VE TURİZM BAKANLIĞI — Kültür ve Turizm Bakanlığı Kültür ve Turizm Uzman Yardımcılığı Yarışma Sınav İlanı",
    "u": "https://www.ilan.gov.tr/ilan/2301151/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-kultur-ve-turizm-bakanligi-kultur-ve-turizm-uzman-yardimciligi-yarisma-sinav-ilani",
    "d": "2026-11-24"
   },
   {
-   "s": "İlan.gov.tr (Akademik)",
-   "t": "İSTANBUL NİŞANTAŞI ÜNİVERSİTESİ REKTÖRLÜĞÜ — İstanbul Nişantaşı Üniversitesi Rektörlüğü Öğretim Elemanı Alım İlanı",
-   "u": "https://www.ilan.gov.tr/ilan/2301150/kamu-akademik-personel-akademik-personel-alimlari-istanbul-nisantasi-universitesi-rektorlugu-ogretim-elemani-alim-ilani",
-   "d": "2026-11-24"
-  },
-  {
    "s": "İlan.gov.tr (Kamu)",
    "t": "İÇİŞLERİ BAKANLIĞI — İçişleri Bakanlığı 1170 Sözleşmeli Personel Alım İlanı",
    "u": "https://www.ilan.gov.tr/ilan/2299814/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-icisleri-bakanligi-1170-sozlesmeli-personel-alim-ilani",
-   "d": "2026-11-23"
-  },
-  {
-   "s": "İlan.gov.tr (Akademik)",
-   "t": "ÖZYEĞİN ÜNİVERSİTESİ REKTÖRLÜĞÜ — Özyeğin Üniversitesi Rektörlüğü Öğretim Görevlisi Alım İlanı",
-   "u": "https://www.ilan.gov.tr/ilan/2299720/kamu-akademik-personel-akademik-personel-alimlari-ozyegin-universitesi-rektorlugu-ogretim-gorevlisi-alim-ilani",
-   "d": "2026-11-23"
-  },
-  {
-   "s": "İlan.gov.tr (Akademik)",
-   "t": "ÖZYEĞİN ÜNİVERSİTESİ REKTÖRLÜĞÜ — Özyeğin Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı",
-   "u": "https://www.ilan.gov.tr/ilan/2299718/kamu-akademik-personel-akademik-personel-alimlari-ozyegin-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
    "d": "2026-11-23"
   },
   {
