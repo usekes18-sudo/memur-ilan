@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T03:57:17.086517Z",
+ "updated": "2026-12-08T07:05:17.912317Z",
  "sources": [
   {
    "name": "Belediye / Yerel Yönetim",
@@ -33,17 +33,17 @@
    "name": "İlan.gov.tr (Kamu)",
    "url": "https://www.ilan.gov.tr/ilan/kategori/8/kamu-akademik-personel",
    "ok": true,
-   "count": 56,
+   "count": 61,
    "error": "",
-   "pages": "12,0,12,12,12,12,12,12,12,12,12,12,8,0"
+   "pages": "12,0,12,12,12,12,12,12,12,12,12,12,12,9,0"
   },
   {
    "name": "İlan.gov.tr (Akademik)",
    "url": "https://www.ilan.gov.tr/ilan/kategori/8/kamu-akademik-personel",
    "ok": true,
-   "count": 84,
+   "count": 92,
    "error": "",
-   "pages": "12,0,12,12,12,12,12,12,12,12,12,12,8,0"
+   "pages": "12,0,12,12,12,12,12,12,12,12,12,12,12,9,0"
   },
   {
    "name": "Kariyer Kapısı",
@@ -101,6 +101,84 @@
    "t": "Eskişehir Osmangazi Üniversitesi Lisansüstü Eğitim ve Öğretim Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
    "u": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261208-1.htm",
    "d": "2026-12-07"
+  },
+  {
+   "s": "İlan.gov.tr (Kamu)",
+   "t": "TCDD İŞLETMESİ GENEL MÜDÜRLÜĞÜ — TCDD İşletmesi Genel Müdürlüğü Müfettiş Yardımcısı Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2317794/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-tcdd-isletmesi-genel-mudurlugu-mufettis-yardimcisi-alim-ilani",
+   "d": "2026-12-08"
+  },
+  {
+   "s": "İlan.gov.tr (Akademik)",
+   "t": "PİRİ REİS ÜNİVERSİTESİ REKTÖRLÜĞÜ — Piri Reis Üniversitesi Rektörlüğü Akademik Personel alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2317763/kamu-akademik-personel-akademik-personel-alimlari-piri-reis-universitesi-rektorlugu-akademik-personel-alim-ilani",
+   "d": "2026-12-08"
+  },
+  {
+   "s": "İlan.gov.tr (Kamu)",
+   "t": "KÜLTÜR VE TURİZM BAKANLIĞI — Kültür ve Turizm Bakanlığından Sözleşmeli Restoratör Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2317758/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-kultur%C2%A0ve%C2%A0turizm%C2%A0bakanligindan-sozlesmeli-restorator-alim-ilani",
+   "d": "2026-12-08"
+  },
+  {
+   "s": "İlan.gov.tr (Kamu)",
+   "t": "SİVAS BİLİM VE TEKNOLOJİ ÜNİVERSİTESİ REKTÖRLÜĞÜ — Sivas Bilim ve Teknoloji Üniversitesi Rektörlüğü Sözleşmeli Personel Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2317757/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-sivas-bilim-ve-teknoloji-universitesi-rektorlugu-sozlesmeli-personel-alim-ilani",
+   "d": "2026-12-08"
+  },
+  {
+   "s": "İlan.gov.tr (Kamu)",
+   "t": "MUCUR BELEDİYE BAŞKANLIĞI — Personel alım ilanı",
+   "u": "https://www.ilan.gov.tr/ilan/2315317/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-personel-alim-ilani",
+   "d": "2026-12-08"
+  },
+  {
+   "s": "İlan.gov.tr (Akademik)",
+   "t": "İSTİNYE ÜNİVERSİTESİ REKTÖRLÜĞÜ — İstinye Üniversitesi Rektörlüğünden Öğretim Üyesi Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2317750/kamu-akademik-personel-akademik-personel-alimlari-istinye%C2%A0universitesi%C2%A0rektorlugunden-ogretim-uyesi-alim-ilani",
+   "d": "2026-12-08"
+  },
+  {
+   "s": "İlan.gov.tr (Akademik)",
+   "t": "İSTİNYE ÜNİVERSİTESİ REKTÖRLÜĞÜ — İstinye Üniversitesi Rektörlüğünden Öğretim Elemanı Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2317749/kamu-akademik-personel-akademik-personel-alimlari-istinye%C2%A0universitesi%C2%A0rektorlugunden-ogretim-elemani-alim-ilani",
+   "d": "2026-12-08"
+  },
+  {
+   "s": "İlan.gov.tr (Akademik)",
+   "t": "BURSA TEKNİK ÜNİVERSİTESİ REKTÖRLÜĞÜ — Bursa Teknik Üniversitesi Rektörlüğünden Araştırma Görevlisi Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2317746/kamu-akademik-personel-akademik-personel-alimlari-bursa%C2%A0teknik%C2%A0universitesi%C2%A0rektorlugunden-arastirma-gorevlisi-alim-ilani",
+   "d": "2026-12-08"
+  },
+  {
+   "s": "İlan.gov.tr (Akademik)",
+   "t": "KÜTAHYA SAĞLIK BİLİMLERİ ÜNİVERSİTESİ REKTÖRLÜĞÜ — İptal İlanı (Kütahya Sağlık Bilimleri Üniversitesi Rektörlüğü )",
+   "u": "https://www.ilan.gov.tr/ilan/2317744/kamu-akademik-personel-akademik-personel-alimlari-iptal-ilani-kutahya-saglik-bilimleri-universitesi-rektorlugu-",
+   "d": "2026-12-08"
+  },
+  {
+   "s": "İlan.gov.tr (Akademik)",
+   "t": "GİRESUN ÜNİVERSİTESİ REKTÖRLÜĞÜ — İptal İlanı ( Giresun Üniversitesi Rektörlüğü )",
+   "u": "https://www.ilan.gov.tr/ilan/2317743/kamu-akademik-personel-akademik-personel-alimlari-iptal-ilani-giresun-universitesi-rektorlugu-",
+   "d": "2026-12-08"
+  },
+  {
+   "s": "İlan.gov.tr (Akademik)",
+   "t": "BURSA TEKNİK ÜNİVERSİTESİ — Bursa Teknik Üniversitesi Rektörlüğünden Öğretim Üyesi Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2317722/kamu-akademik-personel-akademik-personel-alimlari-bursa%C2%A0teknik%C2%A0universitesi%C2%A0rektorlugunden-ogretim-uyesi-alim-ilani",
+   "d": "2026-12-08"
+  },
+  {
+   "s": "İlan.gov.tr (Kamu)",
+   "t": "ALANYA ALAADDİN KEYKUBAT ÜNİVERSİTESİ REKTÖRLÜĞÜ — Alanya Alaaddin Keykubat Üniversitesi Rektörlüğünden Sözleşmeli Personel Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2317721/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-alanya%C2%A0alaaddin%C2%A0keykubat%C2%A0universitesi%C2%A0rektorlugunden-sozlesmeli-personel-alim-ilani",
+   "d": "2026-12-08"
+  },
+  {
+   "s": "İlan.gov.tr (Akademik)",
+   "t": "MERSİN ÜNİVERSİTESİ REKTÖRLÜĞÜ — Düzeltme İlanı (Mersin Üniversitesi Rektörlüğünden)",
+   "u": "https://www.ilan.gov.tr/ilan/2317707/kamu-akademik-personel-akademik-personel-alimlari-duzeltme-ilani-mersin%C2%A0universitesi%C2%A0rektorlugunden-",
+   "d": "2026-12-08"
   },
   {
    "s": "İlan.gov.tr (Kamu)",
