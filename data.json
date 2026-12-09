@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T04:19:44.931328Z",
+ "updated": "2026-12-09T07:36:01.113386Z",
  "sources": [
   {
    "name": "Belediye / Yerel Yönetim",
@@ -33,17 +33,17 @@
    "name": "İlan.gov.tr (Kamu)",
    "url": "https://www.ilan.gov.tr/ilan/kategori/8/kamu-akademik-personel",
    "ok": true,
-   "count": 61,
+   "count": 64,
    "error": "",
-   "pages": "12,0,12,12,12,12,12,12,12,12,12,12,12,2,0"
+   "pages": "12,0,12,12,12,12,12,12,12,12,12,12,12,9,0"
   },
   {
    "name": "İlan.gov.tr (Akademik)",
    "url": "https://www.ilan.gov.tr/ilan/kategori/8/kamu-akademik-personel",
    "ok": true,
-   "count": 85,
+   "count": 89,
    "error": "",
-   "pages": "12,0,12,12,12,12,12,12,12,12,12,12,12,2,0"
+   "pages": "12,0,12,12,12,12,12,12,12,12,12,12,12,9,0"
   },
   {
    "name": "Kariyer Kapısı",
@@ -95,6 +95,48 @@
    "t": "18 EKİ Türkiye İş Kurumu Genel Müdürlüğü Sözleşmeli Bilişim Personeli Alımı İlanı",
    "u": "https://www.iskur.gov.tr/duyurular/turkiye-is-kurumu-genel-mudurlugu-sozlesmeli-bilisim-personeli-alimi-ilani-1/",
    "d": "2026-11-20"
+  },
+  {
+   "s": "İlan.gov.tr (Kamu)",
+   "t": "MUNZUR ÜNİVERSİTESİ REKTÖRLÜĞÜ — Munzur Üniversitesi Rektörlüğü Sözleşmeli Personel Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2319341/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-munzur-universitesi-rektorlugu-sozlesmeli-personel-alim-ilani",
+   "d": "2026-12-09"
+  },
+  {
+   "s": "İlan.gov.tr (Akademik)",
+   "t": "BİRUNİ ÜNİVERSİTESİ REKTÖRLÜĞÜ — Biruni Üniversitesi Rektörlüğünden Öğretim Üyesi Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2319340/kamu-akademik-personel-akademik-personel-alimlari-biruni%C2%A0universitesi%C2%A0rektorlugunden-ogretim-uyesi-alim-ilani",
+   "d": "2026-12-09"
+  },
+  {
+   "s": "İlan.gov.tr (Kamu)",
+   "t": "T.C. DEVLET DEMİRYOLLARI İŞLETMESİ GENEL MÜDÜRLÜĞÜ KURUMSAL İLETİŞİM DAİRE BAŞKANLIĞI — Müfettiş Yardımcılığı Giriş Sınavı Duyurusu",
+   "u": "https://www.ilan.gov.tr/ilan/2318538/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-mufettis-yardimciligi-giris-sinavi-duyurusu",
+   "d": "2026-12-09"
+  },
+  {
+   "s": "İlan.gov.tr (Akademik)",
+   "t": "ANKARA HACI BAYRAM VELİ ÜNİVERSİTESİ REKTÖRLÜĞÜ — Ankara Hacı Bayram Veli Üniversitesi Rektörlüğünden Öğretim Üyesi Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2319323/kamu-akademik-personel-akademik-personel-alimlari-ankara%C2%A0haci%C2%A0bayram%C2%A0veli%C2%A0universitesi%C2%A0rektorlugunden-ogretim-uyesi-alim-ilani",
+   "d": "2026-12-09"
+  },
+  {
+   "s": "İlan.gov.tr (Kamu)",
+   "t": "ZEYTİNBURNU BELEDİYE BAŞKANLIĞI — İstanbul İli Zeytinburnu Belediye Başkanlığından Zabıta Memuru Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2319321/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-istanbul%C2%A0ili%C2%A0zeytinburnu%C2%A0belediye%C2%A0baskanligindan-zabita-memuru-alim-ilani",
+   "d": "2026-12-09"
+  },
+  {
+   "s": "İlan.gov.tr (Akademik)",
+   "t": "İNÖNÜ ÜNİVERSİTESİ REKTÖRLÜĞÜ — İnönü Üniversitesi Rektörlüğü Öğretim Elemanı Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2319318/kamu-akademik-personel-akademik-personel-alimlari-inonu-universitesi-rektorlugu-ogretim-elemani-alim-ilani",
+   "d": "2026-12-09"
+  },
+  {
+   "s": "İlan.gov.tr (Akademik)",
+   "t": "İNÖNÜ ÜNİVERSİTESİ REKTÖRLÜĞÜ — İnönü Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2319316/kamu-akademik-personel-akademik-personel-alimlari-inonu-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
+   "d": "2026-12-09"
   },
   {
    "s": "İlan.gov.tr (Akademik)",
