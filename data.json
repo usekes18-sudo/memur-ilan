@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T22:01:40.825552Z",
+ "updated": "2026-12-10T01:20:28.907503Z",
  "sources": [
   {
    "name": "Belediye / Yerel Yönetim",
@@ -33,17 +33,17 @@
    "name": "İlan.gov.tr (Kamu)",
    "url": "https://www.ilan.gov.tr/ilan/kategori/8/kamu-akademik-personel",
    "ok": true,
-   "count": 34,
+   "count": 58,
    "error": "",
-   "pages": "12,0,12,12,12,12,12,12,12,12,0"
+   "pages": "12,0,12,12,12,12,12,12,12,12,12,12,12,1,0"
   },
   {
    "name": "İlan.gov.tr (Akademik)",
    "url": "https://www.ilan.gov.tr/ilan/kategori/8/kamu-akademik-personel",
    "ok": true,
-   "count": 74,
+   "count": 87,
    "error": "",
-   "pages": "12,0,12,12,12,12,12,12,12,12,0"
+   "pages": "12,0,12,12,12,12,12,12,12,12,12,12,12,1,0"
   },
   {
    "name": "Kariyer Kapısı",
@@ -743,6 +743,228 @@
    "t": "UŞAK ÜNİVERSİTESİ REKTÖRLÜĞÜ — Uşak Üniversitesi Rektörlüğünden Öğretim Elemanı Alım İlanı",
    "u": "https://www.ilan.gov.tr/ilan/2305888/kamu-akademik-personel-akademik-personel-alimlari-usak%C2%A0universitesi%C2%A0rektorlugunden-ogretim-elemani-alim-ilani",
    "d": "2026-11-27"
+  },
+  {
+   "s": "İlan.gov.tr (Akademik)",
+   "t": "UŞAK ÜNİVERSİTESİ REKTÖRLÜĞÜ — Uşak Üniversitesi Rektörlüğünden Öğretim Üyesi Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2305887/kamu-akademik-personel-akademik-personel-alimlari-usak%C2%A0universitesi%C2%A0rektorlugunden-ogretim-uyesi-alim-ilani",
+   "d": "2026-12-10"
+  },
+  {
+   "s": "İlan.gov.tr (Akademik)",
+   "t": "TÜRKİYE ULUSLARARASI İSLAM, BİLİM VE TEKNOLOJİ ÜNİVERSİTESİ — Türkiye Uluslararası İslam, Bilim ve Teknoloji Üniversitesi Rektörlüğünden Öğretim Üyesi Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2305880/kamu-akademik-personel-akademik-personel-alimlari-turkiye%C2%A0uluslararasi%C2%A0islam-%C2%A0bilim%C2%A0ve%C2%A0teknoloji%C2%A0universitesi%C2%A0rektorlugunden-ogretim-uyesi-alim-ilani",
+   "d": "2026-12-10"
+  },
+  {
+   "s": "İlan.gov.tr (Akademik)",
+   "t": "İSTANBUL MEDİPOL ÜNİVERSİTESİ REKTÖRLÜĞÜ — İstanbul Medipol Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2305879/kamu-akademik-personel-akademik-personel-alimlari-istanbul-medipol-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
+   "d": "2026-12-10"
+  },
+  {
+   "s": "İlan.gov.tr (Kamu)",
+   "t": "SELÇUK ÜNİVERSİTESİ REKTÖRLÜĞÜ — Selçuk Üniversitesi Rektörlüğü Sözleşmeli Bilişim Personeli Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2305859/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-selcuk-universitesi-rektorlugu-sozlesmeli-bilisim-personeli-alim-ilani",
+   "d": "2026-12-10"
+  },
+  {
+   "s": "İlan.gov.tr (Kamu)",
+   "t": "BOZKÖY BELEDİYE BŞK. — İptal İlanı (Bozköy Belediye Başkanlığı)",
+   "u": "https://www.ilan.gov.tr/ilan/2305858/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-iptal-ilani-bozkoy-belediye-baskanligi-",
+   "d": "2026-12-10"
+  },
+  {
+   "s": "İlan.gov.tr (Kamu)",
+   "t": "T.C DIŞİŞLERİ BAKANLIĞI AVRUPA BİRLİĞİ BAŞKANLIĞI — Dışişleri Bakanlığı Avrupa Birliği Başkanlığı Sözleşmeli Destek Personeli Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2305857/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-disisleri-bakanligi-avrupa-birligi-baskanligi-sozlesmeli-destek-personeli-alim-ilani",
+   "d": "2026-12-10"
+  },
+  {
+   "s": "İlan.gov.tr (Akademik)",
+   "t": "GAZİANTEP İSLAM BİLİM VE TEKNOLOJİ ÜNİVERSİTESİ REKTÖRLÜĞÜ — Gaziantep İslam Bilim ve Teknoloji Üniversitesi Rektörlüğü Öğretim Elemanı Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2305856/kamu-akademik-personel-akademik-personel-alimlari-gaziantep-islam-bilim-ve-teknoloji-universitesi-rektorlugu-ogretim-elemani-alim-ilani",
+   "d": "2026-12-10"
+  },
+  {
+   "s": "İlan.gov.tr (Kamu)",
+   "t": "TÜRKİYE SU ENSTİTÜSÜ — Tarım ve Orman Bakanlığı Türkiye Su Enstitüsü Başkanlığı Sözleşmeli Personel Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2304234/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-tarim-ve-orman-bakanligi-turkiye-su-enstitusu-baskanligi-sozlesmeli-personel-alim-ilani",
+   "d": "2026-12-10"
+  },
+  {
+   "s": "İlan.gov.tr (Kamu)",
+   "t": "ÖZBURUN BELEDİYE BAŞKANLIĞI — Özburun Belediye Başkanlığı Sürekli İşçi Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2304217/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-ozburun-belediye-baskanligi-surekli-isci-alim-ilani",
+   "d": "2026-12-10"
+  },
+  {
+   "s": "İlan.gov.tr (Kamu)",
+   "t": "MERSİN ÜNİVERSİTESİ REKTÖRLÜĞÜ — Mersin Üniversitesi Rektörlüğü Sözleşmeli Bilişim Personeli Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2304216/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-mersin-universitesi-rektorlugu-sozlesmeli-bilisim-personeli-alim-ilani",
+   "d": "2026-12-10"
+  },
+  {
+   "s": "İlan.gov.tr (Akademik)",
+   "t": "KAHRAMANMARAŞ SÜTÇÜ İMAM ÜNİVERSİTESİ REKTÖRLÜĞÜ — Kahramanmaraş Sütçü İmam Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2304213/kamu-akademik-personel-akademik-personel-alimlari-kahramanmaras-sutcu-imam-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
+   "d": "2026-12-10"
+  },
+  {
+   "s": "İlan.gov.tr (Akademik)",
+   "t": "İSTANBUL BEYKENT ÜNİVERSİTESİ REKTÖRLÜĞÜ — İstanbul Beykent Üniversitesi Rektörlüğünden Öğretim Görevlisi Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2304212/kamu-akademik-personel-akademik-personel-alimlari-istanbul-beykent-universitesi-rektorlugunden-ogretim-gorevlisi-alim-ilani",
+   "d": "2026-12-10"
+  },
+  {
+   "s": "İlan.gov.tr (Akademik)",
+   "t": "KAHRAMANMARAŞ SÜTÇÜ İMAM ÜNİVERSİTESİ REKTÖRLÜĞÜ — Kahramanmaraş Sütçü İmam Üniversitesi Rektörlüğü Öğretim Görevlisi Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2304210/kamu-akademik-personel-akademik-personel-alimlari-kahramanmaras-sutcu-imam-universitesi-rektorlugu-ogretim-gorevlisi-alim-ilani",
+   "d": "2026-12-10"
+  },
+  {
+   "s": "İlan.gov.tr (Akademik)",
+   "t": "İSTANBUL BEYKENT ÜNİVERSİTESİ REKTÖRLÜĞÜ — İstanbul Beykent Üniversitesi Rektörlüğünden Öğretim Üyesi Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2304209/kamu-akademik-personel-akademik-personel-alimlari-istanbul%C2%A0beykent%C2%A0universitesi%C2%A0rektorlugunden-ogretim-uyesi-alim-ilani",
+   "d": "2026-12-10"
+  },
+  {
+   "s": "İlan.gov.tr (Akademik)",
+   "t": "AFYONKARAHİSAR SAĞLIK BİLİMLERİ ÜNİVERSİTESİ REKTÖRLÜĞÜ — Afyonkarahisar Sağlık Bilimleri Üniversitesi Rektörlüğü Öğretim Elemanı Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2304205/kamu-akademik-personel-akademik-personel-alimlari-afyonkarahisar-saglik-bilimleri-universitesi-rektorlugu-ogretim-elemani-alim-ilani",
+   "d": "2026-12-10"
+  },
+  {
+   "s": "İlan.gov.tr (Akademik)",
+   "t": "AFYONKARAHİSAR SAĞLIK BİLİMLERİ ÜNİVERSİTESİ REKTÖRLÜĞÜ — Afyonkarahisar Sağlık Bilimleri Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2304203/kamu-akademik-personel-akademik-personel-alimlari-afyonkarahisar-saglik-bilimleri-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
+   "d": "2026-12-10"
+  },
+  {
+   "s": "İlan.gov.tr (Akademik)",
+   "t": "BOĞAZİÇİ ÜNİVERSİTESİ REKTÖRLÜĞÜ — Boğaziçi Üniversitesi Rektörlüğünden Araştırma Görevlisi Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2304201/kamu-akademik-personel-akademik-personel-alimlari-bogazici%C2%A0universitesi%C2%A0rektorlugunden-arastirma-gorevlisi-alim-ilani",
+   "d": "2026-12-10"
+  },
+  {
+   "s": "İlan.gov.tr (Akademik)",
+   "t": "BOĞAZİÇİ ÜNİVERSİTESİ REKTÖRLÜĞÜ — Boğaziçi Üniversitesi Rektörlüğünden Öğretim Görevlisi Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2304191/kamu-akademik-personel-akademik-personel-alimlari-bogazici%C2%A0universitesi%C2%A0rektorlugunden-ogretim-gorevlisi-alim-ilani",
+   "d": "2026-12-10"
+  },
+  {
+   "s": "İlan.gov.tr (Kamu)",
+   "t": "REKABET KURUMU BAŞKANLIĞI — Rekabet Kurumu Başkanlığından Uzman Yardımcısı Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2302683/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-rekabet-kurumu-baskanligindan-uzman-yardimcisi-alim-ilani",
+   "d": "2026-12-10"
+  },
+  {
+   "s": "İlan.gov.tr (Kamu)",
+   "t": "KÜLTÜR VE TURİZM BAKANLIĞI — Kültür ve Turizm Bakanlığı Kültür ve Turizm Uzman Yardımcılığı Yarışma Sınav İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2301151/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-kultur-ve-turizm-bakanligi-kultur-ve-turizm-uzman-yardimciligi-yarisma-sinav-ilani",
+   "d": "2026-12-10"
+  },
+  {
+   "s": "İlan.gov.tr (Kamu)",
+   "t": "İÇİŞLERİ BAKANLIĞI — İçişleri Bakanlığı 1170 Sözleşmeli Personel Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2299814/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-icisleri-bakanligi-1170-sozlesmeli-personel-alim-ilani",
+   "d": "2026-12-10"
+  },
+  {
+   "s": "İlan.gov.tr (Akademik)",
+   "t": "YOZGAT BOZOK ÜNİVERSİTESİ REKTÖRLÜĞÜ — Yozgat Bozok Üniversitesi Rektörlüğünden Öğretim Üyesi Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2299680/kamu-akademik-personel-akademik-personel-alimlari-yozgat%C2%A0bozok%C2%A0universitesi%C2%A0rektorlugunden-ogretim-uyesi-alim-ilani",
+   "d": "2026-12-10"
+  },
+  {
+   "s": "İlan.gov.tr (Kamu)",
+   "t": "İÇİŞLERİ BAKANLIĞI — İçişleri Bakanlığı Kaymakam Adaylığı Sınav İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2293975/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-icisleri-bakanligi-kaymakam-adayligi-sinav-ilani",
+   "d": "2026-12-10"
+  },
+  {
+   "s": "İlan.gov.tr (Kamu)",
+   "t": "DİCLE KALKINMA AJANSI GENEL SEKRETERLİĞİ — Dicle Kalkınma Ajansı Personel Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2292490/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-dicle-kalkinma-ajansi-personel-alim-ilani",
+   "d": "2026-12-10"
+  },
+  {
+   "s": "İlan.gov.tr (Kamu)",
+   "t": "YÜKSEKÖĞRETİM KALİTE KURULU BAŞKANLIĞI — Yükseköğretim Kalite Kurulu Başkanlığı Uzman Yardımcısı Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2290015/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-yuksekogretim-kalite-kurulu-baskanligi-uzman-yardimcisi-alim-ilani",
+   "d": "2026-12-10"
+  },
+  {
+   "s": "İlan.gov.tr (Kamu)",
+   "t": "T.C.CUMHURBAŞKANLIĞI SAVUNMA SANAYİİ BAŞKANLIĞI — Cumhurbaşkanlığı Savunma Sanayii Başkanlığından Sözleşmeli Personel Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2288341/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-cumhurbaskanligi-savunma-sanayii-baskanligindan-sozlesmeli-personel-alim-ilani",
+   "d": "2026-12-10"
+  },
+  {
+   "s": "İlan.gov.tr (Kamu)",
+   "t": "ULA BELEDİYE BAŞKANLIĞI — Ula Belediye Başkanlığı Zabıta Memuru Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2283208/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-ula-belediye-baskanligi-zabita-memuru-alim-ilani",
+   "d": "2026-12-10"
+  },
+  {
+   "s": "İlan.gov.tr (Kamu)",
+   "t": "GÜNDOĞMUŞ BELEDİYE BAŞKANLIĞI — Gündoğmuş Belediye Başkanlığı Memur Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2283105/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-gundogmus-belediye-baskanligi-memur-alim-ilani",
+   "d": "2026-12-10"
+  },
+  {
+   "s": "İlan.gov.tr (Kamu)",
+   "t": "TANOBA BELEDİYE BAŞKANLIĞI — Tanoba Belediye Başkanlığı Personel Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2283099/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-tanoba-belediye-baskanligi-personel-alim-ilani",
+   "d": "2026-12-10"
+  },
+  {
+   "s": "İlan.gov.tr (Kamu)",
+   "t": "BOZKÖY BELEDİYE BŞK. — Bozköy Belediye Başkanlığı Personel Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2283096/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-bozkoy-belediye-baskanligi-personel-alim-ilani",
+   "d": "2026-12-10"
+  },
+  {
+   "s": "İlan.gov.tr (Kamu)",
+   "t": "AKSEKİ BELEDİYE BAŞKANLIĞI — Akseki Belediye Başkanlığı Memur Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2283081/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-akseki-belediye-baskanligi-memur-alim-ilani",
+   "d": "2026-12-10"
+  },
+  {
+   "s": "İlan.gov.tr (Kamu)",
+   "t": "ELEŞKİRT BELEDİYE BAŞKANLIĞI — Eleşkirt Belediye Başkanlığı İtfaiye Eri Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2279181/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-eleskirt-belediye-baskanligi-itfaiye-eri-alim-ilani",
+   "d": "2026-12-10"
+  },
+  {
+   "s": "İlan.gov.tr (Kamu)",
+   "t": "ZAFER KALKINMA AJANSI GENEL SEKRETERLİK — Zafer Kalkınma Ajansı Personel Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2277600/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-zafer-kalkinma-ajansi-personel-alim-ilani",
+   "d": "2026-12-10"
+  },
+  {
+   "s": "İlan.gov.tr (Kamu)",
+   "t": "GAZİOSMANPAŞA BELEDİYE BAŞKANLIĞI — Gaziosmanpaşa Belediye Başkanlığı Zabıta Memuru Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2274518/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-gaziosmanpasa-belediye-baskanligi-zabita-memuru-alim-ilani",
+   "d": "2026-12-10"
+  },
+  {
+   "s": "İlan.gov.tr (Kamu)",
+   "t": "EYYÜBİYE BELEDİYE BAŞKANLIĞI — Eyyübiye Belediye Başkanlığı Zabıta Memuru Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2274512/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-eyyubiye-belediye-baskanligi-zabita-memuru-alim-ilani",
+   "d": "2026-12-10"
+  },
+  {
+   "s": "İlan.gov.tr (Kamu)",
+   "t": "AKHİSAR BELEDİYE BAŞKANLIĞI — Manisa İli Akhisar Belediye Başkanlığından Memur Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2266555/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-manisa%C2%A0ili%C2%A0akhisar%C2%A0belediye%C2%A0baskanligindan-memur-alim-ilani",
+   "d": "2026-12-10"
+  },
+  {
+   "s": "İlan.gov.tr (Kamu)",
+   "t": "SEGEM SİGORTACILIK EĞİTİM MERKEZİ — 2026 Yılı Aktüerlik Sınavları İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/1973572/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-2026-yili-aktuerlik-sinavlari-ilani",
+   "d": "2026-12-10"
   },
   {
    "s": "Kariyer Kapısı",
