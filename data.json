@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T19:06:56.166872Z",
+ "updated": "2026-12-11T22:01:37.903283Z",
  "sources": [
   {
    "name": "Belediye / Yerel Yönetim",
@@ -26,24 +26,24 @@
    "name": "Resmî Gazete",
    "url": "https://www.resmigazete.gov.tr/",
    "ok": true,
-   "count": 2,
+   "count": 1,
    "error": ""
   },
   {
    "name": "İlan.gov.tr (Kamu)",
    "url": "https://www.ilan.gov.tr/ilan/kategori/8/kamu-akademik-personel",
    "ok": true,
-   "count": 65,
+   "count": 61,
    "error": "",
-   "pages": "12,0,12,12,12,12,12,12,12,12,12,12,12,12,4"
+   "pages": "12,0,12,12,12,12,12,12,12,12,12,12,12,9,0"
   },
   {
    "name": "İlan.gov.tr (Akademik)",
    "url": "https://www.ilan.gov.tr/ilan/kategori/8/kamu-akademik-personel",
    "ok": true,
-   "count": 95,
+   "count": 92,
    "error": "",
-   "pages": "12,0,12,12,12,12,12,12,12,12,12,12,12,12,4"
+   "pages": "12,0,12,12,12,12,12,12,12,12,12,12,12,9,0"
   },
   {
    "name": "Kariyer Kapısı",
@@ -98,15 +98,9 @@
   },
   {
    "s": "Resmî Gazete",
-   "t": "Cumhurbaşkanlığı Tarafından Yapılan Atamalar Hakkında Kararlar (Karar: 2026/415, 416, 417, 418, 419, 420, 421, 422, 423, 424, 425, 426, 427)",
-   "u": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261211-8.pdf",
-   "d": "2026-12-10"
-  },
-  {
-   "s": "Resmî Gazete",
-   "t": "Gemilerden Atık Alınması ve Atıkların Kontrolü Yönetmeliği Uyarınca Atık Alım Hizmetleri Kapsamında Uygulanacak Ücretler ve Esaslar Hakkında Tebliğ",
-   "u": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261211-12.htm",
-   "d": "2026-12-10"
+   "t": "Kamu Gözetimi, Muhasebe ve Denetim Standartları Kurumuna Ait Boş Kadrolarda Değişiklik Yapılması Hakkında Karar (Karar: 2026/433)",
+   "u": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261212-1.pdf",
+   "d": "2026-12-11"
   },
   {
    "s": "İlan.gov.tr (Kamu)",
@@ -907,18 +901,6 @@
    "d": "2026-12-10"
   },
   {
-   "s": "İlan.gov.tr (Akademik)",
-   "t": "TÜRKİYE ULUSLARARASI İSLAM, BİLİM VE TEKNOLOJİ ÜNİVERSİTESİ — Türkiye Uluslararası İslam, Bilim ve Teknoloji Üniversitesi Rektörlüğünden Öğretim Üyesi Alım İlanı",
-   "u": "https://www.ilan.gov.tr/ilan/2305880/kamu-akademik-personel-akademik-personel-alimlari-turkiye%C2%A0uluslararasi%C2%A0islam-%C2%A0bilim%C2%A0ve%C2%A0teknoloji%C2%A0universitesi%C2%A0rektorlugunden-ogretim-uyesi-alim-ilani",
-   "d": "2026-12-10"
-  },
-  {
-   "s": "İlan.gov.tr (Akademik)",
-   "t": "İSTANBUL MEDİPOL ÜNİVERSİTESİ REKTÖRLÜĞÜ — İstanbul Medipol Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı",
-   "u": "https://www.ilan.gov.tr/ilan/2305879/kamu-akademik-personel-akademik-personel-alimlari-istanbul-medipol-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
-   "d": "2026-12-10"
-  },
-  {
    "s": "İlan.gov.tr (Kamu)",
    "t": "SELÇUK ÜNİVERSİTESİ REKTÖRLÜĞÜ — Selçuk Üniversitesi Rektörlüğü Sözleşmeli Bilişim Personeli Alım İlanı",
    "u": "https://www.ilan.gov.tr/ilan/2305859/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-selcuk-universitesi-rektorlugu-sozlesmeli-bilisim-personeli-alim-ilani",
@@ -950,12 +932,6 @@
   },
   {
    "s": "İlan.gov.tr (Kamu)",
-   "t": "ÖZBURUN BELEDİYE BAŞKANLIĞI — Özburun Belediye Başkanlığı Sürekli İşçi Alım İlanı",
-   "u": "https://www.ilan.gov.tr/ilan/2304217/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-ozburun-belediye-baskanligi-surekli-isci-alim-ilani",
-   "d": "2026-12-10"
-  },
-  {
-   "s": "İlan.gov.tr (Kamu)",
    "t": "REKABET KURUMU BAŞKANLIĞI — Rekabet Kurumu Başkanlığından Uzman Yardımcısı Alım İlanı",
    "u": "https://www.ilan.gov.tr/ilan/2302683/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-rekabet-kurumu-baskanligindan-uzman-yardimcisi-alim-ilani",
    "d": "2026-12-10"
@@ -964,18 +940,6 @@
    "s": "İlan.gov.tr (Kamu)",
    "t": "KÜLTÜR VE TURİZM BAKANLIĞI — Kültür ve Turizm Bakanlığı Kültür ve Turizm Uzman Yardımcılığı Yarışma Sınav İlanı",
    "u": "https://www.ilan.gov.tr/ilan/2301151/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-kultur-ve-turizm-bakanligi-kultur-ve-turizm-uzman-yardimciligi-yarisma-sinav-ilani",
-   "d": "2026-12-10"
-  },
-  {
-   "s": "İlan.gov.tr (Kamu)",
-   "t": "İÇİŞLERİ BAKANLIĞI — İçişleri Bakanlığı 1170 Sözleşmeli Personel Alım İlanı",
-   "u": "https://www.ilan.gov.tr/ilan/2299814/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-icisleri-bakanligi-1170-sozlesmeli-personel-alim-ilani",
-   "d": "2026-12-10"
-  },
-  {
-   "s": "İlan.gov.tr (Akademik)",
-   "t": "YOZGAT BOZOK ÜNİVERSİTESİ REKTÖRLÜĞÜ — Yozgat Bozok Üniversitesi Rektörlüğünden Öğretim Üyesi Alım İlanı",
-   "u": "https://www.ilan.gov.tr/ilan/2299680/kamu-akademik-personel-akademik-personel-alimlari-yozgat%C2%A0bozok%C2%A0universitesi%C2%A0rektorlugunden-ogretim-uyesi-alim-ilani",
    "d": "2026-12-10"
   },
   {
@@ -1034,12 +998,6 @@
   },
   {
    "s": "İlan.gov.tr (Kamu)",
-   "t": "ELEŞKİRT BELEDİYE BAŞKANLIĞI — Eleşkirt Belediye Başkanlığı İtfaiye Eri Alım İlanı",
-   "u": "https://www.ilan.gov.tr/ilan/2279181/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-eleskirt-belediye-baskanligi-itfaiye-eri-alim-ilani",
-   "d": "2026-12-10"
-  },
-  {
-   "s": "İlan.gov.tr (Kamu)",
    "t": "ZAFER KALKINMA AJANSI GENEL SEKRETERLİK — Zafer Kalkınma Ajansı Personel Alım İlanı",
    "u": "https://www.ilan.gov.tr/ilan/2277600/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-zafer-kalkinma-ajansi-personel-alim-ilani",
    "d": "2026-12-10"
@@ -1054,12 +1012,6 @@
    "s": "İlan.gov.tr (Kamu)",
    "t": "EYYÜBİYE BELEDİYE BAŞKANLIĞI — Eyyübiye Belediye Başkanlığı Zabıta Memuru Alım İlanı",
    "u": "https://www.ilan.gov.tr/ilan/2274512/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-eyyubiye-belediye-baskanligi-zabita-memuru-alim-ilani",
-   "d": "2026-12-10"
-  },
-  {
-   "s": "İlan.gov.tr (Kamu)",
-   "t": "AKHİSAR BELEDİYE BAŞKANLIĞI — Manisa İli Akhisar Belediye Başkanlığından Memur Alım İlanı",
-   "u": "https://www.ilan.gov.tr/ilan/2266555/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-manisa%C2%A0ili%C2%A0akhisar%C2%A0belediye%C2%A0baskanligindan-memur-alim-ilani",
    "d": "2026-12-10"
   },
   {
