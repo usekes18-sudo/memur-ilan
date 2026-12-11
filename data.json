@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T04:34:55.723811Z",
+ "updated": "2026-12-11T07:34:51.518178Z",
  "sources": [
   {
    "name": "Belediye / Yerel Yönetim",
@@ -33,17 +33,17 @@
    "name": "İlan.gov.tr (Kamu)",
    "url": "https://www.ilan.gov.tr/ilan/kategori/8/kamu-akademik-personel",
    "ok": true,
-   "count": 61,
+   "count": 64,
    "error": "",
-   "pages": "12,0,12,12,12,12,12,12,12,12,12,12,12,6,0"
+   "pages": "12,0,12,12,12,12,12,12,12,12,12,12,12,12,3"
   },
   {
    "name": "İlan.gov.tr (Akademik)",
    "url": "https://www.ilan.gov.tr/ilan/kategori/8/kamu-akademik-personel",
    "ok": true,
-   "count": 89,
+   "count": 95,
    "error": "",
-   "pages": "12,0,12,12,12,12,12,12,12,12,12,12,12,6,0"
+   "pages": "12,0,12,12,12,12,12,12,12,12,12,12,12,12,3"
   },
   {
    "name": "Kariyer Kapısı",
@@ -107,6 +107,60 @@
    "t": "Gemilerden Atık Alınması ve Atıkların Kontrolü Yönetmeliği Uyarınca Atık Alım Hizmetleri Kapsamında Uygulanacak Ücretler ve Esaslar Hakkında Tebliğ",
    "u": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261211-12.htm",
    "d": "2026-12-10"
+  },
+  {
+   "s": "İlan.gov.tr (Akademik)",
+   "t": "SAĞLIK BİLİMLERİ ÜNİVERSİTESİ REKTÖRLÜĞÜ — Düzeltme İlanı ( Sağlık Bilimleri Üniversitesi Rektörlüğü )",
+   "u": "https://www.ilan.gov.tr/ilan/2322553/kamu-akademik-personel-akademik-personel-alimlari-duzeltme-ilani-saglik-bilimleri-universitesi-rektorlugu-",
+   "d": "2026-12-11"
+  },
+  {
+   "s": "İlan.gov.tr (Akademik)",
+   "t": "SAĞLIK BİLİMLERİ ÜNİVERSİTESİ REKTÖRLÜĞÜ — İptal İlanı ( Sağlık Bilimleri Üniversitesi Rektörlüğü )",
+   "u": "https://www.ilan.gov.tr/ilan/2322546/kamu-akademik-personel-akademik-personel-alimlari-iptal-ilani-saglik-bilimleri-universitesi-rektorlugu-",
+   "d": "2026-12-11"
+  },
+  {
+   "s": "İlan.gov.tr (Akademik)",
+   "t": "MUDANYA ÜNİVERSİTESİ REKTÖRLÜĞÜ — Mudanya Üniversitesi Rektörlüğü Akademik Personel Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2322545/kamu-akademik-personel-akademik-personel-alimlari-mudanya-universitesi-rektorlugu-akademik-personel-alim-ilani",
+   "d": "2026-12-11"
+  },
+  {
+   "s": "İlan.gov.tr (Kamu)",
+   "t": "MARMARA ÜNİVERSİTESİ REKTÖRLÜĞÜ — Marmara Üniversitesi Rektörlüğü Sözleşmeli Personel Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2322540/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-marmara-universitesi-rektorlugu-sozlesmeli-personel-alim-ilani",
+   "d": "2026-12-11"
+  },
+  {
+   "s": "İlan.gov.tr (Akademik)",
+   "t": "KOCAELİ SAĞLIK VE TEKNOLOJİ ÜNİVERSİTESİ REKTÖRLÜĞÜ — Düzeltme İlanı ( Kocaeli Sağlık ve Teknoloji Üniversitesi Rektörlüğü )",
+   "u": "https://www.ilan.gov.tr/ilan/2322493/kamu-akademik-personel-akademik-personel-alimlari-duzeltme-ilani-kocaeli-saglik-ve-teknoloji-universitesi-rektorlugu-",
+   "d": "2026-12-11"
+  },
+  {
+   "s": "İlan.gov.tr (Kamu)",
+   "t": "ANKARA MALİYE BAKANLIĞI MUHASEBAT GENEL MÜDÜRLÜĞÜ — Hazine ve Maliye Bakanlığı Sınav Duyurusu",
+   "u": "https://www.ilan.gov.tr/ilan/2322486/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-hazine-ve-maliye-bakanligi-sinav-duyurusu",
+   "d": "2026-12-11"
+  },
+  {
+   "s": "İlan.gov.tr (Kamu)",
+   "t": "ÇANAKKALE ONSEKİZ MART ÜNİVERSİTESİ REKTÖRLÜĞÜ — Çanakkale Onsekiz Mart Üniversitesi Rektörlüğünden Sözleşmeli Personel Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2322487/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-canakkale%C2%A0onsekiz%C2%A0mart%C2%A0universitesi%C2%A0rektorlugunden-sozlesmeli-personel-alim-ilani",
+   "d": "2026-12-11"
+  },
+  {
+   "s": "İlan.gov.tr (Akademik)",
+   "t": "BOĞAZİÇİ ÜNİVERSİTESİ REKTÖRLÜĞÜ — Boğaziçi Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2322475/kamu-akademik-personel-akademik-personel-alimlari-bogazici-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
+   "d": "2026-12-11"
+  },
+  {
+   "s": "İlan.gov.tr (Akademik)",
+   "t": "T.C. ANTALYA BELEK ÜNİVERSİTESİ — Antalya Belek Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2322472/kamu-akademik-personel-akademik-personel-alimlari-antalya-belek-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
+   "d": "2026-12-11"
   },
   {
    "s": "İlan.gov.tr (Akademik)",
