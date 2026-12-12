@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T18:58:23.765773Z",
+ "updated": "2026-12-12T22:01:52.671523Z",
  "sources": [
   {
    "name": "Belediye / Yerel Yönetim",
@@ -33,17 +33,17 @@
    "name": "İlan.gov.tr (Kamu)",
    "url": "https://www.ilan.gov.tr/ilan/kategori/8/kamu-akademik-personel",
    "ok": true,
-   "count": 61,
+   "count": 60,
    "error": "",
-   "pages": "12,0,12,12,12,12,12,12,12,12,12,12,12,9,0"
+   "pages": "12,0,12,12,12,12,12,12,12,12,12,12,12,6,0"
   },
   {
    "name": "İlan.gov.tr (Akademik)",
    "url": "https://www.ilan.gov.tr/ilan/kategori/8/kamu-akademik-personel",
    "ok": true,
-   "count": 92,
+   "count": 90,
    "error": "",
-   "pages": "12,0,12,12,12,12,12,12,12,12,12,12,12,9,0"
+   "pages": "12,0,12,12,12,12,12,12,12,12,12,12,12,6,0"
   },
   {
    "name": "Kariyer Kapısı",
@@ -98,9 +98,9 @@
   },
   {
    "s": "Resmî Gazete",
-   "t": "Kamu Gözetimi, Muhasebe ve Denetim Standartları Kurumuna Ait Boş Kadrolarda Değişiklik Yapılması Hakkında Karar (Karar: 2026/433)",
-   "u": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261212-1.pdf",
-   "d": "2026-12-11"
+   "t": "İstanbul Medeniyet Üniversitesi Lisansüstü Eğitim Enstitüsü Eğitim ve Öğretim Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
+   "u": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261213-4.htm",
+   "d": "2026-12-12"
   },
   {
    "s": "İlan.gov.tr (Kamu)",
@@ -871,18 +871,6 @@
    "d": "2026-11-30"
   },
   {
-   "s": "İlan.gov.tr (Akademik)",
-   "t": "FENERBAHÇE ÜNİVERSİTESİ REKTÖRLÜĞÜ — Fenerbahçe Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı",
-   "u": "https://www.ilan.gov.tr/ilan/2307824/kamu-akademik-personel-akademik-personel-alimlari-fenerbahce-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
-   "d": "2026-11-30"
-  },
-  {
-   "s": "İlan.gov.tr (Akademik)",
-   "t": "İHSAN DOĞRAMACI BİLKENT ÜNİVERSİTESİ REKTÖRLÜĞÜ — İhsan Doğramacı Bilkent Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı",
-   "u": "https://www.ilan.gov.tr/ilan/2307821/kamu-akademik-personel-akademik-personel-alimlari-ihsan-dogramaci-bilkent-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
-   "d": "2026-11-30"
-  },
-  {
    "s": "İlan.gov.tr (Kamu)",
    "t": "KARAMAN BAŞYAYLA BELEDİYE BAŞKANLIĞI — Başyayla Belediye Başkanlığı Memur Alım İlanı",
    "u": "https://www.ilan.gov.tr/ilan/2307820/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-basyayla-belediye-baskanligi-memur-alim-ilani",
@@ -1012,12 +1000,6 @@
    "s": "İlan.gov.tr (Kamu)",
    "t": "EYYÜBİYE BELEDİYE BAŞKANLIĞI — Eyyübiye Belediye Başkanlığı Zabıta Memuru Alım İlanı",
    "u": "https://www.ilan.gov.tr/ilan/2274512/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-eyyubiye-belediye-baskanligi-zabita-memuru-alim-ilani",
-   "d": "2026-12-10"
-  },
-  {
-   "s": "İlan.gov.tr (Kamu)",
-   "t": "SEGEM SİGORTACILIK EĞİTİM MERKEZİ — 2026 Yılı Aktüerlik Sınavları İlanı",
-   "u": "https://www.ilan.gov.tr/ilan/1973572/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-2026-yili-aktuerlik-sinavlari-ilani",
    "d": "2026-12-10"
   },
   {
