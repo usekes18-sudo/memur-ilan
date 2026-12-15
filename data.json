@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T07:39:57.673054Z",
+ "updated": "2026-12-15T10:37:29.680673Z",
  "sources": [
   {
    "name": "Belediye / Yerel Yönetim",
@@ -18,9 +18,9 @@
   {
    "name": "İŞKUR",
    "url": "https://www.iskur.gov.tr/duyurular/",
-   "ok": true,
-   "count": 3,
-   "error": ""
+   "ok": false,
+   "count": 0,
+   "error": "Page.goto: net::ERR_CONNECTION_RESET at https://www.iskur.gov.tr/duyurular/"
   },
   {
    "name": "Resmî Gazete",
@@ -35,15 +35,15 @@
    "ok": true,
    "count": 65,
    "error": "",
-   "pages": "12,0,12,12,12,12,12,12,12,12,12,12,12,7,0"
+   "pages": "12,0,12,12,12,12,12,12,12,12,12,12,12,11,0"
   },
   {
    "name": "İlan.gov.tr (Akademik)",
    "url": "https://www.ilan.gov.tr/ilan/kategori/8/kamu-akademik-personel",
    "ok": true,
-   "count": 86,
+   "count": 90,
    "error": "",
-   "pages": "12,0,12,12,12,12,12,12,12,12,12,12,12,7,0"
+   "pages": "12,0,12,12,12,12,12,12,12,12,12,12,12,11,0"
   },
   {
    "name": "Kariyer Kapısı",
@@ -79,22 +79,28 @@
    "d": "2026-11-20"
   },
   {
-   "s": "İŞKUR",
-   "t": "27 KAS Sözleşmeli Bilişim Personeli Sözlü/Uygulamalı Sınava Girmeye Hak Kazananlar Hakkında Duyuru",
-   "u": "https://www.iskur.gov.tr/duyurular/sozlesmeli-bilisim-personeli-sozlu-uygulamali-sinava-girmeye-hak-kazananlar-hakkinda-duyuru-3/",
-   "d": "2026-11-27"
+   "s": "İlan.gov.tr (Akademik)",
+   "t": "YÜKSEK İHTİSAS ÜNİVERSİTESİ REKTÖRLÜĞÜ — Yüksek İhtisas Üniversitesi Rektörlüğünden Akademik Personel Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2326246/kamu-akademik-personel-akademik-personel-alimlari-yuksek%C2%A0ihtisas%C2%A0universitesi%C2%A0rektorlugunden-akademik-personel-alim-ilani",
+   "d": "2026-12-15"
   },
   {
-   "s": "İŞKUR",
-   "t": "21 KAS Sözleşmeli Bilişim Personeli Sözlü/Uygulamalı Sınava Girmeye Hak Kazananlar Hakkında Duyuru",
-   "u": "https://www.iskur.gov.tr/duyurular/sozlesmeli-bilisim-personeli-sozlu-uygulamali-sinava-girmeye-hak-kazananlar-hakkinda-duyuru-1/",
-   "d": "2026-11-21"
+   "s": "İlan.gov.tr (Akademik)",
+   "t": "ORTA DOĞU TEKNİK ÜNİVERSİTESİ REKTÖRLÜĞÜ (ODTÜ) — Orta Doğu Teknik Üniversitesi Rektörlüğünden Öğretim Görevlisi Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2326242/kamu-akademik-personel-akademik-personel-alimlari-orta%C2%A0dogu%C2%A0teknik%C2%A0universitesi%C2%A0rektorlugunden-ogretim-gorevlisi-alim-ilani",
+   "d": "2026-12-15"
   },
   {
-   "s": "İŞKUR",
-   "t": "18 EKİ Türkiye İş Kurumu Genel Müdürlüğü Sözleşmeli Bilişim Personeli Alımı İlanı",
-   "u": "https://www.iskur.gov.tr/duyurular/turkiye-is-kurumu-genel-mudurlugu-sozlesmeli-bilisim-personeli-alimi-ilani-1/",
-   "d": "2026-11-20"
+   "s": "İlan.gov.tr (Akademik)",
+   "t": "ORTA DOĞU TEKNİK ÜNİVERSİTESİ REKTÖRLÜĞÜ (ODTÜ) — Orta Doğu Teknik Üniversitesi Rektörlüğünden Araştırma Görevlisi Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2326223/kamu-akademik-personel-akademik-personel-alimlari-orta%C2%A0dogu%C2%A0teknik%C2%A0universitesi%C2%A0rektorlugunden-arastirma-gorevlisi-alim-ilani",
+   "d": "2026-12-15"
+  },
+  {
+   "s": "İlan.gov.tr (Akademik)",
+   "t": "ORTA DOĞU TEKNİK ÜNİVERSİTESİ REKTÖRLÜĞÜ (ODTÜ) — Orta Doğu Teknik Üniversitesi Rektörlüğünden Öğretim Üyesi Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2326189/kamu-akademik-personel-akademik-personel-alimlari-orta%C2%A0dogu%C2%A0teknik%C2%A0universitesi%C2%A0rektorlugunden-ogretim-uyesi-alim-ilani",
+   "d": "2026-12-15"
   },
   {
    "s": "İlan.gov.tr (Akademik)",
