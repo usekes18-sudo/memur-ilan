@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T03:35:50.541790Z",
+ "updated": "2026-12-16T06:44:01.055057Z",
  "sources": [
   {
    "name": "Belediye / Yerel Yönetim",
@@ -35,15 +35,15 @@
    "ok": true,
    "count": 64,
    "error": "",
-   "pages": "12,0,12,12,12,12,12,12,12,12,12,12,12,7,0"
+   "pages": "12,0,12,12,12,12,12,12,12,12,12,12,12,12,0"
   },
   {
    "name": "İlan.gov.tr (Akademik)",
    "url": "https://www.ilan.gov.tr/ilan/kategori/8/kamu-akademik-personel",
    "ok": true,
-   "count": 87,
+   "count": 92,
    "error": "",
-   "pages": "12,0,12,12,12,12,12,12,12,12,12,12,12,7,0"
+   "pages": "12,0,12,12,12,12,12,12,12,12,12,12,12,12,0"
   },
   {
    "name": "Kariyer Kapısı",
@@ -101,6 +101,36 @@
    "t": "2521 Sayılı Avda ve Sporda Kullanılan Tüfekler, Nişan Tabancaları ve Av Bıçaklarının Yapımı, Alımı, Satımı ve Bulundurulmasına Dair Kanunun Uygulanmasına İlişkin Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik",
    "u": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261216-12.htm",
    "d": "2026-12-15"
+  },
+  {
+   "s": "İlan.gov.tr (Akademik)",
+   "t": "ONDOKUZ MAYIS ÜNİVERSİTESİ REKTÖRLÜĞÜ — İptal İlanı ( Ondokuz Mayıs Üniversitesi Rektörlüğü)",
+   "u": "https://www.ilan.gov.tr/ilan/2327468/kamu-akademik-personel-akademik-personel-alimlari-iptal-ilani-ondokuz-mayis-universitesi-rektorlugu-",
+   "d": "2026-12-16"
+  },
+  {
+   "s": "İlan.gov.tr (Akademik)",
+   "t": "ÖMER HALİS DEMİR ÜN.DÖNER SERMAYE İŞLETME MÜDÜRLÜĞÜ — İptal İlanı ( Niğde Ömer Halisdemir Üniversitesi Rektörlüğü )",
+   "u": "https://www.ilan.gov.tr/ilan/2327467/kamu-akademik-personel-akademik-personel-alimlari-iptal-ilani-nigde-omer-halisdemir-universitesi-rektorlugu-",
+   "d": "2026-12-16"
+  },
+  {
+   "s": "İlan.gov.tr (Akademik)",
+   "t": "BOLU ABANT İZZET BAYSAL ÜNİVERSİTESİ REKTÖRLÜĞÜ — Bolu Abant İzzet Baysal Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2327465/kamu-akademik-personel-akademik-personel-alimlari-bolu-abant-izzet-baysal-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
+   "d": "2026-12-16"
+  },
+  {
+   "s": "İlan.gov.tr (Akademik)",
+   "t": "TÜRKİYE ULUSLARARASI İSLAM, BİLİM VE TEKNOLOJİ ÜNİVERSİTESİ — Türkiye Uluslararası İslam, Bilim ve Teknoloji Üniversitesi Rektörlüğü Öğretim Elemanı Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2327459/kamu-akademik-personel-akademik-personel-alimlari-turkiye-uluslararasi-islam-bilim-ve-teknoloji-universitesi-rektorlugu-ogretim-elemani-alim-ilani",
+   "d": "2026-12-16"
+  },
+  {
+   "s": "İlan.gov.tr (Akademik)",
+   "t": "BOĞAZİÇİ ÜNİVERSİTESİ REKTÖRLÜĞÜ — Boğaziçi Üniversitesi Rektörlüğü Öğretim Görevlisi Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2327458/kamu-akademik-personel-akademik-personel-alimlari-bogazici-universitesi-rektorlugu-ogretim-gorevlisi-alim-ilani",
+   "d": "2026-12-16"
   },
   {
    "s": "İlan.gov.tr (Akademik)",
