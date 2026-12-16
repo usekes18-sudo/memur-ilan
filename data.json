@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T06:44:01.055057Z",
+ "updated": "2026-12-16T09:46:21.743773Z",
  "sources": [
   {
    "name": "Belediye / Yerel Yönetim",
@@ -33,17 +33,17 @@
    "name": "İlan.gov.tr (Kamu)",
    "url": "https://www.ilan.gov.tr/ilan/kategori/8/kamu-akademik-personel",
    "ok": true,
-   "count": 64,
+   "count": 70,
    "error": "",
-   "pages": "12,0,12,12,12,12,12,12,12,12,12,12,12,12,0"
+   "pages": "12,0,12,12,12,12,12,12,12,12,12,12,12,12,10"
   },
   {
    "name": "İlan.gov.tr (Akademik)",
    "url": "https://www.ilan.gov.tr/ilan/kategori/8/kamu-akademik-personel",
    "ok": true,
-   "count": 92,
+   "count": 96,
    "error": "",
-   "pages": "12,0,12,12,12,12,12,12,12,12,12,12,12,12,0"
+   "pages": "12,0,12,12,12,12,12,12,12,12,12,12,12,12,10"
   },
   {
    "name": "Kariyer Kapısı",
@@ -101,6 +101,66 @@
    "t": "2521 Sayılı Avda ve Sporda Kullanılan Tüfekler, Nişan Tabancaları ve Av Bıçaklarının Yapımı, Alımı, Satımı ve Bulundurulmasına Dair Kanunun Uygulanmasına İlişkin Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik",
    "u": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261216-12.htm",
    "d": "2026-12-15"
+  },
+  {
+   "s": "İlan.gov.tr (Kamu)",
+   "t": "TÜRKİYE PETROLLERİ ANONİM ORTAKLIĞI GENEL MÜDÜRLÜĞÜ (TPAO) — TPAO Genel Müdürlüğünden 118 Personel Alımı Hakkında Duyuru",
+   "u": "https://www.ilan.gov.tr/ilan/2327734/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-tpao-genel-mudurlugunden-118-personel-alimi-hakkinda-duyuru",
+   "d": "2026-12-16"
+  },
+  {
+   "s": "İlan.gov.tr (Kamu)",
+   "t": "TÜRKİYE PETROLLERİ ANONİM ORTAKLIĞI GENEL MÜDÜRLÜĞÜ (TPAO) — TPAO Genel Müdürlüğünden23 Personel Alımı Hakkında Duyuru",
+   "u": "https://www.ilan.gov.tr/ilan/2327733/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-tpao-genel-mudurlugunden23-personel-alimi-hakkinda-duyuru",
+   "d": "2026-12-16"
+  },
+  {
+   "s": "İlan.gov.tr (Kamu)",
+   "t": "TÜRKİYE PETROLLERİ ANONİM ORTAKLIĞI GENEL MÜDÜRLÜĞÜ (TPAO) — TPAO Batman Bölge Müdürlüğünden 3 Personel Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2327724/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-tpao-batman-bolge-mudurlugunden-3-personel-alim-ilani",
+   "d": "2026-12-16"
+  },
+  {
+   "s": "İlan.gov.tr (Kamu)",
+   "t": "TÜRKİYE PETROLLERİ ANONİM ORTAKLIĞI GENEL MÜDÜRLÜĞÜ (TPAO) — TPAO Batman Bölge Müdürlüğünden 5 Personel Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2327674/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-tpao-batman-bolge-mudurlugunden-5-personel-alim-ilani",
+   "d": "2026-12-16"
+  },
+  {
+   "s": "İlan.gov.tr (Kamu)",
+   "t": "TÜRKİYE PETROLLERİ ANONİM ORTAKLIĞI GENEL MÜDÜRLÜĞÜ (TPAO) — TPAO Şırnak Bölge Müdürlüğünden 14 Personel Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2327666/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-tpao-sirnak-bolge-mudurlugunden-14-personel-alim-ilani",
+   "d": "2026-12-16"
+  },
+  {
+   "s": "İlan.gov.tr (Kamu)",
+   "t": "TÜRKİYE PETROLLERİ ANONİM ORTAKLIĞI GENEL MÜDÜRLÜĞÜ (TPAO) — TPAO Trakya Bölge Müdürlüğünden 9 Personel Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2327558/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-tpao-trakya-bolge-mudurlugunden-9-personel-alim-ilani",
+   "d": "2026-12-16"
+  },
+  {
+   "s": "İlan.gov.tr (Akademik)",
+   "t": "KOCAELİ SAĞLIK VE TEKNOLOJİ ÜNİVERSİTESİ REKTÖRLÜĞÜ — Düzeltme İlanı (Kocaeli Sağlık ve Teknoloji Üniversitesi Rektörlüğünden)",
+   "u": "https://www.ilan.gov.tr/ilan/2327530/kamu-akademik-personel-akademik-personel-alimlari-duzeltme-ilani-kocaeli%C2%A0saglik%C2%A0ve%C2%A0teknoloji%C2%A0universitesi%C2%A0rektorlugunden-",
+   "d": "2026-12-16"
+  },
+  {
+   "s": "İlan.gov.tr (Akademik)",
+   "t": "BANDIRMA ONYEDİ EYLÜL ÜNİVERSİTESİ REKTÖRLÜĞÜ — İptal İlanı (Bandırma Onyedi Eylül Üniversitesi Rektörlüğünden)",
+   "u": "https://www.ilan.gov.tr/ilan/2327505/kamu-akademik-personel-akademik-personel-alimlari-iptal-ilani-bandirma%C2%A0onyedi%C2%A0eylul%C2%A0universitesi%C2%A0rektorlugunden-",
+   "d": "2026-12-16"
+  },
+  {
+   "s": "İlan.gov.tr (Akademik)",
+   "t": "İSTANBUL RUMELİ ÜNİVERSİTESİ REKTÖRLÜĞÜ — İstanbul Rumeli Üniversitesi Rektörlüğünden Öğretim Üyesi Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2327501/kamu-akademik-personel-akademik-personel-alimlari-istanbul%C2%A0rumeli%C2%A0universitesi%C2%A0rektorlugunden-ogretim-uyesi-alim-ilani",
+   "d": "2026-12-16"
+  },
+  {
+   "s": "İlan.gov.tr (Akademik)",
+   "t": "İHSAN DOĞRAMACI BİLKENT ÜNİVERSİTESİ REKTÖRLÜĞÜ — İhsan Doğramacı Bilkent Üniversitesi Rektörlüğünden Öğretim Görevlisi Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2327500/kamu-akademik-personel-akademik-personel-alimlari-ihsan%C2%A0dogramaci%C2%A0bilkent%C2%A0universitesi%C2%A0rektorlugunden-ogretim-gorevlisi-alim-ilani",
+   "d": "2026-12-16"
   },
   {
    "s": "İlan.gov.tr (Akademik)",
