@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T18:33:27.472767Z",
+ "updated": "2026-12-16T21:34:05.781001Z",
  "sources": [
   {
    "name": "Belediye / Yerel Yönetim",
@@ -13,7 +13,7 @@
    "url": "https://kamuilan.sbb.gov.tr/",
    "ok": false,
    "count": 0,
-   "error": "bölge kısıtlaması (403)"
+   "error": "Page.goto: Timeout 20000ms exceeded."
   },
   {
    "name": "İŞKUR",
@@ -25,25 +25,25 @@
   {
    "name": "Resmî Gazete",
    "url": "https://www.resmigazete.gov.tr/",
-   "ok": true,
-   "count": 1,
-   "error": ""
+   "ok": false,
+   "count": 0,
+   "error": "Page.goto: Timeout 45000ms exceeded."
   },
   {
    "name": "İlan.gov.tr (Kamu)",
    "url": "https://www.ilan.gov.tr/ilan/kategori/8/kamu-akademik-personel",
    "ok": true,
-   "count": 70,
+   "count": 69,
    "error": "",
-   "pages": "12,0,12,12,12,12,12,12,12,12,12,12,12,12,10"
+   "pages": "12,0,12,12,12,12,12,12,12,12,12,12,12,12,3"
   },
   {
    "name": "İlan.gov.tr (Akademik)",
    "url": "https://www.ilan.gov.tr/ilan/kategori/8/kamu-akademik-personel",
    "ok": true,
-   "count": 96,
+   "count": 90,
    "error": "",
-   "pages": "12,0,12,12,12,12,12,12,12,12,12,12,12,12,10"
+   "pages": "12,0,12,12,12,12,12,12,12,12,12,12,12,12,3"
   },
   {
    "name": "Kariyer Kapısı",
@@ -94,12 +94,6 @@
    "s": "İŞKUR",
    "t": "18 EKİ Türkiye İş Kurumu Genel Müdürlüğü Sözleşmeli Bilişim Personeli Alımı İlanı",
    "u": "https://www.iskur.gov.tr/duyurular/turkiye-is-kurumu-genel-mudurlugu-sozlesmeli-bilisim-personeli-alimi-ilani-1/",
-   "d": "2026-12-15"
-  },
-  {
-   "s": "Resmî Gazete",
-   "t": "2521 Sayılı Avda ve Sporda Kullanılan Tüfekler, Nişan Tabancaları ve Av Bıçaklarının Yapımı, Alımı, Satımı ve Bulundurulmasına Dair Kanunun Uygulanmasına İlişkin Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik",
-   "u": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261216-12.htm",
    "d": "2026-12-15"
   },
   {
@@ -889,51 +883,15 @@
    "d": "2026-12-03"
   },
   {
-   "s": "İlan.gov.tr (Akademik)",
-   "t": "ACIBADEM MEHMET ALİ AYDINLAR ÜNİVERSİTESİ REKTÖRLÜĞÜ — Acıbadem Mehmet Ali Aydınlar Üniversitesi (İptal İlanı)",
-   "u": "https://www.ilan.gov.tr/ilan/2311090/kamu-akademik-personel-akademik-personel-alimlari-acibadem-mehmet-ali-aydinlar-universitesi-iptal-ilani-",
-   "d": "2026-12-02"
-  },
-  {
    "s": "İlan.gov.tr (Kamu)",
    "t": "İSTANBUL SU VE KANALİZASYON İDARESİ GENEL MÜDÜRLÜĞÜ (İSKİ) — Müfettiş Yardımcısı Alım İlanı",
    "u": "https://www.ilan.gov.tr/ilan/2308661/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-mufettis-yardimcisi-alim-ilani",
    "d": "2026-12-02"
   },
   {
-   "s": "İlan.gov.tr (Akademik)",
-   "t": "ÇUKUROVA ÜNİVERSİTESİ REKTÖRLÜĞÜ — Çukurova Üniversitesi Rektörlüğünden Öğretim Üyesi Alım İlanı",
-   "u": "https://www.ilan.gov.tr/ilan/2310997/kamu-akademik-personel-akademik-personel-alimlari-cukurova%C2%A0universitesi%C2%A0rektorlugunden-ogretim-uyesi-alim-ilani",
-   "d": "2026-12-02"
-  },
-  {
-   "s": "İlan.gov.tr (Akademik)",
-   "t": "YALOVA ÜNİVERSİTESİ REKTÖRLÜĞÜ — Yalova Üniversitesi Rektörlüğü Öğretim Elemanı Alım İlanı",
-   "u": "https://www.ilan.gov.tr/ilan/2310993/kamu-akademik-personel-akademik-personel-alimlari-yalova-universitesi-rektorlugu-ogretim-elemani-alim-ilani",
-   "d": "2026-12-02"
-  },
-  {
-   "s": "İlan.gov.tr (Akademik)",
-   "t": "ÇUKUROVA ÜNİVERSİTESİ REKTÖRLÜĞÜ — Çukurova Üniversitesi Rektörlüğünden Öğretim Görevlisi Alım İlanı",
-   "u": "https://www.ilan.gov.tr/ilan/2310992/kamu-akademik-personel-akademik-personel-alimlari-cukurova%C2%A0universitesi%C2%A0rektorlugunden-ogretim-gorevlisi-alim-ilani",
-   "d": "2026-12-02"
-  },
-  {
    "s": "İlan.gov.tr (Kamu)",
    "t": "YURTDIŞI TÜRKLER VE AKRABA TOPLULUKLAR BAŞKANLIĞI — Yurtdışı Türkler ve Akraba Topluluklar Başkanlığından Alan Uzmanı Alım İlanı",
    "u": "https://www.ilan.gov.tr/ilan/2310991/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-yurtdisi%C2%A0turkler%C2%A0ve%C2%A0akraba%C2%A0topluluklar%C2%A0baskanligindan-alan-uzmani-alim-ilani",
-   "d": "2026-12-02"
-  },
-  {
-   "s": "İlan.gov.tr (Akademik)",
-   "t": "NİĞDE ÖMER HALİSDEMİR ÜNİVERSİTESİ REKTÖRLÜĞÜ — İptal İlanı (Niğde Ömer Halisdemir Üniversitesi Rektörlüğü)",
-   "u": "https://www.ilan.gov.tr/ilan/2310973/kamu-akademik-personel-akademik-personel-alimlari-iptal-ilani-nigde-omer-halisdemir-universitesi-rektorlugu-",
-   "d": "2026-12-02"
-  },
-  {
-   "s": "İlan.gov.tr (Akademik)",
-   "t": "NECMETTİN ERBAKAN ÜNİVERSİTESİ REKTÖRLÜĞÜ — İptal İlanı (Necmettin Erbakan Üniversitesi Rektörlüğü)",
-   "u": "https://www.ilan.gov.tr/ilan/2310971/kamu-akademik-personel-akademik-personel-alimlari-iptal-ilani-necmettin-erbakan-universitesi-rektorlugu-",
    "d": "2026-12-02"
   },
   {
@@ -958,12 +916,6 @@
    "s": "İlan.gov.tr (Akademik)",
    "t": "İSTANBUL BİLGİ ÜNİVERSİTESİ REKTÖRLÜĞÜ — İstanbul Bilgi Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı",
    "u": "https://www.ilan.gov.tr/ilan/2309337/kamu-akademik-personel-akademik-personel-alimlari-istanbul-bilgi-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
-   "d": "2026-12-01"
-  },
-  {
-   "s": "İlan.gov.tr (Kamu)",
-   "t": "TMMOB ORMAN MÜHENDİSLERİ ODASI GENEL MERKEZİ — Türk Mühendis ve Mimar Odaları Birliği Orman Mühendisleri Odasından Serbest Meslek Mensupluğu Sınav İlanı",
-   "u": "https://www.ilan.gov.tr/ilan/2309323/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-turk%C2%A0muhendis%C2%A0ve%C2%A0mimar%C2%A0odalari%C2%A0birligi%C2%A0orman%C2%A0muhendisleri%C2%A0odasindan-serbest-meslek-mensuplugu-sinav-ilani",
    "d": "2026-12-01"
   },
   {
