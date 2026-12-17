@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T09:42:09.669048Z",
+ "updated": "2026-12-17T12:38:56.747814Z",
  "sources": [
   {
    "name": "Belediye / Yerel Yönetim",
@@ -11,9 +11,9 @@
   {
    "name": "Kamu Kurumları İlanları",
    "url": "https://kamuilan.sbb.gov.tr/",
-   "ok": false,
-   "count": 0,
-   "error": "bölge kısıtlaması (403)"
+   "ok": true,
+   "count": 91,
+   "error": ""
   },
   {
    "name": "İŞKUR",
@@ -33,17 +33,17 @@
    "name": "İlan.gov.tr (Kamu)",
    "url": "https://www.ilan.gov.tr/ilan/kategori/8/kamu-akademik-personel",
    "ok": true,
-   "count": 74,
+   "count": 73,
    "error": "",
-   "pages": "12,0,12,12,12,12,12,12,12,12,12,12,12,12,11"
+   "pages": "12,0,12,12,12,12,12,12,12,12,12,12,12,12,12"
   },
   {
    "name": "İlan.gov.tr (Akademik)",
    "url": "https://www.ilan.gov.tr/ilan/kategori/8/kamu-akademik-personel",
    "ok": true,
-   "count": 93,
+   "count": 95,
    "error": "",
-   "pages": "12,0,12,12,12,12,12,12,12,12,12,12,12,12,11"
+   "pages": "12,0,12,12,12,12,12,12,12,12,12,12,12,12,12"
   },
   {
    "name": "Kariyer Kapısı",
@@ -62,9 +62,549 @@
   },
   {
    "s": "Kamu Kurumları İlanları",
-   "t": "Siteyi aç: Kamu Kurumları İlanları (otomatik çekilemedi)",
-   "u": "https://kamuilan.sbb.gov.tr/",
-   "d": "2026-11-20"
+   "t": "SAĞLIK BAKANLIĞI 9 SÖZLEŞMELİ BİLİŞİM PERSONELİ ALACAK 17 Aralık - 4 Ocak",
+   "u": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=Hbkdl1e%2fdfWLRQ1GIk1sqsOWv22Ca3dUt1z%2bZvSWP%2fFWucIwYAdSpNlX5JaOhbpDI%2fi50ItAfUNC2Ja%2bbuuOkDCwESlQM%2bM7IfyHFJmXDkBN3QHAyZJ7YPf5M6mT6ZMV",
+   "d": "2026-12-17"
+  },
+  {
+   "s": "Kamu Kurumları İlanları",
+   "t": "DOĞA KORUMA VE MİLLİ PARKLAR GENEL MÜDÜRLÜĞÜ 8 SÖZLEŞMELİ BİLİŞİM PERSONELİ ALACAK 17 Aralık - 27 Aralık",
+   "u": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=OWEEWs2Fj%2bCkC8k2pRSr2ojed65rjbK6%2bpw2srJIhwWBBk3EGewaLTnG3poVpZK%2fBxo7XPtjxQTheQVat9HRt4uwjggWcnfq2JDO8OTp49VsgvvQCaJKVikFH%2bRWk92f",
+   "d": "2026-12-17"
+  },
+  {
+   "s": "Kamu Kurumları İlanları",
+   "t": "TÜRKİYE PETROLLERİ ANONİM ORTAKLIĞI 118 KİŞİLİK LİSANS MEZUNU PERSONEL ALICAK 15 Aralık - 21 Aralık",
+   "u": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=1KDj9a%2bP1K%2b5eqSMLW6omEXlh%2fOhf7BQvXbfbsz1HQCcfJdA2PeC4ZWLPHcGj2bAu0ib7F8F0tKSGkGxITLW5uryBKE9tRKfWzovxjhgY5ViDqanQuCjtQ5%2bh8UvUtxD",
+   "d": "2026-12-17"
+  },
+  {
+   "s": "Kamu Kurumları İlanları",
+   "t": "TÜRKİYE PETROLLERİ ANONİM ORTAKLIĞI 23 KİŞİLİK ÖNLİSANS MEZUNU PERSONEL ALACAK 15 Aralık - 21 Aralık",
+   "u": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=9b3aMkmc%2fuwOU7WJNMor4zD9dhEAR1kuX3dtN4IPNWVp3YFFrquhOuN1bxaPZuSodbYM46f6JgPC6PxDaWy5E5j5UFEeATJikcRwHoMJLfdcz55hAYVHIju5RtpXBy4h",
+   "d": "2026-12-17"
+  },
+  {
+   "s": "Kamu Kurumları İlanları",
+   "t": "TÜRKİYE PETROLLERİ ANONİM ORTAKLIĞI 3 KİŞİLİK ÖNLİSANS MEZUNU PERSONEL ALACAK 15 Aralık - 21 Aralık",
+   "u": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=UdStkF0SV8aHKziZ2m19PdaKjCb1JPVX8EZD2lkCyUCo4U7PemMMmJ1pXw9PqEMztLi6GbvPpL1Wpqx2SkhuJreKbHzZbNwY92d3pTd4FgyMeenJnVleT%2fr81tJaoIES",
+   "d": "2026-12-17"
+  },
+  {
+   "s": "Kamu Kurumları İlanları",
+   "t": "TÜRKİYE PETROLLERİ ANONİM ORTAKLIĞI 5 KİŞİLİK ÖNLİSANS MEZUNU PERSONEL ALACAK 15 Aralık - 21 Aralık",
+   "u": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=5NKO3ijUspD69QnO2aMA1xr8pjfS8yKl%2b3qSQ42va2XiefC5RziepIiMDxUkXUAQ9Rw88nZ%2bTEY8W3xSESDDCyc1kVjeDxB1r7hl%2bM74C0itCRQQqMaqoFcJja4HzPYK",
+   "d": "2026-12-17"
+  },
+  {
+   "s": "Kamu Kurumları İlanları",
+   "t": "TÜRKİYE PETROLLERİ ANONİM ORTAKLIĞI 14 KİŞİLİK ÖNLİSANS MEZUNU PERSONEL ALACAK 15 Aralık - 21 Aralık",
+   "u": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=UQJxTMzGPCK%2bDEV0S339ly9P%2bTJTso%2fMPRAcGqVdocNZe4QkU%2bnU%2fb1VkBGPpva%2fKB0YxMwjUwRkPeYPKBm0UoHReGf30%2b7ZuewsoVQnj1TxjAU2neJMrHkW%2bgbfaRxa",
+   "d": "2026-12-17"
+  },
+  {
+   "s": "Kamu Kurumları İlanları",
+   "t": "TÜRKİYE PETROLLERİ ANONİM ORTAKLIĞI 9 KİŞİLİK ÖNLİSANS MEZUNU PERSONEL ALACAK 15 Aralık - 21 Aralık",
+   "u": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=g6yvSpeUs3jvRjJ2Bjarqs74k22TUlie8jNdObu%2bl8X6Re6orTrEkRkamAuLBJAJY1T6j%2foSoH6CHKrRY1lpzokc4B7ntlP9wIb4MrdARRXfvGBc3iYJZRKgS1qi7Eg2",
+   "d": "2026-12-17"
+  },
+  {
+   "s": "Kamu Kurumları İlanları",
+   "t": "ADALET BAKANLIĞI 18 SÖZLEŞMELİ MÜHENDİS ALINACAKTIR. 15 Aralık - 29 Aralık",
+   "u": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=9HDKYLlcYIYrDQfzmMcARxhxsoGUH5O4u3Ky1vE217XHXMK2dsBbi0fqUNEBnJjKhHYakaVbmueWrjVNYsk%2fEmyTwgwRBGDM3%2bhDaGA%2bbCq58A38W7kk1yTkukMj7DPB",
+   "d": "2026-12-17"
+  },
+  {
+   "s": "Kamu Kurumları İlanları",
+   "t": "ADALET BAKANLIĞI 22 SÖZLEŞMELİ BİLİŞİM PERSONELİ ALINACAKTIR. 15 Aralık - 29 Aralık",
+   "u": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=nFYk%2bjpeNvfXU54doILG3C1ATb8IYumU8Xh93K8nhux0EqbbGxX0czuNrW%2fjbKHGIzZXirYRjd3%2fYLsAi9fF9HI16jyLhx%2b4s9NRfgFhdkNLybce0U4gUM45abHYuX0F",
+   "d": "2026-12-17"
+  },
+  {
+   "s": "Kamu Kurumları İlanları",
+   "t": "HACETTEPE ÜNİVERSİTESİ 3 SÖZLEŞMELİ BİLİŞİM PERSONELİ ALACAK 15 Aralık - 30 Aralık",
+   "u": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=5WjUjgUjvY67CSKnsH5P7k1KheROYMrIxhGVpxy31JxOd8e3UAsiLN2GY0T%2ba%2fcEtjBjoTrQmBWb46oX52CNx%2foGJmw8It0BSRy0QaJxXYPioBzMXw8kZXkfjnFZthDU",
+   "d": "2026-12-17"
+  },
+  {
+   "s": "Kamu Kurumları İlanları",
+   "t": "MARDİN ARTUKLU ÜNİVERSİTESİ 2 SÖZLEŞMELİ PERSONEL ALACAK 15 Aralık - 29 Aralık",
+   "u": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=BnTl0tLFLbB9uuRU%2bRG20PYqfonpo8u4sWiX%2f0r8nby6cZtEQYtVsNcz50NcFMZinWp6MsXU4sSul0P43ppuaq3IPvQSV1aDDg72AlhwROA9Y7VW%2fcsy%2f3m73kLWusVE",
+   "d": "2026-12-17"
+  },
+  {
+   "s": "Kamu Kurumları İlanları",
+   "t": "T.C.DEVLET DEMİRYOLLARI İŞLETMESİ GENEL MÜDÜRLÜĞÜ 47 ENGELLİ VE 20 ESKİ HÜKÜMLÜ/TMY İŞÇİ ALACAK 14 Aralık - 18 Aralık",
+   "u": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=kVIDDhEgs3vK9qgGGo%2fJ5rbBgnmIZjaPWXlS80gfYPk%2b2Fycam2xZ1gExo4tcss6e9ZFfcy0d6OsTo%2bC2Z0NR6Dp9dffGlv0jSoA9HCqrpyToxzHQC89Zr5ovIUK7KAf",
+   "d": "2026-12-17"
+  },
+  {
+   "s": "Kamu Kurumları İlanları",
+   "t": "SİBER GÜVENLİK BAŞKANLIĞI SÖZLEŞMELİ (4/B) PERSONEL ALIMI İLANI 14 Aralık - 25 Aralık",
+   "u": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=XJO55OwhiqYs57TCJWnCQun8Kf%2fyvNZZISx4q%2fvvtb2S19nktDnVcOopAdab8HlEI1RAZRhU%2fnefvxStVvuRRO2OAHR5XL2wXO69J7a2wVp3Cg5pwUk97Qszp%2fMXQ2ff",
+   "d": "2026-12-17"
+  },
+  {
+   "s": "Kamu Kurumları İlanları",
+   "t": "ATATÜRK ÜNİVERSİTESİ 5 SÖZLEŞMELİ PERSONEL ALACAK 14 Aralık - 28 Aralık",
+   "u": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=6hVlKeGV7NNyUJOMPYQcQtHlKXzNGXXadYZ8xqq9YJV4ReaxiFmPMhejIJHrCIorg9m8oNySxgA9XfP2DFWpbONslJzydiSNxg4zoE9YLgMQ7pkxLmN4yniz%2fXIJGsRr",
+   "d": "2026-12-17"
+  },
+  {
+   "s": "Kamu Kurumları İlanları",
+   "t": "GAZİ ÜNİVERSİTESİ 20 SÖZLEŞMELİ PERSONEL ALACAK 14 Aralık - 29 Aralık",
+   "u": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=dUuZF0o9ygI5WdU05ticdbIWdD8QPIR9yJX6g61rd1x7xRrFkRrfMa9jrUDYiDeC1wX8c6XFB4GDU1%2fFGSaiZ2cBJOo8Xvwj4Uf4wcakuiJBNaQt%2ff%2fy%2bnKIIo4CReQD",
+   "d": "2026-12-17"
+  },
+  {
+   "s": "Kamu Kurumları İlanları",
+   "t": "ORMAN GENEL MÜDÜRLÜĞÜ 76 SÖZLEŞMELİ PERSONEL ALACAK 14 Aralık - 28 Aralık",
+   "u": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=BETherHXvbjcw7t6fqDjPe%2fPHrLu2vUPt1JR1%2fpKUVl6M%2bVLLqchn31bnN8gg0tcTzMOeSoYQKyMq70XTQ2Dg%2fCQ%2fLjeEuq%2f1hEqSxBZH4f0VLgBGtb%2bL0w98HQeYrf1",
+   "d": "2026-12-17"
+  },
+  {
+   "s": "Kamu Kurumları İlanları",
+   "t": "İPEKYOLU KALKINMA AJANSI 2 SÖZLEŞMELİ PERSONEL ALACAK 6 Ocak - 20 Ocak",
+   "u": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=LxZdQKroqqHkxbu5l11%2f0vLfqQA4cVtMRIts0nDanklJAi93A1JEOSRZhIpTvrjk12C4unqeYx1nSe%2bHziFVD2WW9F5VX9sk%2f4Xcbn4nChW8s3R4Ork4sFrOPCKj3HkW",
+   "d": "2026-12-17"
+  },
+  {
+   "s": "Kamu Kurumları İlanları",
+   "t": "TARIM VE ORMAN BAKANLIĞI 128 SÖZLEŞMELİ PERSONEL ALACAK 14 Aralık - 20 Aralık",
+   "u": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=4%2fBt3NQMi%2fY%2bm5r2niXwypwJfdPbPwTmSO1XT%2b0OTZr7xz%2fknIsldqs0a%2f%2bSnSrhwNIE9C6OP3RJPGBokLC2CA5mts276xK339htLCi0rAyHP60xZLvMZV%2bQUlMnUVRP",
+   "d": "2026-12-17"
+  },
+  {
+   "s": "Kamu Kurumları İlanları",
+   "t": "MARMARA ÜNİVERSİTESİ 3 SÖZLEŞMELİ PERSONEL ALACAK 11 Aralık - 25 Aralık",
+   "u": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=zI0LjdUFu1RM%2fBc%2b9hnblONGmv%2fuapX3PbDHjEuIxGfxY924odRHWv3Ve%2f%2bTmJC6KYdsk0nxEZgSg%2b1fy6RrKkdEcCSSuUy11ZXf6FmCw4GbOS4%2bjg5ldd0btDR24GJE",
+   "d": "2026-12-17"
+  },
+  {
+   "s": "Kamu Kurumları İlanları",
+   "t": "ÇANAKKALE ONSEKİZ MART ÜNİVERSİTESİ 2 SÖZLEŞMELİ PERSONEL ALACAK 11 Aralık - 25 Aralık",
+   "u": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=rWdD3d1hQp9UoUcXdQ7gzkHYC2S%2fX0sl1bSsd9ymZAFrads4FrewOM1V%2fTk2ae9qVWpQab9iSy8ghUf41pDgndFZODZHkYNL9C6IG9M2ikhWiAOOP7aydaeULnyHrNmL",
+   "d": "2026-12-17"
+  },
+  {
+   "s": "Kamu Kurumları İlanları",
+   "t": "BURSA TEKNİK ÜNİVERSİTESİ 2 SÖZLEŞMELİ DESTEK PERSONELİ ALACAK 10 Aralık - 28 Aralık",
+   "u": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=hK33hed4VtTfTX4n1KpYkLGJEpDK2bQoqEX87cxRUcVxDUtFRWEuTD17GZPvuXYVLY2ZSrUKLWh5zpcolP1uDNInr%2fTIFyZHHzxBQHGkpzi66S6HNpFtqFiJ7Cn37vdq",
+   "d": "2026-12-17"
+  },
+  {
+   "s": "Kamu Kurumları İlanları",
+   "t": "MUNZUR ÜNİVERSİTESİ 10 SÖZLEŞMELİ PERSONEL ALACAK 9 Aralık - 23 Aralık",
+   "u": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=NMjOWWDMBn3QWXVen%2fcN94LTNUGMdZN%2beXbh7urOoVTRAoGMl3BnzYSoCAA766jDp%2bp6ild6V59GFGwlL%2f2o7IM1gCkjy1SZwH1ivmEZE5u0rVmDfaQrGtffMpLyxR3h",
+   "d": "2026-12-17"
+  },
+  {
+   "s": "Kamu Kurumları İlanları",
+   "t": "MİLLİ SAVUNMA BAKANLIĞI KARA KUVVETLERİ KOMUTANLIĞI 2026 YILI (2026/3 DÖNEM) SÖZLEŞMELİ ER TEMİNİ 9 Aralık - 29 Aralık",
+   "u": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=RXFWJ0sbwwgqR5evd6ebXQjKSDvS0Uo7By%2fT7gX0EMspLd7Tp%2fv7Jg6U2ARlslW3RUcYi3J8qqI9znUlTfO%2b%2bo6oWkbRUSP2R0vkpX7a29YTQn%2b2EXABJudgGSBUnwA6",
+   "d": "2026-12-17"
+  },
+  {
+   "s": "Kamu Kurumları İlanları",
+   "t": "ALANYA ALAADDİN KEYKUBAT ÜNİVERSİTESİ 23 SÖZLEŞMELİ PERSONEL ALACAK 8 Aralık - 22 Aralık",
+   "u": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=nPsTGlfCLh5ZVq5Y8iUowchCxKrkOis6USZV6JQLmvwcQPJy7dz8vUbY9X%2b88%2fZpijQB8cZTmQHHwBNP%2byyT7n2kHrPLTYjmCvTid2Pi6L06YLIBmluRB5uDc5giNHEj",
+   "d": "2026-12-17"
+  },
+  {
+   "s": "Kamu Kurumları İlanları",
+   "t": "SİVAS BİLİM VE TEKNOLOJİ ÜNİVERSİTESİ 2 (İKİ) ADET SÖZLEŞMELİ PERSONEL ALACAK 8 Aralık - 22 Aralık",
+   "u": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=DBKECTg9vBlAyphheLLIHNuQ4GG4zBTsb7zf3TxqfZgnU2MqBd0xzzHyX926XHuuBgwCMjayvfZOYme%2bJkmeOiObBKkHmzzxqytDCSZJj%2b%2bo3aHLy40maiOeoVDIYAhD",
+   "d": "2026-12-17"
+  },
+  {
+   "s": "Kamu Kurumları İlanları",
+   "t": "KÜLTÜR VE TURİZM BAKANLIĞI 6 SÖZLEŞMELİ RESTORATÖR ALACAK 16 Aralık - 30 Aralık",
+   "u": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=Wc%2bvfnOgjzbrpzHcH5XlF%2foSR2FknizNYGTDED%2fk0058UvJE9uDJlhfuAYe%2bKAPX11daE4L0mhEweybopqHFT2idiLqksCE1c%2fYxdh4%2fkGzUUggmNgVt4%2bxTkOcN26Lr",
+   "d": "2026-12-17"
+  },
+  {
+   "s": "Kamu Kurumları İlanları",
+   "t": "İSTANBUL ÜNİVERSİTESİ-CERRAHPAŞA 59 ADET SÖZLEŞMELİ PERSONEL ALACAK 5 Aralık - 22 Aralık",
+   "u": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=%2bKkKAGjGtDtG3d5UMZCrVSz3IyI626fiAU1iFZ1we1jreiXvelb89l4sKbWJJ2gyEmsi6swqEsIWNhtVttzMdC25RMAD4vWSBME5EfTkdNWkHTkrSZZ%2fknunoN5AmKox",
+   "d": "2026-12-17"
+  },
+  {
+   "s": "Kamu Kurumları İlanları",
+   "t": "ANKARA KALKINMA AJANSI 2 SüREKLİ İŞÇİ ALACAK 25 Aralık - 11 Ocak",
+   "u": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=PiBATU9PwucG7R3ykOIrBWCVV5uHkF8tIW3BL%2b5w%2bpWob7d%2bLwOHuPClu%2f%2fKFFCbwVgFuOqclTV%2bNzwYcPfkj%2bzqfVvtGeTOil4A9fXytoocDIKgfp3Ec%2fy0SwcLFwFf",
+   "d": "2026-12-17"
+  },
+  {
+   "s": "Kamu Kurumları İlanları",
+   "t": "EMNİYET GENEL MÜDÜRLÜĞÜ 1 SÖZLEŞMELİ PİLOT ALACAK 14 Aralık - 18 Aralık",
+   "u": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=EHs40moyoyJJ8sY8Wq8bYbY%2bbKIPQtjkB%2fLPeX%2fI6wojeKNYFlAtWnlsT8db7kFYnLuJ6j79G5FT4kM2Mmn2kG%2fPyYsoofJWf7Y9vVT5Wp6us1MAXF1NOPz7wbaWr22O",
+   "d": "2026-12-17"
+  },
+  {
+   "s": "Kamu Kurumları İlanları",
+   "t": "SELÇUK ÜNİVERSİTESİ 18 SÖZLEŞMELİ PERSONEL ALACAK 4 Aralık - 21 Aralık",
+   "u": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=x4srKgkKUGfGbkRml89%2bgP88HQ7oCAKyIDSpTuCkvXg%2fF6QTzH%2fy1%2f5NwOOpdzo%2biAPgGeypTZNJySNLj2oVyAlT7dF52z%2fskkKZrefFLzUpJ8PI%2f%2fzX3omAEFCWwsah",
+   "d": "2026-12-17"
+  },
+  {
+   "s": "Kamu Kurumları İlanları",
+   "t": "KARAYOLLARI GENEL MÜDÜRLÜĞÜ 14 SÖZLEŞMELİ PERSONEL ALACAK 3 Aralık - 17 Aralık",
+   "u": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=DgPsJl4vHJCZi3hmtigsZMrESybM5G2sIuwIy0Nj5FNRVMl7Vfc0BUwP07u23gUJZI%2bNoTd8mxxYFsU8tPbo0znoFgST%2bRt0jDqNuYPKjncYajsRZF7ZyebM1Y6spzpU",
+   "d": "2026-12-17"
+  },
+  {
+   "s": "Kamu Kurumları İlanları",
+   "t": "YURTDIŞI TÜRKLER VE AKRABA TOPLULUKLAR BAŞKANLIĞI 11 SÖZLEŞMELİ ALAN UZMANI ALACAK 2 Aralık - 25 Aralık",
+   "u": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=WhI6Ng2W3D8bq%2f%2fqEqmupijfJfJasKEEPilwMDntZsnKKcDUL4nKtc99prJRUVUJN62JIk0hVVkpsogEffswcS6hibaMgvULE5PeTg%2fP49zno5412tiC1wuJjFcvuUjQ",
+   "d": "2026-12-17"
+  },
+  {
+   "s": "Kamu Kurumları İlanları",
+   "t": "HAKİMLER VE SAVCILAR KURULU 8 MEMUR ALACAK 14 Aralık - 18 Aralık",
+   "u": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=VCXW2yKAA5%2bEmff71LEPICSaw2DYR5yexM%2bJKbRA0s5GtYR4gtfJvjdJH0j5V7lyhCmLi1rRN6jETTOfdhoZ6haotuMTgRyrs87iVZ0nw27DsMrr3rcZCsOXTUMWIyrW",
+   "d": "2026-12-17"
+  },
+  {
+   "s": "Kamu Kurumları İlanları",
+   "t": "DİCLE KALKINMA AJANSI 4 SÖZLEŞMELİ UZMAN PERSONEL ALACAK 4 Aralık - 18 Aralık",
+   "u": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=toT8SyMkbceiNLJ2ULiCRaAxS6jH647MgKA4dK4nXLDrkrwLEfMOz%2bmFXH5ZzRmYImnYhVQlkmiLK1n1dfwEzsvYsiHAKEi91WF2c44yj8A%2fAG86E6f6OBDHuTX84NGE",
+   "d": "2026-12-17"
+  },
+  {
+   "s": "Kamu Kurumları İlanları",
+   "t": "SAVUNMA SANAYİİ BAŞKANLIĞI 26 PROJE BAZLI SÖZLEŞMELİ PERSONEL ALACAK 20 Kasım - 21 Aralık",
+   "u": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=WT3oNAIlzGTM783XVtM0%2bzyjBItg22NfnSZxmbG7JiRPmlco2zc9Sgj%2bITYOdm97OHgIzbTTctSEhGjdpvRnG0BjHLWBnTkEgNkH9Zs5Xv%2fWQ3RS7faL1iWm2Ndh8O9n",
+   "d": "2026-12-17"
+  },
+  {
+   "s": "Kamu Kurumları İlanları",
+   "t": "SAĞLIK BAKANLIĞI 9 SÖZLEŞMELİ BİLİŞİM PERSONELİ ALACAK ( 17 Aralık - 4 Ocak)",
+   "u": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=18PTCCT2sKpwgkiIlALWl08XW00Hdbw0U%2ft2LJVueWbm51bOCwdM7NDSj63RfTYlTU404W%2f89zqT%2feMhgAAw8vwQTGXgeDsdEPTAStXjAlHM%2ffcmiFqfXHG4Wiw%2fUYNp",
+   "d": "2026-12-17"
+  },
+  {
+   "s": "Kamu Kurumları İlanları",
+   "t": "KADIKÖY (İSTANBUL) BELEDİYE BAŞKANLIĞI 31 ZABITA MEMURU ALACAK ( 15 Mart - 19 Mart)",
+   "u": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=GBWodrXesmr48S%2fbREg3QrbYWW2PZlxXBCjTiH%2bkZdX%2fdT9aSE%2foypxfeTg7ElertfAvqOnG3RX3KDogvdhfwqdq%2baqZKBNusb7Xm9TWKR8jqAedEgaML%2bKqaKNSevdP",
+   "d": "2026-12-17"
+  },
+  {
+   "s": "Kamu Kurumları İlanları",
+   "t": "KADIKÖY (İSTANBUL) BELEDİYE BAŞKANLIĞI 31 ZABITA MEMURU ALACAK ( 15 Mart - 19 Mart)",
+   "u": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=45RpraKaEvvFKnPJ0qSL5NwrbBl7fLAjODYvacTn8iDub8M2Y6KDX%2bMm476uxwwrh8KXYz2HGZiCJpTinqx0rJkxqePhlL5S6B7XmtNfoOF0fPatdzyIx1Is4igEJmWO",
+   "d": "2026-12-17"
+  },
+  {
+   "s": "Kamu Kurumları İlanları",
+   "t": "KADIKÖY (İSTANBUL) BELEDİYE BAŞKANLIĞI 31 ZABITA MEMURU ALACAK ( 15 Mart - 19 Mart)",
+   "u": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=WwXdF%2f7HZ5OCuXej7J%2blBbRoATmMTrV1JNLSBKIhdax8FXNg8GhAzBumxH%2bq3CiGiZ6%2fjTpWOowGb7lFbJoFi9iEBnvI8eCHIaDIivSoR6njggj%2bttQ4EtqvONJ1%2beoR",
+   "d": "2026-12-17"
+  },
+  {
+   "s": "Kamu Kurumları İlanları",
+   "t": "KADIKÖY (İSTANBUL) BELEDİYE BAŞKANLIĞI 31 ZABITA MEMURU ALACAK ( 15 Mart - 19 Mart)",
+   "u": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=Qm%2bTzsxYvSkh1589fIqufOd5m%2fd0SYNAPf%2bqUKgp2amCmr%2fJsdTN3YyHkcPKtmxgWIajtbgNhqmJKMVGXv1EdTn1AoUcWIbZLJW5G1TyFo7aZGAyPTaTSdG7BhblOua7",
+   "d": "2026-12-17"
+  },
+  {
+   "s": "Kamu Kurumları İlanları",
+   "t": "DOĞA KORUMA VE MİLLİ PARKLAR GENEL MÜDÜRLÜĞÜ 8 SÖZLEŞMELİ BİLİŞİM PERSONELİ ALACAK ( 17 Aralık - 27 Aralık)",
+   "u": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=RR0PvngQk07XUMVtEdotXkNKNjVBC5uKhVSUqFUS0eMGroq57Dv%2fIWbOJ9BUDsYQmTzCMTKUNqCCfdLEQBwNzKLQGCH5hBKrpWyHHKtGC%2fR32E08B0KJw6DKnLwf%2bfC0",
+   "d": "2026-12-17"
+  },
+  {
+   "s": "Kamu Kurumları İlanları",
+   "t": "KONYA BÜYÜKŞEHİR BELEDİYE BAŞKANLIĞI 146 MEMUR ALACAK ( 9 Şubat - 11 Şubat)",
+   "u": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=kEFUrTijE5tJ25MbE8BLEBpZskImQ9sOSgc755vtufuFPmSjkOx%2bEMjiIOefjwc3NVZtJzEtqa7LYSsZfewpL149npNrDFr7or6lYjWZY48kenUvw4HwnIlU5l2l0YwP",
+   "d": "2026-12-17"
+  },
+  {
+   "s": "Kamu Kurumları İlanları",
+   "t": "HACETTEPE ÜNİVERSİTESİ 3 SÖZLEŞMELİ BİLİŞİM PERSONELİ ALACAK ( 15 Aralık - 30 Aralık)",
+   "u": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=mrIV4dGEMFQ0iUXnDxK0GFCUbJve%2bPieA42jmgDoMmIADJoEcXK0Ypwesk33l1WVSy4euSfaTwVmQrgwM3aLspUsbUwgNEd9xs8FbrOf1n2w6x%2bloLXxTS2Xi9mEKmlX",
+   "d": "2026-12-17"
+  },
+  {
+   "s": "Kamu Kurumları İlanları",
+   "t": "ADALET BAKANLIĞI 22 SÖZLEŞMELİ BİLİŞİM PERSONELİ ALINACAKTIR. ( 15 Aralık - 29 Aralık)",
+   "u": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=V7hMrY5BAgRUBqzUo5u9LJoda6xfD1YtixM9JKDK7Bm6y5z9FGfOrvyT78ayjj%2fkKAo46ivHNPP%2b27R2CZil4ch5ZMi51QbDZK5k9tMDPRfbIOONdj1BczLSayfxGKzo",
+   "d": "2026-12-17"
+  },
+  {
+   "s": "Kamu Kurumları İlanları",
+   "t": "ADALET BAKANLIĞI 18 SÖZLEŞMELİ MÜHENDİS ALINACAKTIR. ( 15 Aralık - 29 Aralık)",
+   "u": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=IBNwum86mQGFxvypskM0XmnXABEseKBbvokYbL7QlN8%2frzHmvL4I0BnYp8ERsnh1V0WNjEJ5y8VhYaDvsirOll8E3UNnbzKWgR%2fQCCWRH3%2bU0C%2bBvArGKv0LycZ%2b86I5",
+   "d": "2026-12-17"
+  },
+  {
+   "s": "Kamu Kurumları İlanları",
+   "t": "MARDİN ARTUKLU ÜNİVERSİTESİ 2 SÖZLEŞMELİ PERSONEL ALACAK ( 15 Aralık - 29 Aralık)",
+   "u": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=gl%2fwBeYovn1awnuDm8eLPpqyrrPqiVqOlvbJNDCB5v1RsVQdZ7OCs7%2bOtwit08ScAC%2frI1yAENWK9g58NMaU10r0tW9cCLbnEAYRzADgXCf7rU5WxN2Za2pk1BOOPp%2bc",
+   "d": "2026-12-17"
+  },
+  {
+   "s": "Kamu Kurumları İlanları",
+   "t": "TÜRKİYE PETROLLERİ ANONİM ORTAKLIĞI 118 KİŞİLİK LİSANS MEZUNU PERSONEL ALICAK ( 15 Aralık - 21 Aralık)",
+   "u": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=tY9PVI0pOuBx0qZzCTEiAOSMcCcpIH37vyQcbdx8gZ0EnDaZNBYgk9YAU9IwNAk%2fuyJy%2fncwXAiMtF6C0AlREzyFP01IYn56XUGCqDQ%2fUIuJX%2foygAM3WjOiGA6TPHUf",
+   "d": "2026-12-17"
+  },
+  {
+   "s": "Kamu Kurumları İlanları",
+   "t": "TÜRKİYE PETROLLERİ ANONİM ORTAKLIĞI 23 KİŞİLİK ÖNLİSANS MEZUNU PERSONEL ALACAK ( 15 Aralık - 21 Aralık)",
+   "u": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=MyTRqNXwnyFlZrfI4NrgJE2gpLA%2fU5Im53IhYxSVXnNyhcb20mm2jWZTVETvlczHEEIKhAkhH53BO3PtkBbt00FmN8zt7p5%2fEfjPQ3ylyYNk8a09dvumkiClb38h9p4J",
+   "d": "2026-12-17"
+  },
+  {
+   "s": "Kamu Kurumları İlanları",
+   "t": "TÜRKİYE PETROLLERİ ANONİM ORTAKLIĞI 3 KİŞİLİK ÖNLİSANS MEZUNU PERSONEL ALACAK ( 15 Aralık - 21 Aralık)",
+   "u": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=JGs7IdJ4f8VcNeS55EV%2fS7f0uCXR6Td%2fzCgZKrEnTXEsDBoCaDn8TE3W5YJzBz3ZiLU%2bIGFB7JNuFDMaY%2bGP%2buzwAMdSHyJueOo%2fZlXob9AAZwsaqlHAPOhX4lHqtqaV",
+   "d": "2026-12-17"
+  },
+  {
+   "s": "Kamu Kurumları İlanları",
+   "t": "TÜRKİYE PETROLLERİ ANONİM ORTAKLIĞI 5 KİŞİLİK ÖNLİSANS MEZUNU PERSONEL ALACAK ( 15 Aralık - 21 Aralık)",
+   "u": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=KS%2fO55%2bkbcXrCb%2beiN%2bQXqHr6NB7BHxx3QHTSwIUm%2fLK6hsp0vlvRvXZGJNDAZuzQuYrkv7eklZbjYQ6RoN8ik2l8pWuZILKy7HEeLQjTulQ9sp4xKxNt1QjMDyRSDz0",
+   "d": "2026-12-17"
+  },
+  {
+   "s": "Kamu Kurumları İlanları",
+   "t": "TÜRKİYE PETROLLERİ ANONİM ORTAKLIĞI 14 KİŞİLİK ÖNLİSANS MEZUNU PERSONEL ALACAK ( 15 Aralık - 21 Aralık)",
+   "u": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=fHaUh81%2bwKOqK05d8Uvi8TvQrY46MI6aHdRo1CS0OGi5x3iSaRBbLO2OZ4sIHEwKBfHVkG%2bTwHUUrGFEulFaBy%2fFUJRiI3mlCFF3PnTXTP8Q8BUXFtXtNJgJQSO1QHL5",
+   "d": "2026-12-17"
+  },
+  {
+   "s": "Kamu Kurumları İlanları",
+   "t": "TÜRKİYE PETROLLERİ ANONİM ORTAKLIĞI 9 KİŞİLİK ÖNLİSANS MEZUNU PERSONEL ALACAK ( 15 Aralık - 21 Aralık)",
+   "u": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=a%2feaUgROzrT0j7tPpZo8O3ioeVCDy2N3u1vZyKo0QF0tg0eyAvrJuwbYCgOReZNvTGHxNM0I2PUbKHru2wpSGbAzh6AY%2fD9ojdWpKa2dJzxa9XZNry5yb13FriohPe9k",
+   "d": "2026-12-17"
+  },
+  {
+   "s": "Kamu Kurumları İlanları",
+   "t": "EMİRDAĞ BELEDİYE BAŞKANLIĞI 2 SÖZLEŞMELİ PERSONEL ALACAK ( 20 Ocak - 22 Ocak)",
+   "u": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=3pj%2bjc4f61EEv17unODjsDrnOzUl2siM9e1unlSKCARQcGRNaPhqHX4o7vtR1wHuqEh08GSFeluirASae%2bW%2fqFiuZ2M88soRlSHjBa3KdItfK9tkg1SIYAdgMpEwWnDG",
+   "d": "2026-12-17"
+  },
+  {
+   "s": "Kamu Kurumları İlanları",
+   "t": "İPEKYOLU KALKINMA AJANSI 2 SÖZLEŞMELİ PERSONEL ALACAK ( 6 Ocak - 20 Ocak)",
+   "u": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=zg2kBvK%2byndic48hNSE2msarZ3035ZibeW1AkkZGcS%2b0q209SsZftnOpPvyAafhm7MA2h%2fs%2f2SqReMse42NFnJ3IetDa7HoWOGmFRmey2%2f4WUIbud4en0mYcWjBSmF%2fN",
+   "d": "2026-12-17"
+  },
+  {
+   "s": "Kamu Kurumları İlanları",
+   "t": "SİBER GÜVENLİK BAŞKANLIĞI SÖZLEŞMELİ (4/B) PERSONEL ALIMI İLANI ( 14 Aralık - 25 Aralık)",
+   "u": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=CWAT%2f0XSDHOad%2bQN3GE2DEvzlXwDTe98jhqI86W4Oh%2bUo%2bEXdgjycBJcWe4HDY2g9fzXd6e%2few8%2bzCmxamC8kiY25s1OeubqNxin%2feUbqmU%2fzy31OfntsC5vwzLWtJ1U",
+   "d": "2026-12-17"
+  },
+  {
+   "s": "Kamu Kurumları İlanları",
+   "t": "T.C.DEVLET DEMİRYOLLARI İŞLETMESİ GENEL MÜDÜRLÜĞÜ 47 ENGELLİ VE 20 ESKİ HÜKÜMLÜ/TMY İŞÇİ ALACAK ( 14 Aralık - 18 Aralık)",
+   "u": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=F9OjDysQZaalpQKbjoz3zMNyf2HICyxUkg6L%2brYZCkQJQYUTuEi2Tg8UOw6TRFKP2tMHeMokBp2vEK9Tgz20cm3zt4rFBMOR772HB%2fz3RtAP3v0jdoZ9LwN1OEavrcHs",
+   "d": "2026-12-17"
+  },
+  {
+   "s": "Kamu Kurumları İlanları",
+   "t": "ORMAN GENEL MÜDÜRLÜĞÜ 76 SÖZLEŞMELİ PERSONEL ALACAK ( 14 Aralık - 28 Aralık)",
+   "u": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=TmmVMGmZT8oIg%2bv15iI%2bOeZFsFZLarzFPJSEvBLXDD%2fxubtJ7ebWpNLYWo5lQJUvr30xDq22CofCB3VLBStTUzLQ%2bOkBlG8K8%2bwvKnTDG8B7o5DJGOpMF%2b%2bVknTCN0Fw",
+   "d": "2026-12-17"
+  },
+  {
+   "s": "Kamu Kurumları İlanları",
+   "t": "ATATÜRK ÜNİVERSİTESİ 5 SÖZLEŞMELİ PERSONEL ALACAK ( 14 Aralık - 28 Aralık)",
+   "u": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=6MEnJplIKdPd25DVRNiz6qZOmofLjAgjmqFnz3S4QFF%2fd6o0cGQdHH6xhv0zs6ANw4eQC1thX%2fWqtXnhI%2bfeoc2C8NAObJKaUu2%2byWUCH%2b%2fvq6RnGe9ocaxvNyGMBhiF",
+   "d": "2026-12-17"
+  },
+  {
+   "s": "Kamu Kurumları İlanları",
+   "t": "GAZİ ÜNİVERSİTESİ 20 SÖZLEŞMELİ PERSONEL ALACAK ( 14 Aralık - 29 Aralık)",
+   "u": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=9hWvXruUhp4ffhdP4Ti1tUGLkWFesyh8KO9cJC%2bLiZNO%2bGuo%2fQUYbNRMbZN%2b3HhIZ5nfVrrsuv9UnGcuTFkF93b46JYzOgMnmeGl67%2b%2bl7KHDvA4Ch%2b4D32%2bASf198LC",
+   "d": "2026-12-17"
+  },
+  {
+   "s": "Kamu Kurumları İlanları",
+   "t": "ÇANAKKALE ONSEKİZ MART ÜNİVERSİTESİ 2 SÖZLEŞMELİ PERSONEL ALACAK ( 11 Aralık - 25 Aralık)",
+   "u": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=bqNL%2bFZ1NtCzE66bVW50Y1fRlZ9V34xZPhzK4hsrizeAgwhUeI8tbhOvMlebeAztHsbAoVPLt4ARjZ8ogsgM4AO8MVb2%2bW9tWzzZ9ESYVu1id8GxpGl1i8p7rsTrGTBh",
+   "d": "2026-12-17"
+  },
+  {
+   "s": "Kamu Kurumları İlanları",
+   "t": "MARMARA ÜNİVERSİTESİ 3 SÖZLEŞMELİ PERSONEL ALACAK ( 11 Aralık - 25 Aralık)",
+   "u": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=lObD7MemQAEdvufOtQPbeqCpD8JphgOnTCkE9qiBwYG5ls3Rn6AktrrVtaDCseF6IOtu6F47gS9joCO%2bJ%2fYW5%2b5LSxZEtTUmrUnmDNcmTqsVsJH38pK7LVhiUTsA7BM1",
+   "d": "2026-12-17"
+  },
+  {
+   "s": "Kamu Kurumları İlanları",
+   "t": "TARIM VE ORMAN BAKANLIĞI 128 SÖZLEŞMELİ PERSONEL ALACAK ( 14 Aralık - 20 Aralık)",
+   "u": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=bUtbU3INPLpIbIf6zO%2fZKFoaalhMhP5s3Vzf%2fA6g%2f5Jec7Ufuryw6inUzW763ZHcmAXjt6QoA%2fYVqmzIFczG%2fgewmrXhLAy%2b%2bCBBeHyNi6FJ2vSxZ4w%2fpaFdbeJ2zfJh",
+   "d": "2026-12-17"
+  },
+  {
+   "s": "Kamu Kurumları İlanları",
+   "t": "BURSA TEKNİK ÜNİVERSİTESİ 2 SÖZLEŞMELİ DESTEK PERSONELİ ALACAK ( 10 Aralık - 28 Aralık)",
+   "u": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=BP6fhs%2bQPtUEHp4yruORLQIZd7qeiCsWHCjyeyuFFxs2%2bKAZ6ujECGjiNcMslPeyyAl3LhlTxaz9WZM7evvqa7wVupKs5U9sbzefYEJhGSGahYW2sbOfW1amC43JtS4t",
+   "d": "2026-12-17"
+  },
+  {
+   "s": "Kamu Kurumları İlanları",
+   "t": "MUNZUR ÜNİVERSİTESİ 10 SÖZLEŞMELİ PERSONEL ALACAK ( 9 Aralık - 23 Aralık)",
+   "u": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=tjC0uQC5tl9cCIrX%2ffbDBavLypAxfLLjPCIFUJhSEHNubpgdKbVJ9%2fYvk75X9f7rYgZgF7HoflvG0ounh88fU%2bSu7I1DadaRraJHuSvNyef4NEmxNBxZm3BD17wtUJpO",
+   "d": "2026-12-17"
+  },
+  {
+   "s": "Kamu Kurumları İlanları",
+   "t": "MİLLİ SAVUNMA BAKANLIĞI KARA KUVVETLERİ KOMUTANLIĞI 2026 YILI (2026/3 DÖNEM) SÖZLEŞMELİ ER TEMİNİ ( 9 Aralık - 29 Aralık)",
+   "u": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=Hg6TTrfKSPoiW%2bFEdxRuSKeGkuKVRxTkIFZJlnv5wS5GuArmVeGeRkxM80mxa9N92ppTNgto7hpWD1TVqtmL9I3rahHbQ2u7jMF63ckp82NmHl7eam2bYKozqqTnrKGf",
+   "d": "2026-12-17"
+  },
+  {
+   "s": "Kamu Kurumları İlanları",
+   "t": "SİVAS BİLİM VE TEKNOLOJİ ÜNİVERSİTESİ 2 (İKİ) ADET SÖZLEŞMELİ PERSONEL ALACAK ( 8 Aralık - 22 Aralık)",
+   "u": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=26NPCpDWeP5J6LdFpJEd6XHlErIuu0vc1TPzf99PFHEuCOeFKUU4AOP8uHAfi06e4yPs%2bPSlowO1qAOpl0%2bsu4b1uTPMzxgWZrh34qXH%2fRP38BLarjH%2bloiEn1saP3dj",
+   "d": "2026-12-17"
+  },
+  {
+   "s": "Kamu Kurumları İlanları",
+   "t": "ALANYA ALAADDİN KEYKUBAT ÜNİVERSİTESİ 23 SÖZLEŞMELİ PERSONEL ALACAK ( 8 Aralık - 22 Aralık)",
+   "u": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=RudUBaiOx2gBRo6UNvl6j%2bjBjsm1kX2Lz0VVVWbkzG7vstQsyi%2bui7w3Wiz%2bbiMLX4OsFMIsNR%2fEOQLCQm6dG0%2bUWaybUKRqW5dEp6JrmtJKJgXfwge8abF5C%2blBcxgM",
+   "d": "2026-12-17"
+  },
+  {
+   "s": "Kamu Kurumları İlanları",
+   "t": "BOZKÖY BELEDİYE BAŞKANLIĞI 1 ZABITA MEMURU ALACAK ( 18 Ocak - 20 Ocak)",
+   "u": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=xh%2fh01ddyHeSEQcEjqVKhUrG30mTE1h1pKLomYJMKjh4c0FqCEUQGiOCJ2XQZowRNMRXhQ7QxoP9qoOSXxZJ5Icmnl6sJFbyLajpu%2fxcY4s3CsuoL7y1%2fcukXPeyCn3n",
+   "d": "2026-12-17"
+  },
+  {
+   "s": "Kamu Kurumları İlanları",
+   "t": "KÜLTÜR VE TURİZM BAKANLIĞI 6 SÖZLEŞMELİ RESTORATÖR ALACAK ( 16 Aralık - 30 Aralık)",
+   "u": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=RncGMg9rFcH3Dl7%2bLt1EZZrmrTmI612x6GUFUGCopjXPN7jjetv15hlTf3%2bcbtb5e5%2b6hEiu1OgWruiyMGr90XWRc%2fZP%2bxm7J65CuZtEBa%2fk6LLOmt%2fqoncqZoSaqLH2",
+   "d": "2026-12-17"
+  },
+  {
+   "s": "Kamu Kurumları İlanları",
+   "t": "ANKARA KALKINMA AJANSI 2 SüREKLİ İŞÇİ ALACAK ( 25 Aralık - 11 Ocak)",
+   "u": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=8t8Q6jIhwvOvHNt69BPf07lpFFr5y9Bk%2fUHkQJgsWJjnZuUXTf3MNgP5iS23MdsyJFZzj0cnTTfWuN145XoPcKfBTvs3jlJdbOICPV4U6spqWbPlHdKNJZ777hIrqZqA",
+   "d": "2026-12-17"
+  },
+  {
+   "s": "Kamu Kurumları İlanları",
+   "t": "İSTANBUL ÜNİVERSİTESİ-CERRAHPAŞA 59 ADET SÖZLEŞMELİ PERSONEL ALACAK ( 5 Aralık - 22 Aralık)",
+   "u": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=2eyMUx%2bJAF8N6Z0yjnSWlXuXOcjdEzQhwPZtl1HKpiC3zcTnt0V2eZwnpUmeyrmWL%2fWembNhbMIuyx6Yb%2fzwm1LKcDW%2fonDPuF%2fDvY969%2b%2bbb7xHIfeixMxXNfOHLUCO",
+   "d": "2026-12-17"
+  },
+  {
+   "s": "Kamu Kurumları İlanları",
+   "t": "ZEYTİNBURNU BELEDİYE BAŞKANLIĞI 30 ZABITA MEMURU ALACAK ( 11 Ocak - 13 Ocak)",
+   "u": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=AKv70PnxsPPgmmrF9dWqxfNI5qt8QKILVZvkdsT3dpsPq61lBh092IrwbOFkn4z0JV%2fAvdzjNem1u0j6ML72Otq%2fjKaLBRMMDj2NV0nKq2QgCC6bcWDZzpyeWDXegnC0",
+   "d": "2026-12-17"
+  },
+  {
+   "s": "Kamu Kurumları İlanları",
+   "t": "SAFRANBOLU BELEDİYE BAŞKANLIĞI 1 SÖZLEŞMELİ PERSONEL ALACAK ( 25 Ocak - 27 Ocak)",
+   "u": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=VPGPuzFJmqc42Gp2rsWD8bUXOAiiyQWPq7HjirjTi%2f86l0sdA3muOMPASpTWl9BkmUWm5PK9otCDMU94u%2fGgzGNy%2bF2cr%2bpJSvAhmjryPGQVV9mkpsXk7spw1P9g8sHN",
+   "d": "2026-12-17"
+  },
+  {
+   "s": "Kamu Kurumları İlanları",
+   "t": "EMNİYET GENEL MÜDÜRLÜĞÜ 1 SÖZLEŞMELİ PİLOT ALACAK ( 14 Aralık - 18 Aralık)",
+   "u": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=AGb3dsDK9oyH4LNOU2Aw3XetBOpmfbaEYClPiYTGIRCkZmYcYmaBypzfCqBhyTwpWogZWJB%2fERxzlQgGhF8WBSiRzlawHvZF0Nbgi6LTHJYfpQFKV%2fIT1dmDK3Nu3ird",
+   "d": "2026-12-17"
+  },
+  {
+   "s": "Kamu Kurumları İlanları",
+   "t": "SELÇUK ÜNİVERSİTESİ 18 SÖZLEŞMELİ PERSONEL ALACAK ( 4 Aralık - 21 Aralık)",
+   "u": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=R%2fFxYibbG0FTplmwsTjhC8UW%2fkAvtj0C6MGTEIHMDr0ZogiYevyeUUH5dC3kNnJjeKpJPhwLp%2bf7eEixPnVaudPX8YCF84BjttYR74Okcss9ZibP%2fyiRdcrWuYojjqdq",
+   "d": "2026-12-17"
+  },
+  {
+   "s": "Kamu Kurumları İlanları",
+   "t": "KARAYOLLARI GENEL MÜDÜRLÜĞÜ 14 SÖZLEŞMELİ PERSONEL ALACAK ( 3 Aralık - 17 Aralık)",
+   "u": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=QtVfuBGK%2fkP%2b2ajhZGqoFHNu4RJtap%2fnwwjVVyP8m9iAsIUk4DgjQ55sZV6dgYgDNg3bRr5gfb4fXIliIrp1SW0hmfNl3YdXX%2fu5pm%2bRt0EezAqFIKoFDRunbTgiCfJl",
+   "d": "2026-12-17"
+  },
+  {
+   "s": "Kamu Kurumları İlanları",
+   "t": "GEREDE BELEDİYE BAŞKANLIĞI 1 MEMUR ALACAK ( 6 Ocak - 8 Ocak)",
+   "u": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=7JNDHoOlwaBmghEd8bYuvKsZBqKbBLMcBjKuO%2fX0Mqz6gwczOQkjECjiFBTnq8Tqsicg2Apqqbjd2UGhN7VH2CNniw6SfVgPrnE%2fe22y3%2fE7UbLwKFLr%2b1Qg9Ka7xu5a",
+   "d": "2026-12-17"
+  },
+  {
+   "s": "Kamu Kurumları İlanları",
+   "t": "MUCUR BELEDİYE BAŞKANLIĞI 1 MEMUR ALACAK ( 18 Ocak - 20 Ocak)",
+   "u": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=AbGxYAdM17EGsBNlJ%2fuZwgQNCvxJdniRydqsHp%2biAOvNJPlMwnzvmTHbWYvTPION%2fD0yqwiB8BABJ0Xlsi48LuBedZADUoI8rj%2b1i%2b86fzvdMCpSBhjXnqPRO%2b2W33eU",
+   "d": "2026-12-17"
+  },
+  {
+   "s": "Kamu Kurumları İlanları",
+   "t": "YURTDIŞI TÜRKLER VE AKRABA TOPLULUKLAR BAŞKANLIĞI 11 SÖZLEŞMELİ ALAN UZMANI ALACAK ( 2 Aralık - 25 Aralık)",
+   "u": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=ikdT8gb1TZWvN1rfRxzq5lZBQQ5nDyjYUH0bLfR0h1S19bpMQQ%2fV0Ek3AnqJDwOybYYMu9cJt3UlQJtOt6kXxJDss6ns3yJIyFtrqMZtwGmvnhDHe9f0yMSf584quMb2",
+   "d": "2026-12-17"
+  },
+  {
+   "s": "Kamu Kurumları İlanları",
+   "t": "BURSA BÜYÜKŞEHİR BELEDİYE BAŞKANLIĞI 90 MEMUR ALACAK ( 4 Ocak - 8 Ocak)",
+   "u": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=1YOeYR9kFSqOZaVoeoK09YlWTEsWRPv1oMUGiRgw8sLAwy%2bCDzQVEZFdsVFXfzfcAysvgMM04ENN6Vb9eUwNvs9p%2fyuadlIhVVP%2fWKAaJPjR7ByIEDUjYTZWtR1rQiMv",
+   "d": "2026-12-17"
+  },
+  {
+   "s": "Kamu Kurumları İlanları",
+   "t": "BAŞYAYLA BELEDİYE BAŞKANLIĞI 1 SÖZLEŞMELİ PERSONEL ALACAK ( 6 Ocak - 8 Ocak)",
+   "u": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=Hrk2MV5RHePCnnp2bUfjgpjzvCjrOf%2fiFqqdQckwv5426hDD3Osat5Cuyq%2feAOVsvyoPtzDq3xpYAeIxYYacXLMW9YvIMVn4oil1yZphcs8T8yCniheNXIE6wpDf0Y8G",
+   "d": "2026-12-17"
+  },
+  {
+   "s": "Kamu Kurumları İlanları",
+   "t": "HAKİMLER VE SAVCILAR KURULU 8 MEMUR ALACAK ( 14 Aralık - 18 Aralık)",
+   "u": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=oLDhg5rEY12vnzp8lLJtRvpP4X%2f%2b4t0D1z06s8%2fvX%2buyKHTO5kVV3xxqsQ30pKQmtEZdqPeQNvCsLMbN9L%2fqBA0u5pbSCp%2f1gjeJzWHX%2fllk5xLy4Xp%2bgvw2sS5JYnwG",
+   "d": "2026-12-17"
+  },
+  {
+   "s": "Kamu Kurumları İlanları",
+   "t": "MUDURNU BELEDİYE BAŞKANLIĞI 1 SÖZLEŞMELİ PERSONEL ALACAK ( 14 Aralık - 25 Aralık)",
+   "u": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=U0uGXbQUYveXhBDu9Ahl1RlV0MjXaIBhRV13xFrEdELnkIK4y6FE2kB%2fYLEPbtbRCw%2fy%2bIin5eHQkmZyyvuOVBe5XcVvhTtspVWdCDOMW%2b7kSlVz91rzjik7ifnmgBOI",
+   "d": "2026-12-17"
+  },
+  {
+   "s": "Kamu Kurumları İlanları",
+   "t": "DİCLE KALKINMA AJANSI 4 SÖZLEŞMELİ UZMAN PERSONEL ALACAK ( 4 Aralık - 18 Aralık)",
+   "u": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=9waA3qe1oO%2fS5AsW3ncO0yDwnkS%2bZtZRsxw6JsvVyXuOABsfKockY91BeTo4%2ftv2ScDlQvXDHGngZpn3FDbgZWAAKWZ6yBcPfZ8ZjKqZJExL0jsoSt1h45QmEFulNVcG",
+   "d": "2026-12-17"
+  },
+  {
+   "s": "Kamu Kurumları İlanları",
+   "t": "SAVUNMA SANAYİİ BAŞKANLIĞI 26 PROJE BAZLI SÖZLEŞMELİ PERSONEL ALACAK ( 20 Kasım - 21 Aralık)",
+   "u": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=PJiHQFBmCkMGQ0tDe33zejPihb3l0mO9y9yXHmJ2HqP4jfDxr8IdjTltM0x1BhKXnoFfumKC0FSfTtaFsdetwxFpqsAbFVnv3JWbdULMhy9sgwH3aGfCEMk1jMLgkzQP",
+   "d": "2026-12-17"
+  },
+  {
+   "s": "Kamu Kurumları İlanları",
+   "t": "AKSEKİ BELEDİYE BAŞKANLIĞI 1 MEMUR ALACAK ( 21 Aralık - 25 Aralık)",
+   "u": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=LYm4IULAcIGWXxLHnEN1TfWFp0p%2bQrByzriFclcTIlOnip0R7CM4PQzJbK%2fzCBSnLc1WgwLHBjlr297MMPkRw1tP4OC3qrf2apTL7g8Indz7fFSlhXgMbW05AvGZpZvW",
+   "d": "2026-12-17"
+  },
+  {
+   "s": "Kamu Kurumları İlanları",
+   "t": "GÜNDOĞMUŞ BELEDİYE BAŞKANLIĞI 4 MEMUR ALACAK ( 21 Aralık - 5 Ocak)",
+   "u": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=6TDQ5CkN7kadTO0xP7nsgo3PFRxlknZYms7woOAOPginc8jlwOs4sNWllKmKK59vVEl%2fMGRIrTGwkAXL2SV%2bFYF0b9sNImqxc%2fd%2bXblOWSbW%2fQKLb0weBFt0fHSkorvm",
+   "d": "2026-12-17"
+  },
+  {
+   "s": "Kamu Kurumları İlanları",
+   "t": "TANOBA BELEDİYE BAŞKANLIĞI 1 MEMUR ALACAK ( 16 Aralık - 18 Aralık)",
+   "u": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=f6CFnBw9orLzgopObQPU%2fSx1YtT88%2fUSA5weqeP1qhiptavfN2dFhLFOZjpgA7qId1u8vbqQvPDzK5Q3apqOKK6GbZeN8LZnN5ULyN5FqPFU6P53dBhOsdZYih5p2DjN",
+   "d": "2026-12-17"
+  },
+  {
+   "s": "Kamu Kurumları İlanları",
+   "t": "ULA BELEDİYE BAŞKANLIĞI 4 ZABITA MEMURU ALACAK ( 21 Aralık - 23 Aralık)",
+   "u": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=9JKr%2bvs0cqFbjosdmQeIWw8aWB0HVn8S8PjiCESMDCdt2FUb%2bl0DW2Bwj9zAgeZpw86bWBrmhxh7zvS2dYRwSmJZHC3AVmU8BSQ2K0p2hqFlin1t3%2f2clawZ1XtGh8%2bZ",
+   "d": "2026-12-17"
+  },
+  {
+   "s": "Kamu Kurumları İlanları",
+   "t": "KARATAY BELEDİYE BAŞKANLIĞI 9 MEMUR ALACAK ( 14 Aralık - 18 Aralık)",
+   "u": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=jlAWZAiwttCOpBWZK3bZnv8dL5zSHZwIYo3cSPzbpeMNlraD5xUAl7pfwYP0MHwIYIhjGdNC1z7xdK8vlFOUdpdhXJiRKgayhjeqzYDpogVgOQnSZ3aRxjK4l%2b9w%2fkv9",
+   "d": "2026-12-17"
   },
   {
    "s": "İŞKUR",
@@ -95,6 +635,18 @@
    "t": "18 EKİ Türkiye İş Kurumu Genel Müdürlüğü Sözleşmeli Bilişim Personeli Alımı İlanı",
    "u": "https://www.iskur.gov.tr/duyurular/turkiye-is-kurumu-genel-mudurlugu-sozlesmeli-bilisim-personeli-alimi-ilani-1/",
    "d": "2026-12-15"
+  },
+  {
+   "s": "İlan.gov.tr (Akademik)",
+   "t": "SAMSUN ÜNİVERSİTESİ REKTÖRLÜĞÜ — Samsun Üniversitesi Öğretim Elemanı Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2329463/kamu-akademik-personel-akademik-personel-alimlari-samsun-universitesi-ogretim-elemani-alim-ilani",
+   "d": "2026-12-17"
+  },
+  {
+   "s": "İlan.gov.tr (Akademik)",
+   "t": "SAMSUN ÜNİVERSİTESİ REKTÖRLÜĞÜ — Samsun Üniversitesi Öğretim Üyesi Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2329458/kamu-akademik-personel-akademik-personel-alimlari-samsun-universitesi-ogretim-uyesi-alim-ilani",
+   "d": "2026-12-17"
   },
   {
    "s": "İlan.gov.tr (Kamu)",
@@ -1090,12 +1642,6 @@
    "s": "İlan.gov.tr (Kamu)",
    "t": "GAZİOSMANPAŞA BELEDİYE BAŞKANLIĞI — Gaziosmanpaşa Belediye Başkanlığı Zabıta Memuru Alım İlanı",
    "u": "https://www.ilan.gov.tr/ilan/2274518/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-gaziosmanpasa-belediye-baskanligi-zabita-memuru-alim-ilani",
-   "d": "2026-12-10"
-  },
-  {
-   "s": "İlan.gov.tr (Kamu)",
-   "t": "EYYÜBİYE BELEDİYE BAŞKANLIĞI — Eyyübiye Belediye Başkanlığı Zabıta Memuru Alım İlanı",
-   "u": "https://www.ilan.gov.tr/ilan/2274512/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-eyyubiye-belediye-baskanligi-zabita-memuru-alim-ilani",
    "d": "2026-12-10"
   },
   {
