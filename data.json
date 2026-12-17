@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T00:42:51.093397Z",
+ "updated": "2026-12-17T03:34:57.748527Z",
  "sources": [
   {
    "name": "Belediye / Yerel Yönetim",
@@ -27,7 +27,7 @@
    "url": "https://www.resmigazete.gov.tr/",
    "ok": false,
    "count": 0,
-   "error": "Page.goto: Timeout 45000ms exceeded."
+   "error": "bugün uygun başlık yok"
   },
   {
    "name": "İlan.gov.tr (Kamu)",
