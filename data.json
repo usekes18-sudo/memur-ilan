@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T06:44:37.133114Z",
+ "updated": "2026-12-17T09:42:09.669048Z",
  "sources": [
   {
    "name": "Belediye / Yerel Yönetim",
@@ -33,17 +33,17 @@
    "name": "İlan.gov.tr (Kamu)",
    "url": "https://www.ilan.gov.tr/ilan/kategori/8/kamu-akademik-personel",
    "ok": true,
-   "count": 71,
+   "count": 74,
    "error": "",
-   "pages": "12,0,12,12,12,12,12,12,12,12,12,12,12,12,6"
+   "pages": "12,0,12,12,12,12,12,12,12,12,12,12,12,12,11"
   },
   {
    "name": "İlan.gov.tr (Akademik)",
    "url": "https://www.ilan.gov.tr/ilan/kategori/8/kamu-akademik-personel",
    "ok": true,
-   "count": 91,
+   "count": 93,
    "error": "",
-   "pages": "12,0,12,12,12,12,12,12,12,12,12,12,12,12,6"
+   "pages": "12,0,12,12,12,12,12,12,12,12,12,12,12,12,11"
   },
   {
    "name": "Kariyer Kapısı",
@@ -95,6 +95,36 @@
    "t": "18 EKİ Türkiye İş Kurumu Genel Müdürlüğü Sözleşmeli Bilişim Personeli Alımı İlanı",
    "u": "https://www.iskur.gov.tr/duyurular/turkiye-is-kurumu-genel-mudurlugu-sozlesmeli-bilisim-personeli-alimi-ilani-1/",
    "d": "2026-12-15"
+  },
+  {
+   "s": "İlan.gov.tr (Kamu)",
+   "t": "SAĞLIK BAKANLIĞI SAĞLIK BİLGİ SİSTEMLERİ GENEL MÜDÜRLÜĞÜ — Sağlık Bakanlığı Sağlık Bilgi Sistemleri Sözleşmeli Bilişim Personeli Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2329288/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-saglik-bakanligi-saglik-bilgi-sistemleri-sozlesmeli-bilisim-personeli-alim-ilani",
+   "d": "2026-12-17"
+  },
+  {
+   "s": "İlan.gov.tr (Akademik)",
+   "t": "İSTANBUL GELİŞİM ÜNİVERSİTESİ REKTÖRLÜĞÜ — İstanbul Gelişim Üniversitesi Akademik Personel Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2329141/kamu-akademik-personel-akademik-personel-alimlari-istanbul-gelisim-universitesi-akademik-personel-alim-ilani",
+   "d": "2026-12-17"
+  },
+  {
+   "s": "İlan.gov.tr (Akademik)",
+   "t": "İSTANBUL GELİŞİM ÜNİVERSİTESİ REKTÖRLÜĞÜ — İstanbul Gelişim Üniversitesi Akademik Personel Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2329137/kamu-akademik-personel-akademik-personel-alimlari-istanbul-gelisim-universitesi-akademik-personel-alim-ilani",
+   "d": "2026-12-17"
+  },
+  {
+   "s": "İlan.gov.tr (Kamu)",
+   "t": "T.C. HAZİNE VE MALİYE BAKANLIĞI VERGİ DENETİM KURULU BAŞKANLIĞI — Hazine ve Maliye Bakanlığı Vergi Denetim Kurulu Başkanlığı",
+   "u": "https://www.ilan.gov.tr/ilan/2329129/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-hazine-ve-maliye-bakanligi-vergi-denetim-kurulu-baskanligi",
+   "d": "2026-12-17"
+  },
+  {
+   "s": "İlan.gov.tr (Kamu)",
+   "t": "T.C. CUMHURBAŞKANLIĞI DİYANET İŞLERİ BAŞKANLIĞI — Cumhurbaşkanlığı Diyanet İşleri Başkanlığı Diyanet İşleri Uzman Yardımcısı Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2329060/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-cumhurbaskanligi-diyanet-isleri-baskanligi-diyanet-isleri-uzman-yardimcisi-alim-ilani",
+   "d": "2026-12-17"
   },
   {
    "s": "İlan.gov.tr (Kamu)",
