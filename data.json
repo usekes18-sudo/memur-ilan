@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T03:34:57.748527Z",
+ "updated": "2026-12-17T06:44:37.133114Z",
  "sources": [
   {
    "name": "Belediye / Yerel Yönetim",
@@ -33,17 +33,17 @@
    "name": "İlan.gov.tr (Kamu)",
    "url": "https://www.ilan.gov.tr/ilan/kategori/8/kamu-akademik-personel",
    "ok": true,
-   "count": 69,
+   "count": 71,
    "error": "",
-   "pages": "12,0,12,12,12,12,12,12,12,12,12,12,12,12,3"
+   "pages": "12,0,12,12,12,12,12,12,12,12,12,12,12,12,6"
   },
   {
    "name": "İlan.gov.tr (Akademik)",
    "url": "https://www.ilan.gov.tr/ilan/kategori/8/kamu-akademik-personel",
    "ok": true,
-   "count": 90,
+   "count": 91,
    "error": "",
-   "pages": "12,0,12,12,12,12,12,12,12,12,12,12,12,12,3"
+   "pages": "12,0,12,12,12,12,12,12,12,12,12,12,12,12,6"
   },
   {
    "name": "Kariyer Kapısı",
@@ -95,6 +95,24 @@
    "t": "18 EKİ Türkiye İş Kurumu Genel Müdürlüğü Sözleşmeli Bilişim Personeli Alımı İlanı",
    "u": "https://www.iskur.gov.tr/duyurular/turkiye-is-kurumu-genel-mudurlugu-sozlesmeli-bilisim-personeli-alimi-ilani-1/",
    "d": "2026-12-15"
+  },
+  {
+   "s": "İlan.gov.tr (Kamu)",
+   "t": "T.C. CUMHURBAŞKANLIĞI DİYANET İŞLERİ BAŞKANLIĞI — Cumhurbaşkanlığı Diyanet İşleri Başkanlığı Din İşleri Yüksek Kurulu Uzman Yardımcısı Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2329053/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-cumhurbaskanligi-diyanet-isleri-baskanligi-din-isleri-yuksek-kurulu-uzman-yardimcisi-alim-ilani",
+   "d": "2026-12-17"
+  },
+  {
+   "s": "İlan.gov.tr (Kamu)",
+   "t": "T.C. CUMHURBAŞKANLIĞI DİYANET İŞLERİ BAŞKANLIĞI — Cumhurbaşkanlığı Diyanet İşleri başkanlığı Personel Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2329050/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-cumhurbaskanligi-diyanet-isleri-baskanligi-personel-alim-ilani",
+   "d": "2026-12-17"
+  },
+  {
+   "s": "İlan.gov.tr (Akademik)",
+   "t": "BEYKOZ ÜNİVERSİTESİ REKTÖRLÜĞÜ — Beykoz Üniversitesi Rektörlüğü Akademik Personel Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2329035/kamu-akademik-personel-akademik-personel-alimlari-beykoz-universitesi-rektorlugu-akademik-personel-alim-ilani",
+   "d": "2026-12-17"
   },
   {
    "s": "İlan.gov.tr (Kamu)",
