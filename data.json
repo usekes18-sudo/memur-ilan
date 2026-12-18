@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T03:40:30.470509Z",
+ "updated": "2026-12-18T06:43:08.436211Z",
  "sources": [
   {
    "name": "Belediye / Yerel Yönetim",
@@ -33,17 +33,17 @@
    "name": "İlan.gov.tr (Kamu)",
    "url": "https://www.ilan.gov.tr/ilan/kategori/8/kamu-akademik-personel",
    "ok": true,
-   "count": 72,
+   "count": 73,
    "error": "",
-   "pages": "12,0,12,12,12,12,12,12,12,12,12,12,12,7,0"
+   "pages": "12,0,12,12,12,12,12,12,12,12,12,12,12,12,0"
   },
   {
    "name": "İlan.gov.tr (Akademik)",
    "url": "https://www.ilan.gov.tr/ilan/kategori/8/kamu-akademik-personel",
    "ok": true,
-   "count": 79,
+   "count": 83,
    "error": "",
-   "pages": "12,0,12,12,12,12,12,12,12,12,12,12,12,7,0"
+   "pages": "12,0,12,12,12,12,12,12,12,12,12,12,12,12,0"
   },
   {
    "name": "Kariyer Kapısı",
@@ -95,6 +95,36 @@
    "t": "18 EKİ Türkiye İş Kurumu Genel Müdürlüğü Sözleşmeli Bilişim Personeli Alımı İlanı",
    "u": "https://www.iskur.gov.tr/duyurular/turkiye-is-kurumu-genel-mudurlugu-sozlesmeli-bilisim-personeli-alimi-ilani-1/",
    "d": "2026-12-15"
+  },
+  {
+   "s": "İlan.gov.tr (Kamu)",
+   "t": "MERSİN BÜYÜKŞEHİR BELEDİYE BAŞKANLIĞI — Mersin Büyükşehir Belediye Başkanlığı 40 Zabıta Memuru Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2330442/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-mersin-buyuksehir-belediye-baskanligi-40-zabita-memuru-alim-ilani",
+   "d": "2026-12-18"
+  },
+  {
+   "s": "İlan.gov.tr (Akademik)",
+   "t": "GAZİANTEP ÜNİVERSİTESİ REKTÖRLÜĞÜ — Gaziantep Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2330438/kamu-akademik-personel-akademik-personel-alimlari-gaziantep-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
+   "d": "2026-12-18"
+  },
+  {
+   "s": "İlan.gov.tr (Akademik)",
+   "t": "ATILIM ÜNİVERSİTESİ REKTÖRLÜĞÜ — Atılım Üniversitesi Öğretim Üyesi Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2330434/kamu-akademik-personel-akademik-personel-alimlari-atilim-universitesi-ogretim-uyesi-alim-ilani",
+   "d": "2026-12-18"
+  },
+  {
+   "s": "İlan.gov.tr (Akademik)",
+   "t": "ERZİNCAN BİNALİ YILDIRIM ÜNİVERSİTESİ REKTÖRLÜĞÜ — Erzincan Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2330431/kamu-akademik-personel-akademik-personel-alimlari-erzincan-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
+   "d": "2026-12-18"
+  },
+  {
+   "s": "İlan.gov.tr (Akademik)",
+   "t": "BURSA TEKNİK ÜNİVERSİTESİ REKTÖRLÜĞÜ — Bursa Teknik Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2330430/kamu-akademik-personel-akademik-personel-alimlari-bursa-teknik-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
+   "d": "2026-12-18"
   },
   {
    "s": "İlan.gov.tr (Akademik)",
