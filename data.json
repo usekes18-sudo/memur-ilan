@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T06:43:08.436211Z",
+ "updated": "2026-12-18T09:40:54.091517Z",
  "sources": [
   {
    "name": "Belediye / Yerel Yönetim",
@@ -33,17 +33,17 @@
    "name": "İlan.gov.tr (Kamu)",
    "url": "https://www.ilan.gov.tr/ilan/kategori/8/kamu-akademik-personel",
    "ok": true,
-   "count": 73,
+   "count": 75,
    "error": "",
-   "pages": "12,0,12,12,12,12,12,12,12,12,12,12,12,12,0"
+   "pages": "12,0,12,12,12,12,12,12,12,12,12,12,12,12,4"
   },
   {
    "name": "İlan.gov.tr (Akademik)",
    "url": "https://www.ilan.gov.tr/ilan/kategori/8/kamu-akademik-personel",
    "ok": true,
-   "count": 83,
+   "count": 85,
    "error": "",
-   "pages": "12,0,12,12,12,12,12,12,12,12,12,12,12,12,0"
+   "pages": "12,0,12,12,12,12,12,12,12,12,12,12,12,12,4"
   },
   {
    "name": "Kariyer Kapısı",
@@ -95,6 +95,30 @@
    "t": "18 EKİ Türkiye İş Kurumu Genel Müdürlüğü Sözleşmeli Bilişim Personeli Alımı İlanı",
    "u": "https://www.iskur.gov.tr/duyurular/turkiye-is-kurumu-genel-mudurlugu-sozlesmeli-bilisim-personeli-alimi-ilani-1/",
    "d": "2026-12-15"
+  },
+  {
+   "s": "İlan.gov.tr (Akademik)",
+   "t": "KADİR HAS ÜNİVERSİTESİ REKTÖRLÜĞÜ — Kadir Has Üniversitesi Öğretim Üyesi Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2330586/kamu-akademik-personel-akademik-personel-alimlari-kadir-has-universitesi-ogretim-uyesi-alim-ilani",
+   "d": "2026-12-18"
+  },
+  {
+   "s": "İlan.gov.tr (Akademik)",
+   "t": "İZMİR YÜKSEK TEKNOLOJİ ENSTİTÜSÜ REKTÖRLÜĞÜ — İzmir Yüksek Teknoloji Enstitüsü Rektörlüğü Öğretim Üyesi Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2330543/kamu-akademik-personel-akademik-personel-alimlari-izmir-yuksek-teknoloji-enstitusu-rektorlugu-ogretim-uyesi-alim-ilani",
+   "d": "2026-12-18"
+  },
+  {
+   "s": "İlan.gov.tr (Kamu)",
+   "t": "T.C. HAZİNE VE MALİYE BAKANLIĞI — Hazine ve Maliye Bakanlığı Teftiş Başkanlığı Müfettiş Yardımcılığı Giriş Sınav İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2330529/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-hazine-ve-maliye-bakanligi-teftis-baskanligi-mufettis-yardimciligi-giris-sinav-ilani",
+   "d": "2026-12-18"
+  },
+  {
+   "s": "İlan.gov.tr (Kamu)",
+   "t": "ADIYAMAN BELEDİYE BAŞKANLIĞI — Adıyaman Belediye Başkanlığı Memur Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2330446/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-adiyaman-belediye-baskanligi-memur-alim-ilani",
+   "d": "2026-12-18"
   },
   {
    "s": "İlan.gov.tr (Kamu)",
