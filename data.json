@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T18:28:10.267292Z",
+ "updated": "2026-12-19T21:24:52.093133Z",
  "sources": [
   {
    "name": "Belediye / Yerel Yönetim",
@@ -25,9 +25,9 @@
   {
    "name": "Resmî Gazete",
    "url": "https://www.resmigazete.gov.tr/",
-   "ok": false,
-   "count": 0,
-   "error": "bugün uygun başlık yok"
+   "ok": true,
+   "count": 1,
+   "error": ""
   },
   {
    "name": "İlan.gov.tr (Kamu)",
@@ -95,6 +95,12 @@
    "t": "18 EKİ Türkiye İş Kurumu Genel Müdürlüğü Sözleşmeli Bilişim Personeli Alımı İlanı",
    "u": "https://www.iskur.gov.tr/duyurular/turkiye-is-kurumu-genel-mudurlugu-sozlesmeli-bilisim-personeli-alimi-ilani-1/",
    "d": "2026-12-15"
+  },
+  {
+   "s": "Resmî Gazete",
+   "t": "Kahramanmaraş Sütçü İmam Üniversitesi Lisansüstü Eğitim-Öğretim Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
+   "u": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261220-2.htm",
+   "d": "2026-12-19"
   },
   {
    "s": "İlan.gov.tr (Akademik)",
