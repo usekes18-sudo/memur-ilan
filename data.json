@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T03:33:22.122030Z",
+ "updated": "2026-12-20T06:38:46.899062Z",
  "sources": [
   {
    "name": "Belediye / Yerel Yönetim",
@@ -13,7 +13,7 @@
    "url": "https://kamuilan.sbb.gov.tr/",
    "ok": false,
    "count": 0,
-   "error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://kamuilan.sbb.gov.tr/"
+   "error": "bölge kısıtlaması (403)"
   },
   {
    "name": "İŞKUR",
