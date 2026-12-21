@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T00:12:45.407553Z",
+ "updated": "2026-12-21T10:05:17.051417Z",
  "sources": [
   {
    "name": "Belediye / Yerel Yönetim",
@@ -33,17 +33,17 @@
    "name": "İlan.gov.tr (Kamu)",
    "url": "https://www.ilan.gov.tr/ilan/kategori/8/kamu-akademik-personel",
    "ok": true,
-   "count": 68,
+   "count": 80,
    "error": "",
-   "pages": "12,0,12,12,12,12,12,12,12,12,12,12,7,0"
+   "pages": "12,0,12,12,12,12,12,12,12,12,12,12,12,12,4"
   },
   {
    "name": "İlan.gov.tr (Akademik)",
    "url": "https://www.ilan.gov.tr/ilan/kategori/8/kamu-akademik-personel",
    "ok": true,
-   "count": 71,
+   "count": 80,
    "error": "",
-   "pages": "12,0,12,12,12,12,12,12,12,12,12,12,7,0"
+   "pages": "12,0,12,12,12,12,12,12,12,12,12,12,12,12,4"
   },
   {
    "name": "Kariyer Kapısı",
@@ -100,6 +100,132 @@
    "s": "Resmî Gazete",
    "t": "Ağrı İbrahim Çeçen Üniversitesi Lisansüstü Eğitim ve Öğretim Yönetmeliği",
    "u": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261221-1.htm",
+   "d": "2026-12-21"
+  },
+  {
+   "s": "İlan.gov.tr (Kamu)",
+   "t": "KADIKÖY BELEDİYESİ — Kadıköy Belediye Başkanlığı Zabıta Memur Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2332389/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-kadikoy-belediye-baskanligi-zabita-memur-alim-ilani",
+   "d": "2026-12-21"
+  },
+  {
+   "s": "İlan.gov.tr (Kamu)",
+   "t": "EMNİYET GENEL MÜDÜRLÜĞÜ POLİS AKADEMİSİ BAŞKANLIĞI — Ankara Emniyet Genel Müdürlüğü Polis Akademisi Başkanlığı 8.Dönem PAEM Sivil Kaynaklı Adayların Giriş Sınav İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2332353/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-ankara-emniyet-genel-mudurlugu-polis-akademisi-baskanligi-8-donem-paem-sivil-kaynakli-adaylarin-giris-sinav-ilani",
+   "d": "2026-12-21"
+  },
+  {
+   "s": "İlan.gov.tr (Akademik)",
+   "t": "ZONGULDAK BÜLENT ECEVİT ÜNİVERSİTESİ REKTÖRLÜĞÜ — Zonguldak Bülent Ecevit Üniversitesi Öğretim Üyesi Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2332338/kamu-akademik-personel-akademik-personel-alimlari-zonguldak-bulent-ecevit-universitesi-ogretim-uyesi-alim-ilani",
+   "d": "2026-12-21"
+  },
+  {
+   "s": "İlan.gov.tr (Akademik)",
+   "t": "NECMETTİN ERBAKAN ÜNİVERSİTESİ REKTÖRLÜĞÜ — Necmettin Erbakan Üniversitesi (İptal İlanı)",
+   "u": "https://www.ilan.gov.tr/ilan/2332320/kamu-akademik-personel-akademik-personel-alimlari-necmettin-erbakan-universitesi-iptal-ilani-",
+   "d": "2026-12-21"
+  },
+  {
+   "s": "İlan.gov.tr (Akademik)",
+   "t": "YAŞAR ÜNİVERSİTESİ REKTÖRLÜĞÜ — Yaşar Üniversitesi Rektörlüğü Öğretim Görevlisi Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2332300/kamu-akademik-personel-akademik-personel-alimlari-yasar%C2%A0universitesi%C2%A0rektorlugu-ogretim-gorevlisi-alim-ilani",
+   "d": "2026-12-21"
+  },
+  {
+   "s": "İlan.gov.tr (Kamu)",
+   "t": "KONYA BÜYÜKŞEHİR BELEDİYE BAŞKANLIĞI — Konya Büyükşehir Belediye Başkanlığı İtfaiye Eri Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2332299/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-konya-buyuksehir-belediye-baskanligi-itfaiye-eri-alim-ilani",
+   "d": "2026-12-21"
+  },
+  {
+   "s": "İlan.gov.tr (Kamu)",
+   "t": "TCDD İŞLETMESİ GENEL MÜDÜRLÜĞÜ — TCDD İşletmesi Genel Müdürlüğü İşçi Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2332292/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-tcdd%C2%A0isletmesi%C2%A0genel%C2%A0mudurlugu-isci-alim-ilani",
+   "d": "2026-12-21"
+  },
+  {
+   "s": "İlan.gov.tr (Kamu)",
+   "t": "KÜLTÜR VE TURİZM BAKANLIĞI DEVLET TİYATROLARI GENEL MÜDÜRLÜĞÜ — Kültür ve Turizm Bakanlığı Devlet Tiyatroları Genel Müdürlüğünden Sözleşmeli Personel Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2332293/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-kultur%C2%A0ve%C2%A0turizm%C2%A0bakanligi%C2%A0devlet%C2%A0tiyatrolari%C2%A0genel%C2%A0mudurlugunden-sozlesmeli-personel-alim-ilani",
+   "d": "2026-12-21"
+  },
+  {
+   "s": "İlan.gov.tr (Kamu)",
+   "t": "KIYI EMNİYETİ GENEL MÜDÜRLÜĞÜ — Kıyı Emniyeti Genel Müdürlüğünden Daimi İşçi Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2332288/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-kiyi%C2%A0emniyeti%C2%A0genel%C2%A0mudurlugunden-daimi-isci-alim-ilani",
+   "d": "2026-12-21"
+  },
+  {
+   "s": "İlan.gov.tr (Akademik)",
+   "t": "İZMİR DEMOKRASİ ÜNİVERSİTESİ REKTÖRLÜĞÜ — İzmir Demokrasi Üniversitesi Rektörlüğünden Öğretim Üyesi Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2332282/kamu-akademik-personel-akademik-personel-alimlari-izmir%C2%A0demokrasi%C2%A0universitesi%C2%A0rektorlugunden-ogretim-uyesi-alim-ilani",
+   "d": "2026-12-21"
+  },
+  {
+   "s": "İlan.gov.tr (Akademik)",
+   "t": "İZMİR DEMOKRASİ ÜNİVERSİTESİ REKTÖRLÜĞÜ — İzmir Demokrasi Üniversitesi Rektörlüğünden Öğretim Elemanı Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2332281/kamu-akademik-personel-akademik-personel-alimlari-izmir%C2%A0demokrasi%C2%A0universitesi%C2%A0rektorlugunden-ogretim-elemani-alim-ilani",
+   "d": "2026-12-21"
+  },
+  {
+   "s": "İlan.gov.tr (Akademik)",
+   "t": "İSTANBUL MEDİPOL ÜNİVERSİTESİ REKTÖRLÜĞÜ — İstanbul Medipol Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2332275/kamu-akademik-personel-akademik-personel-alimlari-istanbul%C2%A0medipol%C2%A0universitesi%C2%A0rektorlugu-ogretim-uyesi-alim-ilani",
+   "d": "2026-12-21"
+  },
+  {
+   "s": "İlan.gov.tr (Akademik)",
+   "t": "GEBZE TEKNİK ÜNİVERSİTESİ REKTÖRLÜĞÜ — Gebze Teknik Üniversitesi Rektörlüğünden Öğretim Üyesi Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2332274/kamu-akademik-personel-akademik-personel-alimlari-gebze%C2%A0teknik%C2%A0universitesi%C2%A0rektorlugunden-ogretim-uyesi-alim-ilani",
+   "d": "2026-12-21"
+  },
+  {
+   "s": "İlan.gov.tr (Akademik)",
+   "t": "NECMETTİN ERBAKAN ÜNİVERSİTESİ REKTÖRLÜĞÜ — Necmettin Erbakan Üniversitesi Rektörlüğünden Öğretim Elemanı Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2332243/kamu-akademik-personel-akademik-personel-alimlari-necmettin%C2%A0erbakan%C2%A0universitesi%C2%A0rektorlugunden-ogretim-elemani-alim-ilani",
+   "d": "2026-12-21"
+  },
+  {
+   "s": "İlan.gov.tr (Kamu)",
+   "t": "KÜLTÜR VE TURİZM BAKANLIĞI KAPADOKYA ALAN BAŞKANLIĞI — Kültür ve Turizm Bakanlığı Kapadokya Alan Başkanlığı Personel Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2332240/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-kultur%C2%A0ve%C2%A0turizm%C2%A0bakanligi%C2%A0kapadokya%C2%A0alan%C2%A0baskanligi-personel-alim-ilani",
+   "d": "2026-12-21"
+  },
+  {
+   "s": "İlan.gov.tr (Kamu)",
+   "t": "KONYA BÜYÜKŞEHİR BELEDİYE BAŞKANLIĞI — Konya Büyükşehir Belediye Başkanlığı Memur Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2332225/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-konya-buyuksehir-belediye-baskanligi-memur-alim-ilani",
+   "d": "2026-12-21"
+  },
+  {
+   "s": "İlan.gov.tr (Kamu)",
+   "t": "EMİRDAĞ BELEDİYE BAŞKANLIĞI — Afyonkarahisar İli Emirdağ Belediye Başkanlığı Sözleşmeli Personel Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2332197/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-afyonkarahisar-ili-emirdag-belediye-baskanligi-sozlesmeli-personel-alim-ilani",
+   "d": "2026-12-21"
+  },
+  {
+   "s": "İlan.gov.tr (Akademik)",
+   "t": "İZMİR EKONOMİ ÜNİVERSİTESİ REKTÖRLÜĞÜ — İzmir Ekonomi Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2332195/kamu-akademik-personel-akademik-personel-alimlari-izmir-ekonomi-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
+   "d": "2026-12-21"
+  },
+  {
+   "s": "İlan.gov.tr (Kamu)",
+   "t": "SALİHLİ TİCARET VE SANAYİ ODASI — Salihli Ticaret Ve Sanayi Odasından Personel Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2331332/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-salihli-ticaret-ve-sanayi-odasindan-personel-alim-ilani",
+   "d": "2026-12-21"
+  },
+  {
+   "s": "İlan.gov.tr (Kamu)",
+   "t": "TRABZON ÜNİVERSİTESİ REKTÖRLÜĞÜ — Trabzon Üniversitesi Rektörlüğü Sözleşmeli Personel Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2332192/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-trabzon-universitesi-rektorlugu-sozlesmeli-personel-alim-ilani",
+   "d": "2026-12-21"
+  },
+  {
+   "s": "İlan.gov.tr (Kamu)",
+   "t": "CUMHURBAŞKANLIĞI DEVLET ARŞİVLERİ BAŞKANLIĞI — Cumhurbaşkanlığı Devlet Arşivleri Başkanlığı 30 Sözleşmeli Personel Alacak",
+   "u": "https://www.ilan.gov.tr/ilan/2332189/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-cumhurbaskanligi-devlet-arsivleri-baskanligi-30-sozlesmeli-personel-alacak",
    "d": "2026-12-21"
   },
   {
