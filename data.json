@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T02:35:06.064215Z",
+ "updated": "2026-12-22T09:53:36.819531Z",
  "sources": [
   {
    "name": "Belediye / Yerel Yönetim",
@@ -18,9 +18,9 @@
   {
    "name": "İŞKUR",
    "url": "https://www.iskur.gov.tr/duyurular/",
-   "ok": true,
-   "count": 3,
-   "error": ""
+   "ok": false,
+   "count": 0,
+   "error": "Page.goto: Timeout 45000ms exceeded."
   },
   {
    "name": "Resmî Gazete",
@@ -33,17 +33,17 @@
    "name": "İlan.gov.tr (Kamu)",
    "url": "https://www.ilan.gov.tr/ilan/kategori/8/kamu-akademik-personel",
    "ok": true,
-   "count": 70,
+   "count": 73,
    "error": "",
-   "pages": "12,0,12,12,12,12,12,12,12,12,12,12,11,0"
+   "pages": "12,0,12,12,12,12,12,12,12,12,12,12,12,9,0"
   },
   {
    "name": "İlan.gov.tr (Akademik)",
    "url": "https://www.ilan.gov.tr/ilan/kategori/8/kamu-akademik-personel",
    "ok": true,
-   "count": 73,
+   "count": 80,
    "error": "",
-   "pages": "12,0,12,12,12,12,12,12,12,12,12,12,11,0"
+   "pages": "12,0,12,12,12,12,12,12,12,12,12,12,12,9,0"
   },
   {
    "name": "Kariyer Kapısı",
@@ -79,27 +79,69 @@
    "d": "2026-11-20"
   },
   {
-   "s": "İŞKUR",
-   "t": "Sözleşmeli Bilişim Personeli Sözlü/Uygulamalı Sınava Girmeye Hak Kazananlar Hakkında Duyuru",
-   "u": "https://www.iskur.gov.tr/duyurular/sozlesmeli-bilisim-personeli-sozlu-uygulamali-sinava-girmeye-hak-kazananlar-hakkinda-duyuru-3/",
-   "d": "2026-12-15"
-  },
-  {
-   "s": "İŞKUR",
-   "t": "Sözleşmeli Bilişim Personeli Sözlü/Uygulamalı Sınava Girmeye Hak Kazananlar Hakkında Duyuru",
-   "u": "https://www.iskur.gov.tr/duyurular/sozlesmeli-bilisim-personeli-sozlu-uygulamali-sinava-girmeye-hak-kazananlar-hakkinda-duyuru-1/",
-   "d": "2026-12-15"
-  },
-  {
-   "s": "İŞKUR",
-   "t": "Türkiye İş Kurumu Genel Müdürlüğü Sözleşmeli Bilişim Personeli Alımı İlanı",
-   "u": "https://www.iskur.gov.tr/duyurular/turkiye-is-kurumu-genel-mudurlugu-sozlesmeli-bilisim-personeli-alimi-ilani-1/",
-   "d": "2026-12-15"
-  },
-  {
    "s": "Resmî Gazete",
    "t": "Engelli Bireylere Yönelik Sınav Uygulamalarında ve Engelli Kontenjanında Aranacak Sağlık Şartlarına Dair Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik",
    "u": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261222-2.htm",
+   "d": "2026-12-22"
+  },
+  {
+   "s": "İlan.gov.tr (Akademik)",
+   "t": "ESKİŞEHİR TEKNİK ÜNİVERSİTESİ REKTÖRLÜĞÜ — Eskişehir Teknik Üniversitesi Öğretim Üyesi Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2333858/kamu-akademik-personel-akademik-personel-alimlari-eskisehir-teknik-universitesi-ogretim-uyesi-alim-ilani",
+   "d": "2026-12-22"
+  },
+  {
+   "s": "İlan.gov.tr (Akademik)",
+   "t": "SİİRT ÜNİVERSİTESİ REKTÖRLÜĞÜ — Siirt Üniversitesi Rektörlüğü Öğretim Elemanı Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2333837/kamu-akademik-personel-akademik-personel-alimlari-siirt-universitesi-rektorlugu-ogretim-elemani-alim-ilani",
+   "d": "2026-12-22"
+  },
+  {
+   "s": "İlan.gov.tr (Akademik)",
+   "t": "SİİRT ÜNİVERSİTESİ REKTÖRLÜĞÜ — Siirt Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2333826/kamu-akademik-personel-akademik-personel-alimlari-siirt-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
+   "d": "2026-12-22"
+  },
+  {
+   "s": "İlan.gov.tr (Kamu)",
+   "t": "SAĞLIK BAKANLIĞI — Sağlık Bakanlığı 8.939 Sürekli İşçi Alacak",
+   "u": "https://www.ilan.gov.tr/ilan/2333795/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-saglik-bakanligi-8-939-surekli-isci-alacak",
+   "d": "2026-12-22"
+  },
+  {
+   "s": "İlan.gov.tr (Kamu)",
+   "t": "VAKIFLAR GENEL MÜDÜRLÜĞÜ — Kültür ve Turizm Bakanlığı Vakıflar Genel Müdürlüğü Müfettiş Yardımcılığı Giriş Sınavı İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2333787/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-kultur%C2%A0ve%C2%A0turizm%C2%A0bakanligi%C2%A0vakiflar%C2%A0genel%C2%A0mudurlugu-mufettis-yardimciligi-giris-sinavi-ilani",
+   "d": "2026-12-22"
+  },
+  {
+   "s": "İlan.gov.tr (Akademik)",
+   "t": "SİNOP ÜNİVERSİTESİ REKTÖRLÜĞÜ — Sinop Üniversitesi (İptal İlanı)",
+   "u": "https://www.ilan.gov.tr/ilan/2333786/kamu-akademik-personel-akademik-personel-alimlari-sinop-universitesi-iptal-ilani-",
+   "d": "2026-12-22"
+  },
+  {
+   "s": "İlan.gov.tr (Akademik)",
+   "t": "KAFKAS ÜNİVERSİTESİ REKTÖRLÜĞÜ — Düzeltme İlanı ( Kafkas Üniversitesi Rektörlüğü )",
+   "u": "https://www.ilan.gov.tr/ilan/2333783/kamu-akademik-personel-akademik-personel-alimlari-duzeltme-ilani-kafkas-universitesi-rektorlugu-",
+   "d": "2026-12-22"
+  },
+  {
+   "s": "İlan.gov.tr (Akademik)",
+   "t": "ANADOLU ÜNİVERSİTESİ REKTÖRLÜĞÜ — Anadolu Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2333782/kamu-akademik-personel-akademik-personel-alimlari-anadolu-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
+   "d": "2026-12-22"
+  },
+  {
+   "s": "İlan.gov.tr (Akademik)",
+   "t": "ANKARA SOSYAL BİLİMLER ÜNİVERSİTESİ REKTÖRLÜĞÜ — Ankara Sosyal Bilimler Üniversitesi (İptal İlanı)",
+   "u": "https://www.ilan.gov.tr/ilan/2333781/kamu-akademik-personel-akademik-personel-alimlari-ankara-sosyal-bilimler-universitesi-iptal-ilani-",
+   "d": "2026-12-22"
+  },
+  {
+   "s": "İlan.gov.tr (Kamu)",
+   "t": "VAKIFLAR GENEL MÜDÜRLÜĞÜ — Kültür ve Turizm Bakanlığı Vakıflar Genel Müdürlüğünden Müfettiş Yardımcılığı Giriş Sınavı İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2333779/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-kultur%C2%A0ve%C2%A0turizm%C2%A0bakanligi%C2%A0vakiflar%C2%A0genel%C2%A0mudurlugunden-mufettis-yardimciligi-giris-sinavi-ilani",
    "d": "2026-12-22"
   },
   {
