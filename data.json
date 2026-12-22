@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T09:53:36.819531Z",
+ "updated": "2026-12-22T18:46:17.243833Z",
  "sources": [
   {
    "name": "Belediye / Yerel Yönetim",
@@ -18,9 +18,9 @@
   {
    "name": "İŞKUR",
    "url": "https://www.iskur.gov.tr/duyurular/",
-   "ok": false,
-   "count": 0,
-   "error": "Page.goto: Timeout 45000ms exceeded."
+   "ok": true,
+   "count": 3,
+   "error": ""
   },
   {
    "name": "Resmî Gazete",
@@ -77,6 +77,24 @@
    "t": "Kamu Memur Alım İlanları",
    "u": "https://www.iskur.gov.tr/ilanlar/kamu-memur-alim-ilanlari/",
    "d": "2026-11-20"
+  },
+  {
+   "s": "İŞKUR",
+   "t": "Sözleşmeli Bilişim Personeli Sözlü/Uygulamalı Sınava Girmeye Hak Kazananlar Hakkında Duyuru",
+   "u": "https://www.iskur.gov.tr/duyurular/sozlesmeli-bilisim-personeli-sozlu-uygulamali-sinava-girmeye-hak-kazananlar-hakkinda-duyuru-3/",
+   "d": "2026-12-22"
+  },
+  {
+   "s": "İŞKUR",
+   "t": "Sözleşmeli Bilişim Personeli Sözlü/Uygulamalı Sınava Girmeye Hak Kazananlar Hakkında Duyuru",
+   "u": "https://www.iskur.gov.tr/duyurular/sozlesmeli-bilisim-personeli-sozlu-uygulamali-sinava-girmeye-hak-kazananlar-hakkinda-duyuru-1/",
+   "d": "2026-12-22"
+  },
+  {
+   "s": "İŞKUR",
+   "t": "Türkiye İş Kurumu Genel Müdürlüğü Sözleşmeli Bilişim Personeli Alımı İlanı",
+   "u": "https://www.iskur.gov.tr/duyurular/turkiye-is-kurumu-genel-mudurlugu-sozlesmeli-bilisim-personeli-alimi-ilani-1/",
+   "d": "2026-12-22"
   },
   {
    "s": "Resmî Gazete",
