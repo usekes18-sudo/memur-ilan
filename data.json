@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T20:48:29.842684Z",
+ "updated": "2026-12-22T02:35:06.064215Z",
  "sources": [
   {
    "name": "Belediye / Yerel Yönetim",
@@ -33,17 +33,17 @@
    "name": "İlan.gov.tr (Kamu)",
    "url": "https://www.ilan.gov.tr/ilan/kategori/8/kamu-akademik-personel",
    "ok": true,
-   "count": 80,
+   "count": 70,
    "error": "",
-   "pages": "12,0,12,12,12,12,12,12,12,12,12,12,12,12,4"
+   "pages": "12,0,12,12,12,12,12,12,12,12,12,12,11,0"
   },
   {
    "name": "İlan.gov.tr (Akademik)",
    "url": "https://www.ilan.gov.tr/ilan/kategori/8/kamu-akademik-personel",
    "ok": true,
-   "count": 80,
+   "count": 73,
    "error": "",
-   "pages": "12,0,12,12,12,12,12,12,12,12,12,12,12,12,4"
+   "pages": "12,0,12,12,12,12,12,12,12,12,12,12,11,0"
   },
   {
    "name": "Kariyer Kapısı",
@@ -80,27 +80,27 @@
   },
   {
    "s": "İŞKUR",
-   "t": "27 KAS Sözleşmeli Bilişim Personeli Sözlü/Uygulamalı Sınava Girmeye Hak Kazananlar Hakkında Duyuru",
+   "t": "Sözleşmeli Bilişim Personeli Sözlü/Uygulamalı Sınava Girmeye Hak Kazananlar Hakkında Duyuru",
    "u": "https://www.iskur.gov.tr/duyurular/sozlesmeli-bilisim-personeli-sozlu-uygulamali-sinava-girmeye-hak-kazananlar-hakkinda-duyuru-3/",
    "d": "2026-12-15"
   },
   {
    "s": "İŞKUR",
-   "t": "21 KAS Sözleşmeli Bilişim Personeli Sözlü/Uygulamalı Sınava Girmeye Hak Kazananlar Hakkında Duyuru",
+   "t": "Sözleşmeli Bilişim Personeli Sözlü/Uygulamalı Sınava Girmeye Hak Kazananlar Hakkında Duyuru",
    "u": "https://www.iskur.gov.tr/duyurular/sozlesmeli-bilisim-personeli-sozlu-uygulamali-sinava-girmeye-hak-kazananlar-hakkinda-duyuru-1/",
    "d": "2026-12-15"
   },
   {
    "s": "İŞKUR",
-   "t": "18 EKİ Türkiye İş Kurumu Genel Müdürlüğü Sözleşmeli Bilişim Personeli Alımı İlanı",
+   "t": "Türkiye İş Kurumu Genel Müdürlüğü Sözleşmeli Bilişim Personeli Alımı İlanı",
    "u": "https://www.iskur.gov.tr/duyurular/turkiye-is-kurumu-genel-mudurlugu-sozlesmeli-bilisim-personeli-alimi-ilani-1/",
    "d": "2026-12-15"
   },
   {
    "s": "Resmî Gazete",
-   "t": "Ağrı İbrahim Çeçen Üniversitesi Lisansüstü Eğitim ve Öğretim Yönetmeliği",
-   "u": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261221-1.htm",
-   "d": "2026-12-21"
+   "t": "Engelli Bireylere Yönelik Sınav Uygulamalarında ve Engelli Kontenjanında Aranacak Sağlık Şartlarına Dair Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik",
+   "u": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261222-2.htm",
+   "d": "2026-12-22"
   },
   {
    "s": "İlan.gov.tr (Kamu)",
@@ -341,42 +341,6 @@
    "t": "BEYKOZ ÜNİVERSİTESİ REKTÖRLÜĞÜ — Beykoz Üniversitesi Rektörlüğü Akademik Personel Alım İlanı",
    "u": "https://www.ilan.gov.tr/ilan/2329035/kamu-akademik-personel-akademik-personel-alimlari-beykoz-universitesi-rektorlugu-akademik-personel-alim-ilani",
    "d": "2026-12-17"
-  },
-  {
-   "s": "İlan.gov.tr (Kamu)",
-   "t": "TÜRKİYE PETROLLERİ ANONİM ORTAKLIĞI GENEL MÜDÜRLÜĞÜ (TPAO) — TPAO Genel Müdürlüğünden 118 Personel Alımı Hakkında Duyuru",
-   "u": "https://www.ilan.gov.tr/ilan/2327734/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-tpao-genel-mudurlugunden-118-personel-alimi-hakkinda-duyuru",
-   "d": "2026-12-16"
-  },
-  {
-   "s": "İlan.gov.tr (Kamu)",
-   "t": "TÜRKİYE PETROLLERİ ANONİM ORTAKLIĞI GENEL MÜDÜRLÜĞÜ (TPAO) — TPAO Genel Müdürlüğünden23 Personel Alımı Hakkında Duyuru",
-   "u": "https://www.ilan.gov.tr/ilan/2327733/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-tpao-genel-mudurlugunden23-personel-alimi-hakkinda-duyuru",
-   "d": "2026-12-16"
-  },
-  {
-   "s": "İlan.gov.tr (Kamu)",
-   "t": "TÜRKİYE PETROLLERİ ANONİM ORTAKLIĞI GENEL MÜDÜRLÜĞÜ (TPAO) — TPAO Batman Bölge Müdürlüğünden 3 Personel Alım İlanı",
-   "u": "https://www.ilan.gov.tr/ilan/2327724/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-tpao-batman-bolge-mudurlugunden-3-personel-alim-ilani",
-   "d": "2026-12-16"
-  },
-  {
-   "s": "İlan.gov.tr (Kamu)",
-   "t": "TÜRKİYE PETROLLERİ ANONİM ORTAKLIĞI GENEL MÜDÜRLÜĞÜ (TPAO) — TPAO Batman Bölge Müdürlüğünden 5 Personel Alım İlanı",
-   "u": "https://www.ilan.gov.tr/ilan/2327674/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-tpao-batman-bolge-mudurlugunden-5-personel-alim-ilani",
-   "d": "2026-12-16"
-  },
-  {
-   "s": "İlan.gov.tr (Kamu)",
-   "t": "TÜRKİYE PETROLLERİ ANONİM ORTAKLIĞI GENEL MÜDÜRLÜĞÜ (TPAO) — TPAO Şırnak Bölge Müdürlüğünden 14 Personel Alım İlanı",
-   "u": "https://www.ilan.gov.tr/ilan/2327666/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-tpao-sirnak-bolge-mudurlugunden-14-personel-alim-ilani",
-   "d": "2026-12-16"
-  },
-  {
-   "s": "İlan.gov.tr (Kamu)",
-   "t": "TÜRKİYE PETROLLERİ ANONİM ORTAKLIĞI GENEL MÜDÜRLÜĞÜ (TPAO) — TPAO Trakya Bölge Müdürlüğünden 9 Personel Alım İlanı",
-   "u": "https://www.ilan.gov.tr/ilan/2327558/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-tpao-trakya-bolge-mudurlugunden-9-personel-alim-ilani",
-   "d": "2026-12-16"
   },
   {
    "s": "İlan.gov.tr (Akademik)",
@@ -769,12 +733,6 @@
    "d": "2026-12-09"
   },
   {
-   "s": "İlan.gov.tr (Akademik)",
-   "t": "YEDİTEPE ÜNİVERSİTESİ REKTÖRLÜĞÜ — Düzeltme İlanı ( Yeditepe Üniversitesi Rektörlüğü )",
-   "u": "https://www.ilan.gov.tr/ilan/2317830/kamu-akademik-personel-akademik-personel-alimlari-duzeltme-ilani-yeditepe-universitesi-rektorlugu-",
-   "d": "2026-12-08"
-  },
-  {
    "s": "İlan.gov.tr (Kamu)",
    "t": "TCDD İŞLETMESİ GENEL MÜDÜRLÜĞÜ — TCDD İşletmesi Genel Müdürlüğü Müfettiş Yardımcısı Alım İlanı",
    "u": "https://www.ilan.gov.tr/ilan/2317794/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-tcdd-isletmesi-genel-mudurlugu-mufettis-yardimcisi-alim-ilani",
@@ -841,51 +799,15 @@
    "d": "2026-12-07"
   },
   {
-   "s": "İlan.gov.tr (Akademik)",
-   "t": "YEDİTEPE ÜNİVERSİTESİ REKTÖRLÜĞÜ — Yeditepe Üniversitesi Rektörlüğünden Öğretim Üyesi Alım İlanı",
-   "u": "https://www.ilan.gov.tr/ilan/2316216/kamu-akademik-personel-akademik-personel-alimlari-yeditepe%C2%A0universitesi%C2%A0rektorlugunden-ogretim-uyesi-alim-ilani",
-   "d": "2026-12-07"
-  },
-  {
-   "s": "İlan.gov.tr (Akademik)",
-   "t": "YEDİTEPE ÜNİVERSİTESİ REKTÖRLÜĞÜ — Yeditepe Üniversitesi Rektörlüğünden Öğretim Elemanı Alım İlanı",
-   "u": "https://www.ilan.gov.tr/ilan/2316209/kamu-akademik-personel-akademik-personel-alimlari-yeditepe%C2%A0universitesi%C2%A0rektorlugunden-ogretim-elemani-alim-ilani",
-   "d": "2026-12-07"
-  },
-  {
-   "s": "İlan.gov.tr (Akademik)",
-   "t": "KAPADOKYA ÜNİVERSİTESİ REKTÖRLÜĞÜ — Kapadokya Üniversitesi Rektörlüğü Araştırma Görevlisi Alım İlanı",
-   "u": "https://www.ilan.gov.tr/ilan/2316208/kamu-akademik-personel-akademik-personel-alimlari-kapadokya-universitesi-rektorlugu-arastirma-gorevlisi-alim-ilani",
-   "d": "2026-12-07"
-  },
-  {
-   "s": "İlan.gov.tr (Akademik)",
-   "t": "AKDENİZ ÜNİVERSİTESİ REKTÖRLÜĞÜ — Akdeniz Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı",
-   "u": "https://www.ilan.gov.tr/ilan/2316203/kamu-akademik-personel-akademik-personel-alimlari-akdeniz-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
-   "d": "2026-12-07"
-  },
-  {
    "s": "İlan.gov.tr (Kamu)",
    "t": "MUCUR BELEDİYE BAŞKANLIĞI — Düzeltme İlanı (Mucur Belediye Başkanlığı)",
    "u": "https://www.ilan.gov.tr/ilan/2316170/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-duzeltme-ilani-mucur-belediye-baskanligi-",
    "d": "2026-12-07"
   },
   {
-   "s": "İlan.gov.tr (Akademik)",
-   "t": "GEBZE TEKNİK ÜNİVERSİTESİ REKTÖRLÜĞÜ — Gebze Teknik Üniversitesi Rektörlüğünden Öğretim Üyesi Alım İlanı",
-   "u": "https://www.ilan.gov.tr/ilan/2316166/kamu-akademik-personel-akademik-personel-alimlari-gebze%C2%A0teknik%C2%A0universitesi%C2%A0rektorlugunden-ogretim-uyesi-alim-ilani",
-   "d": "2026-12-07"
-  },
-  {
    "s": "İlan.gov.tr (Kamu)",
    "t": "GEREDE BELEDİYE BAŞKANLIĞI — Gerede Belediye Başkanlığı Zabıta Memuru Alım İlanı",
    "u": "https://www.ilan.gov.tr/ilan/2316160/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-gerede-belediye-baskanligi-zabita-memuru-alim-ilani",
-   "d": "2026-12-07"
-  },
-  {
-   "s": "İlan.gov.tr (Akademik)",
-   "t": "GEBZE TEKNİK ÜNİVERSİTESİ REKTÖRLÜĞÜ — Gebze Teknik Üniversitesi Rektörlüğünden Öğretim Elemanı Alım İlanı",
-   "u": "https://www.ilan.gov.tr/ilan/2316155/kamu-akademik-personel-akademik-personel-alimlari-gebze%C2%A0teknik%C2%A0universitesi%C2%A0rektorlugunden-ogretim-elemani-alim-ilani",
    "d": "2026-12-07"
   },
   {
@@ -899,12 +821,6 @@
    "t": "TARIM VE ORMAN BAKANLIĞI — Tarım ve Orman Bakanlığından Uzman Yardımcısı Alım İlanı",
    "u": "https://www.ilan.gov.tr/ilan/2316149/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-tarim%C2%A0ve%C2%A0orman%C2%A0bakanligindan-uzman-yardimcisi-alim-ilani",
    "d": "2026-12-07"
-  },
-  {
-   "s": "İlan.gov.tr (Kamu)",
-   "t": "SELÇUK ÜNİVERSİTESİ REKTÖRLÜĞÜ — Selçuk Üniversitesi Rektörlüğü Sözleşmeli Personel Alım İlanı",
-   "u": "https://www.ilan.gov.tr/ilan/2314368/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-selcuk-universitesi-rektorlugu-sozlesmeli-personel-alim-ilani",
-   "d": "2026-12-04"
   },
   {
    "s": "İlan.gov.tr (Kamu)",
@@ -1004,26 +920,8 @@
   },
   {
    "s": "İlan.gov.tr (Kamu)",
-   "t": "REKABET KURUMU BAŞKANLIĞI — Rekabet Kurumu Başkanlığından Uzman Yardımcısı Alım İlanı",
-   "u": "https://www.ilan.gov.tr/ilan/2302683/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-rekabet-kurumu-baskanligindan-uzman-yardimcisi-alim-ilani",
-   "d": "2026-12-10"
-  },
-  {
-   "s": "İlan.gov.tr (Kamu)",
    "t": "KÜLTÜR VE TURİZM BAKANLIĞI — Kültür ve Turizm Bakanlığı Kültür ve Turizm Uzman Yardımcılığı Yarışma Sınav İlanı",
    "u": "https://www.ilan.gov.tr/ilan/2301151/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-kultur-ve-turizm-bakanligi-kultur-ve-turizm-uzman-yardimciligi-yarisma-sinav-ilani",
-   "d": "2026-12-10"
-  },
-  {
-   "s": "İlan.gov.tr (Kamu)",
-   "t": "İÇİŞLERİ BAKANLIĞI — İçişleri Bakanlığı Kaymakam Adaylığı Sınav İlanı",
-   "u": "https://www.ilan.gov.tr/ilan/2293975/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-icisleri-bakanligi-kaymakam-adayligi-sinav-ilani",
-   "d": "2026-12-10"
-  },
-  {
-   "s": "İlan.gov.tr (Kamu)",
-   "t": "T.C.CUMHURBAŞKANLIĞI SAVUNMA SANAYİİ BAŞKANLIĞI — Cumhurbaşkanlığı Savunma Sanayii Başkanlığından Sözleşmeli Personel Alım İlanı",
-   "u": "https://www.ilan.gov.tr/ilan/2288341/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-cumhurbaskanligi-savunma-sanayii-baskanligindan-sozlesmeli-personel-alim-ilani",
    "d": "2026-12-10"
   },
   {
