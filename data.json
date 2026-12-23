@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T01:02:39.990063Z",
+ "updated": "2026-12-23T09:34:30.500783Z",
  "sources": [
   {
    "name": "Belediye / Yerel Yönetim",
@@ -33,17 +33,17 @@
    "name": "İlan.gov.tr (Kamu)",
    "url": "https://www.ilan.gov.tr/ilan/kategori/8/kamu-akademik-personel",
    "ok": true,
-   "count": 70,
+   "count": 71,
    "error": "",
-   "pages": "12,0,12,12,12,12,12,12,12,12,12,12,12,1,0"
+   "pages": "12,0,12,12,12,12,12,12,12,12,12,12,12,7,0"
   },
   {
    "name": "İlan.gov.tr (Akademik)",
    "url": "https://www.ilan.gov.tr/ilan/kategori/8/kamu-akademik-personel",
    "ok": true,
-   "count": 75,
+   "count": 80,
    "error": "",
-   "pages": "12,0,12,12,12,12,12,12,12,12,12,12,12,1,0"
+   "pages": "12,0,12,12,12,12,12,12,12,12,12,12,12,7,0"
   },
   {
    "name": "Kariyer Kapısı",
@@ -100,6 +100,42 @@
    "s": "Resmî Gazete",
    "t": "Yükseköğretim Kurulu Üyeliklerine, Prof. Dr. Naci GÜNDOĞAN, Prof. Dr. Burhaneddin SANDIKÇI, Prof. Dr. Erol ARCAKLIOĞLU, Prof. Dr. Arif BİLGİN’in Seçilmesine Dair Karar (Karar: 2026/435)",
    "u": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261223-13.pdf",
+   "d": "2026-12-23"
+  },
+  {
+   "s": "İlan.gov.tr (Akademik)",
+   "t": "NUH NACİ YAZGAN ÜNİVERSİTESİ REKTÖRLÜĞÜ — Nuh Naci Yazgan Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2335336/kamu-akademik-personel-akademik-personel-alimlari-nuh-naci-yazgan-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
+   "d": "2026-12-23"
+  },
+  {
+   "s": "İlan.gov.tr (Akademik)",
+   "t": "MERSİN ÜNİVERSİTESİ REKTÖRLÜĞÜ — İptal İlanı (Mersin Üniversitesi Rektörlüğü)",
+   "u": "https://www.ilan.gov.tr/ilan/2335333/kamu-akademik-personel-akademik-personel-alimlari-iptal-ilani-mersin-universitesi-rektorlugu-",
+   "d": "2026-12-23"
+  },
+  {
+   "s": "İlan.gov.tr (Akademik)",
+   "t": "MERSİN ÜNİVERSİTESİ REKTÖRLÜĞÜ — İptal İlanı (Mersin Üniversitesi Rektörlüğü)",
+   "u": "https://www.ilan.gov.tr/ilan/2335331/kamu-akademik-personel-akademik-personel-alimlari-iptal-ilani-mersin-universitesi-rektorlugu-",
+   "d": "2026-12-23"
+  },
+  {
+   "s": "İlan.gov.tr (Akademik)",
+   "t": "NECMETTİN ERBAKAN ÜNİVERSİTESİ REKTÖRLÜĞÜ — Necmettin Erbakan Üniversitesi Öğretim Üyesi Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2335324/kamu-akademik-personel-akademik-personel-alimlari-necmettin-erbakan-universitesi-ogretim-uyesi-alim-ilani",
+   "d": "2026-12-23"
+  },
+  {
+   "s": "İlan.gov.tr (Akademik)",
+   "t": "SAĞLIK BİLİMLERİ ÜNİVERSİTESİ REKTÖRLÜĞÜ — Sağlık Bilimleri Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2335310/kamu-akademik-personel-akademik-personel-alimlari-saglik-bilimleri-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
+   "d": "2026-12-23"
+  },
+  {
+   "s": "İlan.gov.tr (Kamu)",
+   "t": "BALIKESİR ÜNİVERSİTESİ REKTÖRLÜĞÜ — Balıkesir Üniversitesi Sözleşmeli Personel Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2335309/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-balikesir-universitesi-sozlesmeli-personel-alim-ilani",
    "d": "2026-12-23"
   },
   {
