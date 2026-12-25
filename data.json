@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T01:06:12.123125Z",
+ "updated": "2026-12-25T09:54:37.806697Z",
  "sources": [
   {
    "name": "Belediye / Yerel Yönetim",
@@ -33,17 +33,17 @@
    "name": "İlan.gov.tr (Kamu)",
    "url": "https://www.ilan.gov.tr/ilan/kategori/8/kamu-akademik-personel",
    "ok": true,
-   "count": 68,
+   "count": 75,
    "error": "",
-   "pages": "12,0,12,12,12,12,12,12,12,12,12,12,4,0"
+   "pages": "12,0,12,12,12,12,12,12,12,12,12,12,12,10,0"
   },
   {
    "name": "İlan.gov.tr (Akademik)",
    "url": "https://www.ilan.gov.tr/ilan/kategori/8/kamu-akademik-personel",
    "ok": true,
-   "count": 68,
+   "count": 79,
    "error": "",
-   "pages": "12,0,12,12,12,12,12,12,12,12,12,12,4,0"
+   "pages": "12,0,12,12,12,12,12,12,12,12,12,12,12,10,0"
   },
   {
    "name": "Kariyer Kapısı",
@@ -106,6 +106,114 @@
    "s": "Resmî Gazete",
    "t": "Tehlikeli Maddeler İçin Yaptırılacak Zorunlu Sorumluluk Sigortalarına İlişkin Tarife ve Talimatta Değişiklik Yapılmasına Dair Tarife ve Talimat",
    "u": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261225-15.htm",
+   "d": "2026-12-25"
+  },
+  {
+   "s": "İlan.gov.tr (Kamu)",
+   "t": "ŞIRNAK ÜNİVERSİTESİ REKTÖRLÜĞÜ — Şırnak Üniversitesi Rektörlüğü Sözleşmeli Personel Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2338756/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-sirnak-universitesi-rektorlugu-sozlesmeli-personel-alim-ilani",
+   "d": "2026-12-25"
+  },
+  {
+   "s": "İlan.gov.tr (Akademik)",
+   "t": "MSB MİLLİ SAVUNMA ÜNİVERSİTESİ (MSÜ) REKTÖRLÜĞÜ — Milli Savunma Üniversitesi Rektörlüğü Akademik Personel Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2338745/kamu-akademik-personel-akademik-personel-alimlari-milli-savunma-universitesi-rektorlugu-akademik-personel-alim-ilani",
+   "d": "2026-12-25"
+  },
+  {
+   "s": "İlan.gov.tr (Kamu)",
+   "t": "KÜLTÜR VE TURİZM BAKANLIĞI — Kültür ve Turizm Bakanlığı Sözleşmeli Personel Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2338511/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-kultur-ve-turizm-bakanligi-sozlesmeli-personel-alim-ilani",
+   "d": "2026-12-25"
+  },
+  {
+   "s": "İlan.gov.tr (Akademik)",
+   "t": "İSTANBUL KÜLTÜR ÜNİVERSİTESİ REKTÖRLÜĞÜ — İstanbul Kültür Üniversitesi Öğretim Üyesi Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2338494/kamu-akademik-personel-akademik-personel-alimlari-istanbul-kultur-universitesi-ogretim-uyesi-alim-ilani",
+   "d": "2026-12-25"
+  },
+  {
+   "s": "İlan.gov.tr (Akademik)",
+   "t": "GEBZE TEKNİK ÜNİVERSİTESİ REKTÖRLÜĞÜ — Gebze Teknik Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2338488/kamu-akademik-personel-akademik-personel-alimlari-gebze-teknik-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
+   "d": "2026-12-25"
+  },
+  {
+   "s": "İlan.gov.tr (Akademik)",
+   "t": "GEBZE TEKNİK ÜNİVERSİTESİ REKTÖRLÜĞÜ — Gebze Teknik Üniversitesi Rektörlüğü Öğretim Elemanı Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2338482/kamu-akademik-personel-akademik-personel-alimlari-gebze-teknik-universitesi-rektorlugu-ogretim-elemani-alim-ilani",
+   "d": "2026-12-25"
+  },
+  {
+   "s": "İlan.gov.tr (Akademik)",
+   "t": "TEKİRDAĞ NAMIK KEMAL ÜNİVERSİTESİ REKTÖRLÜĞÜ — Tekirdağ Namık Kemal Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2338481/kamu-akademik-personel-akademik-personel-alimlari-tekirdag%C2%A0namik%C2%A0kemal%C2%A0universitesi%C2%A0rektorlugu-ogretim-uyesi-alim-ilani",
+   "d": "2026-12-25"
+  },
+  {
+   "s": "İlan.gov.tr (Akademik)",
+   "t": "İSTANBUL KÜLTÜR ÜNİVERSİTESİ REKTÖRLÜĞÜ — İstanbul Kültür Üniversitesi Öğretim Elemanı Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2338480/kamu-akademik-personel-akademik-personel-alimlari-istanbul-kultur-universitesi-ogretim-elemani-alim-ilani",
+   "d": "2026-12-25"
+  },
+  {
+   "s": "İlan.gov.tr (Akademik)",
+   "t": "KIRKLARELİ ÜNİVERSİTESİ REKTÖRLÜĞÜ — Kırklareli Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2338477/kamu-akademik-personel-akademik-personel-alimlari-kirklareli%C2%A0universitesi%C2%A0rektorlugu-ogretim-uyesi-alim-ilani",
+   "d": "2026-12-25"
+  },
+  {
+   "s": "İlan.gov.tr (Kamu)",
+   "t": "DEVLET HAVA MEYDANLARI İŞLETMESİ GENEL MÜDÜRLÜĞÜ (DHMİ) — Devlet Hava Meydanları İşletmesi Trafik Kontrolörü Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2338471/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-devlet-hava-meydanlari-isletmesi-trafik-kontroloru-alim-ilani",
+   "d": "2026-12-25"
+  },
+  {
+   "s": "İlan.gov.tr (Akademik)",
+   "t": "DÜZCE ÜNİVERSİTESİ REKTÖRLÜĞÜ — Düzce Üniversitesi Öğretim Üyesi Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2338470/kamu-akademik-personel-akademik-personel-alimlari-duzce-universitesi-ogretim-uyesi-alim-ilani",
+   "d": "2026-12-25"
+  },
+  {
+   "s": "İlan.gov.tr (Akademik)",
+   "t": "İHSAN DOĞRAMACI BİLKENT ÜNİVERSİTESİ REKTÖRLÜĞÜ — İhsan Doğramacı Bilkent Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2338469/kamu-akademik-personel-akademik-personel-alimlari-ihsan%C2%A0dogramaci%C2%A0bilkent%C2%A0universitesi%C2%A0rektorlugu-ogretim-uyesi-alim-ilani",
+   "d": "2026-12-25"
+  },
+  {
+   "s": "İlan.gov.tr (Kamu)",
+   "t": "DEVLET HAVA MEYDANLARI İŞLETMESİ GENEL MÜDÜRLÜĞÜ (DHMİ) — Devlet Hava Meydanları İşletmesi ARFF Memuru Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2338457/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-devlet-hava-meydanlari-isletmesi-arff-memuru-alim-ilani",
+   "d": "2026-12-25"
+  },
+  {
+   "s": "İlan.gov.tr (Akademik)",
+   "t": "DÜZCE ÜNİVERSİTESİ REKTÖRLÜĞÜ — Düzce Üniversitesi Öğretim Elemanı Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2338456/kamu-akademik-personel-akademik-personel-alimlari-duzce-universitesi-ogretim-elemani-alim-ilani",
+   "d": "2026-12-25"
+  },
+  {
+   "s": "İlan.gov.tr (Akademik)",
+   "t": "BOĞAZİÇİ ÜNİVERSİTESİ REKTÖRLÜĞÜ — Boğaziçi Üniversitesi Araştırma Görevlisi Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2338455/kamu-akademik-personel-akademik-personel-alimlari-bogazici-universitesi-arastirma-gorevlisi-alim-ilani",
+   "d": "2026-12-25"
+  },
+  {
+   "s": "İlan.gov.tr (Kamu)",
+   "t": "T.C. İÇİŞLERİ BAKANLIĞI — İçişleri Bakanlığından Dernekler Denetçi Yardımcısı Giriş Sınav İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2338452/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-icisleri%C2%A0bakanligindan-dernekler-denetci-yardimcisi-giris-sinav-ilani",
+   "d": "2026-12-25"
+  },
+  {
+   "s": "İlan.gov.tr (Kamu)",
+   "t": "T.C. İÇİŞLERİ BAKANLIĞI — İçişleri Bakanlığından Stajyer Kontrolör Giriş Sınav İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2338450/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-icisleri%C2%A0bakanligindan-stajyer-kontrolor-giris-sinav-ilani",
+   "d": "2026-12-25"
+  },
+  {
+   "s": "İlan.gov.tr (Kamu)",
+   "t": "T.C. İÇİŞLERİ BAKANLIĞI — İçişleri Bakanlığından İl Planlama Uzman Yardımcısı Giriş Sınav Duyurusu",
+   "u": "https://www.ilan.gov.tr/ilan/2338448/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-icisleri%C2%A0bakanligindan-il-planlama-uzman-yardimcisi-giris-sinav-duyurusu",
    "d": "2026-12-25"
   },
   {
