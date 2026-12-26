@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T17:20:01.069218Z",
+ "updated": "2026-12-26T21:24:25.362052Z",
  "sources": [
   {
    "name": "Belediye / Yerel Yönetim",
@@ -26,24 +26,24 @@
    "name": "Resmî Gazete",
    "url": "https://www.resmigazete.gov.tr/",
    "ok": true,
-   "count": 2,
+   "count": 1,
    "error": ""
   },
   {
    "name": "İlan.gov.tr (Kamu)",
    "url": "https://www.ilan.gov.tr/ilan/kategori/8/kamu-akademik-personel",
    "ok": true,
-   "count": 68,
+   "count": 67,
    "error": "",
-   "pages": "12,0,12,12,12,12,12,12,12,12,12,12,12,0"
+   "pages": "12,0,12,12,12,12,12,12,12,12,12,12,9,0"
   },
   {
    "name": "İlan.gov.tr (Akademik)",
    "url": "https://www.ilan.gov.tr/ilan/kategori/8/kamu-akademik-personel",
    "ok": true,
-   "count": 76,
+   "count": 74,
    "error": "",
-   "pages": "12,0,12,12,12,12,12,12,12,12,12,12,12,0"
+   "pages": "12,0,12,12,12,12,12,12,12,12,12,12,9,0"
   },
   {
    "name": "Kariyer Kapısı",
@@ -98,14 +98,8 @@
   },
   {
    "s": "Resmî Gazete",
-   "t": "Cumhurbaşkanlığı Tarafından Yapılan Atama Hakkında Karar (Karar: 2026/442)",
-   "u": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261226-2.pdf",
-   "d": "2026-12-26"
-  },
-  {
-   "s": "Resmî Gazete",
-   "t": "İçme Suyu Arıtma Tesislerini İşletecek Personelin Eğitimi ve Sertifikalandırılmasına İlişkin Tebliğ",
-   "u": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261226-9.htm",
+   "t": "Özyeğin Üniversitesi Yabancı Diller Yüksekokulu İngilizce Hazırlık Programı Eğitim ve Öğretim Yönetmeliği",
+   "u": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261227-1.htm",
    "d": "2026-12-26"
   },
   {
@@ -740,20 +734,8 @@
   },
   {
    "s": "İlan.gov.tr (Akademik)",
-   "t": "KIRKLARELİ ÜNİVERSİTESİ REKTÖRLÜĞÜ — Kırklareli Üniversitesi Rektörlüğü Öğretim Elemanı Alım İlanı",
-   "u": "https://www.ilan.gov.tr/ilan/2324509/kamu-akademik-personel-akademik-personel-alimlari-kirklareli-universitesi-rektorlugu-ogretim-elemani-alim-ilani",
-   "d": "2026-12-14"
-  },
-  {
-   "s": "İlan.gov.tr (Akademik)",
    "t": "KAFKAS ÜNİVERSİTESİ REKTÖRLÜĞÜ — Kafkas Üniversitesi Rektörlüğünden Öğretim Elemanı Alım İlanı",
    "u": "https://www.ilan.gov.tr/ilan/2324508/kamu-akademik-personel-akademik-personel-alimlari-kafkas%C2%A0universitesi%C2%A0rektorlugunden-ogretim-elemani-alim-ilani",
-   "d": "2026-12-14"
-  },
-  {
-   "s": "İlan.gov.tr (Akademik)",
-   "t": "KIRKLARELİ ÜNİVERSİTESİ REKTÖRLÜĞÜ — Kırklareli Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı",
-   "u": "https://www.ilan.gov.tr/ilan/2324504/kamu-akademik-personel-akademik-personel-alimlari-kirklareli-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
    "d": "2026-12-14"
   },
   {
@@ -946,12 +928,6 @@
    "s": "İlan.gov.tr (Akademik)",
    "t": "GAZİANTEP İSLAM BİLİM VE TEKNOLOJİ ÜNİVERSİTESİ REKTÖRLÜĞÜ — Gaziantep İslam Bilim ve Teknoloji Üniversitesi Rektörlüğü Öğretim Elemanı Alım İlanı",
    "u": "https://www.ilan.gov.tr/ilan/2305856/kamu-akademik-personel-akademik-personel-alimlari-gaziantep-islam-bilim-ve-teknoloji-universitesi-rektorlugu-ogretim-elemani-alim-ilani",
-   "d": "2026-12-10"
-  },
-  {
-   "s": "İlan.gov.tr (Kamu)",
-   "t": "TÜRKİYE SU ENSTİTÜSÜ — Tarım ve Orman Bakanlığı Türkiye Su Enstitüsü Başkanlığı Sözleşmeli Personel Alım İlanı",
-   "u": "https://www.ilan.gov.tr/ilan/2304234/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-tarim-ve-orman-bakanligi-turkiye-su-enstitusu-baskanligi-sozlesmeli-personel-alim-ilani",
    "d": "2026-12-10"
   },
   {
