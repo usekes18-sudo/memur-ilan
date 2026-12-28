@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T10:52:10.148785Z",
+ "updated": "2026-12-28T22:00:48.056502Z",
  "sources": [
   {
    "name": "Belediye / Yerel Yönetim",
@@ -25,25 +25,25 @@
   {
    "name": "Resmî Gazete",
    "url": "https://www.resmigazete.gov.tr/",
-   "ok": true,
-   "count": 2,
-   "error": ""
+   "ok": false,
+   "count": 0,
+   "error": "bugün uygun başlık yok"
   },
   {
    "name": "İlan.gov.tr (Kamu)",
    "url": "https://www.ilan.gov.tr/ilan/kategori/8/kamu-akademik-personel",
    "ok": true,
-   "count": 79,
+   "count": 68,
    "error": "",
-   "pages": "12,0,12,12,12,12,12,12,12,12,12,12,12,12,11"
+   "pages": "12,0,12,12,12,12,12,12,12,12,12,12,12,5,0"
   },
   {
    "name": "İlan.gov.tr (Akademik)",
    "url": "https://www.ilan.gov.tr/ilan/kategori/8/kamu-akademik-personel",
    "ok": true,
-   "count": 88,
+   "count": 81,
    "error": "",
-   "pages": "12,0,12,12,12,12,12,12,12,12,12,12,12,12,11"
+   "pages": "12,0,12,12,12,12,12,12,12,12,12,12,12,5,0"
   },
   {
    "name": "Kariyer Kapısı",
@@ -95,18 +95,6 @@
    "t": "Türkiye İş Kurumu Genel Müdürlüğü Sözleşmeli Bilişim Personeli Alımı İlanı",
    "u": "https://www.iskur.gov.tr/duyurular/turkiye-is-kurumu-genel-mudurlugu-sozlesmeli-bilisim-personeli-alimi-ilani-1/",
    "d": "2026-12-22"
-  },
-  {
-   "s": "Resmî Gazete",
-   "t": "İstanbul Arel Üniversitesi Ön Lisans ve Lisans Eğitim-Öğretim ve Sınav Yönetmeliği",
-   "u": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261228-4.htm",
-   "d": "2026-12-28"
-  },
-  {
-   "s": "Resmî Gazete",
-   "t": "Orta Doğu Teknik Üniversitesi Lisansüstü Eğitim Öğretim Yönetmeliği",
-   "u": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261228-5.htm",
-   "d": "2026-12-28"
   },
   {
    "s": "İlan.gov.tr (Kamu)",
@@ -476,12 +464,6 @@
   },
   {
    "s": "İlan.gov.tr (Kamu)",
-   "t": "SAĞLIK BAKANLIĞI — Sağlık Bakanlığı 8.939 Sürekli İşçi Alacak",
-   "u": "https://www.ilan.gov.tr/ilan/2333795/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-saglik-bakanligi-8-939-surekli-isci-alacak",
-   "d": "2026-12-22"
-  },
-  {
-   "s": "İlan.gov.tr (Kamu)",
    "t": "VAKIFLAR GENEL MÜDÜRLÜĞÜ — Kültür ve Turizm Bakanlığı Vakıflar Genel Müdürlüğü Müfettiş Yardımcılığı Giriş Sınavı İlanı",
    "u": "https://www.ilan.gov.tr/ilan/2333787/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-kultur%C2%A0ve%C2%A0turizm%C2%A0bakanligi%C2%A0vakiflar%C2%A0genel%C2%A0mudurlugu-mufettis-yardimciligi-giris-sinavi-ilani",
    "d": "2026-12-22"
@@ -490,12 +472,6 @@
    "s": "İlan.gov.tr (Akademik)",
    "t": "SİNOP ÜNİVERSİTESİ REKTÖRLÜĞÜ — Sinop Üniversitesi (İptal İlanı)",
    "u": "https://www.ilan.gov.tr/ilan/2333786/kamu-akademik-personel-akademik-personel-alimlari-sinop-universitesi-iptal-ilani-",
-   "d": "2026-12-22"
-  },
-  {
-   "s": "İlan.gov.tr (Akademik)",
-   "t": "KAFKAS ÜNİVERSİTESİ REKTÖRLÜĞÜ — Düzeltme İlanı ( Kafkas Üniversitesi Rektörlüğü )",
-   "u": "https://www.ilan.gov.tr/ilan/2333783/kamu-akademik-personel-akademik-personel-alimlari-duzeltme-ilani-kafkas-universitesi-rektorlugu-",
    "d": "2026-12-22"
   },
   {
@@ -721,24 +697,6 @@
    "d": "2026-12-18"
   },
   {
-   "s": "İlan.gov.tr (Kamu)",
-   "t": "T.C. CUMHURBAŞKANLIĞI DİYANET İŞLERİ BAŞKANLIĞI — Cumhurbaşkanlığı Diyanet İşleri Başkanlığı Diyanet İşleri Uzman Yardımcısı Alım İlanı",
-   "u": "https://www.ilan.gov.tr/ilan/2329060/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-cumhurbaskanligi-diyanet-isleri-baskanligi-diyanet-isleri-uzman-yardimcisi-alim-ilani",
-   "d": "2026-12-17"
-  },
-  {
-   "s": "İlan.gov.tr (Kamu)",
-   "t": "T.C. CUMHURBAŞKANLIĞI DİYANET İŞLERİ BAŞKANLIĞI — Cumhurbaşkanlığı Diyanet İşleri Başkanlığı Din İşleri Yüksek Kurulu Uzman Yardımcısı Alım İlanı",
-   "u": "https://www.ilan.gov.tr/ilan/2329053/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-cumhurbaskanligi-diyanet-isleri-baskanligi-din-isleri-yuksek-kurulu-uzman-yardimcisi-alim-ilani",
-   "d": "2026-12-17"
-  },
-  {
-   "s": "İlan.gov.tr (Kamu)",
-   "t": "T.C. CUMHURBAŞKANLIĞI DİYANET İŞLERİ BAŞKANLIĞI — Cumhurbaşkanlığı Diyanet İşleri başkanlığı Personel Alım İlanı",
-   "u": "https://www.ilan.gov.tr/ilan/2329050/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-cumhurbaskanligi-diyanet-isleri-baskanligi-personel-alim-ilani",
-   "d": "2026-12-17"
-  },
-  {
    "s": "İlan.gov.tr (Akademik)",
    "t": "BEYKOZ ÜNİVERSİTESİ REKTÖRLÜĞÜ — Beykoz Üniversitesi Rektörlüğü Akademik Personel Alım İlanı",
    "u": "https://www.ilan.gov.tr/ilan/2329035/kamu-akademik-personel-akademik-personel-alimlari-beykoz-universitesi-rektorlugu-akademik-personel-alim-ilani",
@@ -877,64 +835,10 @@
    "d": "2026-12-14"
   },
   {
-   "s": "İlan.gov.tr (Akademik)",
-   "t": "ŞIRNAK ÜNİVERSİTESİ REKTÖRLÜĞÜ — Şırnak Üniversitesi Rektörlüğünden Öğretim Üyesi Alım İlanı",
-   "u": "https://www.ilan.gov.tr/ilan/2324521/kamu-akademik-personel-akademik-personel-alimlari-sirnak%C2%A0universitesi%C2%A0rektorlugunden-ogretim-uyesi-alim-ilani",
-   "d": "2026-12-14"
-  },
-  {
-   "s": "İlan.gov.tr (Akademik)",
-   "t": "SÜLEYMAN DEMİREL ÜNİVERSİTESİ REKTÖRLÜĞÜ — Süleyman Demirel Üniversitesi Rektörlüğünden Öğretim Elemanı Alım İlanı",
-   "u": "https://www.ilan.gov.tr/ilan/2324514/kamu-akademik-personel-akademik-personel-alimlari-suleyman%C2%A0demirel%C2%A0universitesi%C2%A0rektorlugunden-ogretim-elemani-alim-ilani",
-   "d": "2026-12-14"
-  },
-  {
-   "s": "İlan.gov.tr (Akademik)",
-   "t": "SÜLEYMAN DEMİREL ÜNİVERSİTESİ REKTÖRLÜĞÜ — Süleyman Demirel Üniversitesi Rektörlüğünden Öğretim Üyesi Alım İlanı",
-   "u": "https://www.ilan.gov.tr/ilan/2324510/kamu-akademik-personel-akademik-personel-alimlari-suleyman%C2%A0demirel%C2%A0universitesi%C2%A0rektorlugunden-ogretim-uyesi-alim-ilani",
-   "d": "2026-12-14"
-  },
-  {
-   "s": "İlan.gov.tr (Akademik)",
-   "t": "KAFKAS ÜNİVERSİTESİ REKTÖRLÜĞÜ — Kafkas Üniversitesi Rektörlüğünden Öğretim Elemanı Alım İlanı",
-   "u": "https://www.ilan.gov.tr/ilan/2324508/kamu-akademik-personel-akademik-personel-alimlari-kafkas%C2%A0universitesi%C2%A0rektorlugunden-ogretim-elemani-alim-ilani",
-   "d": "2026-12-14"
-  },
-  {
-   "s": "İlan.gov.tr (Akademik)",
-   "t": "İSTANBUL ATLAS ÜNİVERSİTESİ REKTÖRLÜĞÜ — İstanbul Atlas Üniversitesi Rektörlüğünden Öğretim Üyesi Alım İlanı",
-   "u": "https://www.ilan.gov.tr/ilan/2324501/kamu-akademik-personel-akademik-personel-alimlari-istanbul%C2%A0atlas%C2%A0universitesi%C2%A0rektorlugunden-ogretim-uyesi-alim-ilani",
-   "d": "2026-12-14"
-  },
-  {
    "s": "İlan.gov.tr (Kamu)",
    "t": "GAZİ ÜNİVERSİTESİ REKTÖRLÜĞÜ — Gazi Üniversitesi Rektörlüğünden Sözleşmeli Personel Alım İlanı",
    "u": "https://www.ilan.gov.tr/ilan/2324500/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-gazi%C2%A0universitesi%C2%A0rektorlugunden-sozlesmeli-personel-alim-ilani",
    "d": "2026-12-14"
-  },
-  {
-   "s": "İlan.gov.tr (Kamu)",
-   "t": "ATATÜRK ÜNİVERSİTESİ REKTÖRLÜĞÜ — Atatürk Üniversitesi Rektörlüğünden Sözleşmeli Personel Alım İlanı",
-   "u": "https://www.ilan.gov.tr/ilan/2324484/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-ataturk%C2%A0universitesi%C2%A0rektorlugunden-sozlesmeli-personel-alim-ilani",
-   "d": "2026-12-14"
-  },
-  {
-   "s": "İlan.gov.tr (Kamu)",
-   "t": "TARIM VE ORMAN BAKANLIĞI ORMAN GENEL MÜDÜRLÜĞÜ (OGM) — Tarım ve Orman Bakanlığı Orman Genel Müdürlüğünden Koruma ve Güvenlik Görevlisi Alım İlanı",
-   "u": "https://www.ilan.gov.tr/ilan/2324482/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-tarim%C2%A0ve%C2%A0orman%C2%A0bakanligi%C2%A0orman%C2%A0genel%C2%A0mudurlugunden-koruma-ve-guvenlik-gorevlisi-alim-ilani",
-   "d": "2026-12-14"
-  },
-  {
-   "s": "İlan.gov.tr (Akademik)",
-   "t": "BALIKESİR ÜNİVERSİTESİ REKTÖRLÜĞÜ — Balıkesir Üniversitesi Rektörlüğünden Öğretim Üyesi Alım İlanı",
-   "u": "https://www.ilan.gov.tr/ilan/2324480/kamu-akademik-personel-akademik-personel-alimlari-balikesir%C2%A0universitesi%C2%A0rektorlugunden-ogretim-uyesi-alim-ilani",
-   "d": "2026-12-14"
-  },
-  {
-   "s": "İlan.gov.tr (Kamu)",
-   "t": "ANKARA MALİYE BAKANLIĞI MUHASEBAT GENEL MÜDÜRLÜĞÜ — Hazine ve Maliye Bakanlığı Sınav Duyurusu",
-   "u": "https://www.ilan.gov.tr/ilan/2322486/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-hazine-ve-maliye-bakanligi-sinav-duyurusu",
-   "d": "2026-12-11"
   },
   {
    "s": "İlan.gov.tr (Kamu)",
@@ -952,12 +856,6 @@
    "s": "İlan.gov.tr (Kamu)",
    "t": "SAFRANBOLU BELEDİYE BAŞKANLIĞI — Karabük İli Safranbolu Belediye Başkanlığından Sözleşmeli Personel Alım İlanı",
    "u": "https://www.ilan.gov.tr/ilan/2320918/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-karabuk%C2%A0ili%C2%A0safranbolu%C2%A0belediye%C2%A0baskanligindan-sozlesmeli-personel-alim-ilani",
-   "d": "2026-12-10"
-  },
-  {
-   "s": "İlan.gov.tr (Kamu)",
-   "t": "BURSA TEKNİK ÜNİVERSİTESİ REKTÖRLÜĞÜ — Bursa Teknik Üniversitesi Rektörlüğü Sözleşmeli Personel Alım İlanı",
-   "u": "https://www.ilan.gov.tr/ilan/2320896/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-bursa-teknik-universitesi-rektorlugu-sozlesmeli-personel-alim-ilani",
    "d": "2026-12-10"
   },
   {
@@ -1034,12 +932,6 @@
   },
   {
    "s": "İlan.gov.tr (Kamu)",
-   "t": "İSTANBUL SU VE KANALİZASYON İDARESİ GENEL MÜDÜRLÜĞÜ (İSKİ) — Müfettiş Yardımcısı Alım İlanı",
-   "u": "https://www.ilan.gov.tr/ilan/2308661/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-mufettis-yardimcisi-alim-ilani",
-   "d": "2026-12-02"
-  },
-  {
-   "s": "İlan.gov.tr (Kamu)",
    "t": "SANAYİ VE TEKNOLOJİ BAKANLIĞI SANAYİ BÖLGELERİ GENEL MÜDÜRLÜĞÜ — Bireysel Danışmanlık Hizmeti Alım İlanı",
    "u": "https://www.ilan.gov.tr/ilan/2307838/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-bireysel-danismanlik-hizmeti-alim-ilani",
    "d": "2026-12-01"
@@ -1060,12 +952,6 @@
    "s": "İlan.gov.tr (Kamu)",
    "t": "GELİR İDARESİ BAŞKANLIĞI — Gelir İdaresi Başkanlığından Devlet Gelir Uzman Yardımcısı Alım İlanı",
    "u": "https://www.ilan.gov.tr/ilan/2308476/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-gelir-idaresi-baskanligindan-devlet-gelir-uzman-yardimcisi-alim-ilani",
-   "d": "2026-11-30"
-  },
-  {
-   "s": "İlan.gov.tr (Kamu)",
-   "t": "İSTANBUL BÜYÜKŞEHİR BELEDİYE BAŞKANLIĞI — İSKİ Genel Müdürlüğü Müfettiş Yardımcısı Alım İlanı",
-   "u": "https://www.ilan.gov.tr/ilan/2307880/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-iski-genel-mudurlugu-mufettis-yardimcisi-alim-ilani",
    "d": "2026-11-30"
   },
   {
@@ -1096,12 +982,6 @@
    "s": "İlan.gov.tr (Kamu)",
    "t": "GÜNDOĞMUŞ BELEDİYE BAŞKANLIĞI — Gündoğmuş Belediye Başkanlığı Memur Alım İlanı",
    "u": "https://www.ilan.gov.tr/ilan/2283105/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-gundogmus-belediye-baskanligi-memur-alim-ilani",
-   "d": "2026-12-10"
-  },
-  {
-   "s": "İlan.gov.tr (Kamu)",
-   "t": "GAZİOSMANPAŞA BELEDİYE BAŞKANLIĞI — Gaziosmanpaşa Belediye Başkanlığı Zabıta Memuru Alım İlanı",
-   "u": "https://www.ilan.gov.tr/ilan/2274518/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-gaziosmanpasa-belediye-baskanligi-zabita-memuru-alim-ilani",
    "d": "2026-12-10"
   },
   {
