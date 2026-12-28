@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T19:27:54.706201Z",
+ "updated": "2026-12-28T00:36:20.070554Z",
  "sources": [
   {
    "name": "Belediye / Yerel Yönetim",
@@ -26,7 +26,7 @@
    "name": "Resmî Gazete",
    "url": "https://www.resmigazete.gov.tr/",
    "ok": true,
-   "count": 1,
+   "count": 2,
    "error": ""
   },
   {
@@ -98,9 +98,15 @@
   },
   {
    "s": "Resmî Gazete",
-   "t": "Özyeğin Üniversitesi Yabancı Diller Yüksekokulu İngilizce Hazırlık Programı Eğitim ve Öğretim Yönetmeliği",
-   "u": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261227-1.htm",
-   "d": "2026-12-26"
+   "t": "İstanbul Arel Üniversitesi Ön Lisans ve Lisans Eğitim-Öğretim ve Sınav Yönetmeliği",
+   "u": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261228-4.htm",
+   "d": "2026-12-28"
+  },
+  {
+   "s": "Resmî Gazete",
+   "t": "Orta Doğu Teknik Üniversitesi Lisansüstü Eğitim Öğretim Yönetmeliği",
+   "u": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261228-5.htm",
+   "d": "2026-12-28"
   },
   {
    "s": "İlan.gov.tr (Kamu)",
