@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T21:04:55.964179Z",
+ "updated": "2026-12-31T04:58:01.747706Z",
  "sources": [
   {
    "name": "Belediye / Yerel Yönetim",
@@ -25,9 +25,9 @@
   {
    "name": "Resmî Gazete",
    "url": "https://www.resmigazete.gov.tr/",
-   "ok": false,
-   "count": 0,
-   "error": "bugün uygun başlık yok"
+   "ok": true,
+   "count": 1,
+   "error": ""
   },
   {
    "name": "İlan.gov.tr (Kamu)",
@@ -95,6 +95,12 @@
    "t": "18 EKİ Türkiye İş Kurumu Genel Müdürlüğü Sözleşmeli Bilişim Personeli Alımı İlanı",
    "u": "https://www.iskur.gov.tr/duyurular/turkiye-is-kurumu-genel-mudurlugu-sozlesmeli-bilisim-personeli-alimi-ilani-1/",
    "d": "2026-12-22"
+  },
+  {
+   "s": "Resmî Gazete",
+   "t": "Teknoloji Geliştirme Bölgeleri ile Ar-Ge veya Tasarım Merkezlerinde Çalışan Personelin Gelir Vergisi Stopajı Teşvikine Konu Edilmek Üzere Söz Konusu Bölge ve Merkezler Dışında Geçirebilecekleri Süreler Hakkında Karar (Karar Sayısı: 12189)",
+   "u": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231-7.pdf",
+   "d": "2026-12-31"
   },
   {
    "s": "İlan.gov.tr (Akademik)",
