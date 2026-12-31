@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T13:55:03.145668Z",
+ "updated": "2026-12-31T21:14:42.879665Z",
  "sources": [
   {
    "name": "Belediye / Yerel Yönetim",
@@ -25,9 +25,9 @@
   {
    "name": "Resmî Gazete",
    "url": "https://www.resmigazete.gov.tr/",
-   "ok": true,
-   "count": 1,
-   "error": ""
+   "ok": false,
+   "count": 0,
+   "error": "bugün uygun başlık yok"
   },
   {
    "name": "İlan.gov.tr (Kamu)",
@@ -97,9 +97,21 @@
    "d": "2026-12-22"
   },
   {
-   "s": "Resmî Gazete",
-   "t": "Teknoloji Geliştirme Bölgeleri ile Ar-Ge veya Tasarım Merkezlerinde Çalışan Personelin Gelir Vergisi Stopajı Teşvikine Konu Edilmek Üzere Söz Konusu Bölge ve Merkezler Dışında Geçirebilecekleri Süreler Hakkında Karar (Karar Sayısı: 12189)",
-   "u": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231-7.pdf",
+   "s": "İlan.gov.tr (Akademik)",
+   "t": "ORTA DOĞU TEKNİK ÜNİVERSİTESİ REKTÖRLÜĞÜ (ODTÜ) — Orta Doğu Teknik Üniversitesi Rektörlüğü Öğretim Görevlisi Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2346217/kamu-akademik-personel-akademik-personel-alimlari-orta-dogu-teknik-universitesi-rektorlugu-ogretim-gorevlisi-alim-ilani",
+   "d": "2026-12-31"
+  },
+  {
+   "s": "İlan.gov.tr (Akademik)",
+   "t": "ORTA DOĞU TEKNİK ÜNİVERSİTESİ REKTÖRLÜĞÜ (ODTÜ) — Orta Doğu Teknik Üniversitesi Rektörlüğü Araştırma Görevlisi Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2346216/kamu-akademik-personel-akademik-personel-alimlari-orta-dogu-teknik-universitesi-rektorlugu-arastirma-gorevlisi-alim-ilani",
+   "d": "2026-12-31"
+  },
+  {
+   "s": "İlan.gov.tr (Akademik)",
+   "t": "ORTA DOĞU TEKNİK ÜNİVERSİTESİ REKTÖRLÜĞÜ (ODTÜ) — Orta Doğu Teknik Üniversitesi Rektörlüğü Öğretim Görevlisi Alım İlanı",
+   "u": "https://www.ilan.gov.tr/ilan/2346215/kamu-akademik-personel-akademik-personel-alimlari-orta-dogu-teknik-universitesi-rektorlugu-ogretim-gorevlisi-alim-ilani",
    "d": "2026-12-31"
   },
   {
@@ -1090,24 +1102,6 @@
    "s": "İlan.gov.tr (Akademik)",
    "t": "AFYON KOCATEPE ÜNİVERSİTESİ REKTÖRLÜĞÜ — Afyon Kocatepe Üniversitesi Rektörlüğü Öğretim Elemanı Alım İlanı",
    "u": "https://www.ilan.gov.tr/ilan/2345275/kamu-akademik-personel-akademik-personel-alimlari-afyon-kocatepe-universitesi-rektorlugu-ogretim-elemani-alim-ilani",
-   "d": "2026-12-31"
-  },
-  {
-   "s": "İlan.gov.tr (Akademik)",
-   "t": "İSTANBUL TEKNİK ÜNİVERSİTESİ REKTÖRLÜĞÜ — İstanbul Teknik Üniversitesi Öğretim Üyesi Alım İlanı",
-   "u": "https://www.ilan.gov.tr/ilan/2345266/kamu-akademik-personel-akademik-personel-alimlari-istanbul-teknik-universitesi-ogretim-uyesi-alim-ilani",
-   "d": "2026-12-31"
-  },
-  {
-   "s": "İlan.gov.tr (Akademik)",
-   "t": "ADANA ALPARSLAN TÜRKEŞ BİLİM VE TEKNOLOJİ ÜNİVERSİTESİ REKTÖRLÜĞÜ — Adana Alparslan Türkeş Bilim ve Teknoloji Üniversitesi Rektörlüğü Öğretim Elemanı Alım İlanı",
-   "u": "https://www.ilan.gov.tr/ilan/2345265/kamu-akademik-personel-akademik-personel-alimlari-adana-alparslan-turkes-bilim-ve-teknoloji-universitesi-rektorlugu-ogretim-elemani-alim-ilani",
-   "d": "2026-12-31"
-  },
-  {
-   "s": "İlan.gov.tr (Akademik)",
-   "t": "ADANA ALPARSLAN TÜRKEŞ BİLİM VE TEKNOLOJİ ÜNİVERSİTESİ REKTÖRLÜĞÜ — Adana Alparslan Türkeş Bilim ve teknoloji Üniversitesi Rektörlüğü Öğretim Elemanı Alım İlanı",
-   "u": "https://www.ilan.gov.tr/ilan/2345264/kamu-akademik-personel-akademik-personel-alimlari-adana-alparslan-turkes-bilim-ve-teknoloji-universitesi-rektorlugu-ogretim-elemani-alim-ilani",
    "d": "2026-12-31"
   },
   {
